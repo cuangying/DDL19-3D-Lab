@@ -1,0 +1,4 @@
+# Preserve delivered bytes for deterministic offline HTML and the original GLB.
+* -text
+*.png binary
+*.glb binary

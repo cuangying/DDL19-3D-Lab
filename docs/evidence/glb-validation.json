@@ -1,0 +1,81 @@
+{
+  "base": {
+    "bytes": 1953440,
+    "sha256": "00e07586fafc42b6c9d9d48e9a8d0a44d4c8f1b345398b2e3ad1945d68987571",
+    "magic": "glTF",
+    "version": 2,
+    "declaredLength": 1953440,
+    "jsonChunk": "JSON",
+    "asset": {
+      "version": "2.0",
+      "generator": "THREE.GLTFExporter r180"
+    },
+    "sceneCount": 1,
+    "nodes": 163,
+    "meshes": 118,
+    "materials": 82,
+    "images": 9,
+    "textures": 9,
+    "animations": 0,
+    "cameras": 0,
+    "externalResourceEntries": [],
+    "extensionsUsed": [
+      "KHR_materials_emissive_strength"
+    ],
+    "extensionsRequired": [],
+    "imageInfo": [
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      },
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      },
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      },
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      },
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      },
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      },
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      },
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      },
+      {
+        "mimeType": "image/png",
+        "hasBufferView": true
+      }
+    ]
+  },
+  "validation": {
+    "uri": "DDL19-Lab.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-12-24T04:44:40.465Z",
+    "issueSummary": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 20,
+      "numHints": 0
+    },
+    "issueCounts": {
+      "UNUSED_OBJECT": 12,
+      "IMAGE_NPOT_DIMENSIONS": 8
+    }
+  }
+}

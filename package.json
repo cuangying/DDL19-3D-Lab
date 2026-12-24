@@ -1,0 +1,14 @@
+{
+  "name": "ddl19-3d-lab",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test circuit.test.mjs extension.test.mjs",
+    "build:offline": "python BUILD.py",
+    "serve:source": "python -m http.server 8190 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}
