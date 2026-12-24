@@ -1,14 +1,14 @@
 # DDL19-3D-Lab V1.0.1 发布审查与测试报告
 
-报告日期：2026-12-24（Asia/Taipei）。本报告记录**本机实际执行**的发布候选检查；最终公网复测附在本报告末尾。所有三维/按钮测试都是软件行为，不代表实体设备或真实高压接线验证。
+报告日期：2026-12-24（Asia/Taipei）。本报告记录**本机与公网实际执行**的发布检查；所有三维/按钮测试都是软件行为，不代表实体设备或真实高压接线验证。
 
 > **安全声明：本项目仅用于虚拟教学和电工实操考试复习。未经专业教师现场核验，不得作为真实 220V 或 380V 电气接线依据。**
 
-## 1. 结论（发布候选）
+## 1. 结论
 
-- **代码、依赖、构建、软件回归通过发布门槛**：Node 回归 46/46；Khronos glTF Validator 0 错误、0 警告；最终源码版与离线版在 Windows 11 的 Chrome 159、Edge 159 上各自独立回归 13/13（四组共 52/52 个检查用例）。
+- **代码、依赖、构建、软件回归与公网验证通过**：Node 回归 46/46；Khronos glTF Validator 0 错误、0 警告；最终源码版与离线版在 Windows 11 的 Chrome 159、Edge 159 上各自独立回归 13/13（四组共 52/52）；真实公开 GitHub Pages 在 Chrome 159、Edge 159 再各跑完整回归 13/13（两组合计 26/26）。共 **78/78** 个浏览器检查用例通过。
 - **没有伪称实体安卓通过**：Android 结果是同一 Windows 主机上的 Chromium 移动视口 + CDP 真实触控事件仿真；实体安卓机、真实 Windows 触屏、实体电气设备仍为 **NOT TESTED**。
-- **用户已审阅并要求继续公开发布**：按审查方案加入标准 MIT `LICENSE`，提交并推送到公开仓库，创建版本标签、Release 和 Pages；公网检查结果在实际执行后写回本报告。
+- **已正式开源并免费上线**：加入标准 MIT `LICENSE`，53 个干净的受版本控制文件已提交并推送到 <https://github.com/cuangying/DDL19-3D-Lab>；GitHub API 确认仓库公开、默认分支 `main`、许可证识别为 MIT；Pages 状态 `built`、HTTPS 已启用。Release 真实状态与下载核验见第 8 节。
 
 ## 2. 环境与输入
 
@@ -99,7 +99,7 @@
 | 默认整台视角逐孔直接 3D 点击（原有 `qa_ports.py` 对原包预构建复跑） | **48/50 直接可达；2/50 未在该固定视角命中**：SB3 两个右列插孔被前排电机遮挡，一次点击实际落到了电机 Z。此限制不是最终接线功能失败：候选 13/13 回归通过「选插孔」全部参考连接，聚焦/旋转后可改角度拾取，软件未虚称任一机位均可直接点。 |
 | 实体 Android 手机/平板真机 | **NOT TESTED**：本机无 adb/实体设备；仅移动仿真。流畅度、真实触控手感、各安卓浏览器本地 HTML 策略需设备实测。 |
 | 实体 Windows 触摸屏 | **NOT TESTED**：已在真实 Windows 主机安装的 Chrome/Edge 引擎自动化验证，非人工触屏。 |
-| 公网 GitHub Pages | 发布后实际复测，结果追加在本报告第 8 节。 |
+| 公网 GitHub Pages | **PASS**：Chrome 159 与 Edge 159 对正式 HTTPS 地址各 13/13，共 26/26；每个页面 10 个自身资源请求、0 外部请求、0 失败、0 控制台/脚本错误。详见第 8 节及 `evidence/browser-*-public.json`。 |
 | 豆包工作 IGA Pages 实机部署 | **NOT TESTED**：只核验官方/公开资料并写提示词，未登录豆包、未产生 IGA Pages 地址，不将其实例计为部署成功。 |
 | Blender 现场重新导入 GLB | 本次 **NOT RERUN**；原工程有旧历史记录，不作为本次证据。本次以官方 glTF Validator 实测为准。 |
 | 真实 220V/380V 接线、教师端子认定、电流/温升/电弧/机械惯性 | **NOT TESTED / 非软件范围**；理想图论模型不计算物理电气量，不能作为实体接线或考试合格证明。 |
@@ -113,4 +113,19 @@
 
 ## 8. 公开发布后验证记录
 
-**状态：正式执行中。** 完成推送、Release 与 Pages 公网验证后，在此记录真实地址、附件下载核验、Chrome/Edge 对公网复测结果；未通过的项保留原样。
+### 8.1 真实地址
+
+- 公开仓库：<https://github.com/cuangying/DDL19-3D-Lab>
+- 在线体验：<https://cuangying.github.io/DDL19-3D-Lab/>
+- 版本发布页：<https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v1.0.1>
+- Release 附件下载基址：`https://github.com/cuangying/DDL19-3D-Lab/releases/download/v1.0.1/`。实际附件 SHA-256、大小及公开下载核验在发布完成后追加，资产清单以 Release 页面与随附 `SHA256SUMS.txt` 为准。
+
+首次提交为 `7df7ecfb3a00f88fd9e02d082515492d91527490`（`release: DDL19-3D-Lab v1.0.1`）。推送前在候选目录发现 4 个与本项目无关的 `.blend` 文件，已在本地修正提交并从受版本控制文件与 Git 对象清理；公开 `main` 仅含 53 个项目文件，没有这些文件。完整发布记录以最终标签/`main` 为准。
+
+### 8.2 公网软件回归
+
+- 两层平台证据：GitHub REST 返回 `private=false`、`license.spdx_id=MIT`、`pages.status=built`、`source.branch=main`、`source.path=/`、`https_enforced=true`；随后用真实浏览器打开正式 HTTPS 地址。
+- **Chrome 159.0.8154.109**：公网完整回归 13/13 PASS，包括点动 12 线、自锁 15 线保持/停止、触控仿真，以及 10 个自身资源请求、0 外部请求、无错误。脱敏原始报告：[browser-chrome-public.json](evidence/browser-chrome-public.json)。
+- **Edge 159.0.4402.78**：公网完整回归 13/13 PASS，点动、自锁、触控仿真和网络/错误检查同套用例全部通过。脱敏原始报告：[browser-edge-public.json](evidence/browser-edge-public.json)。
+- **失败尝试如实保留**：首次 Chrome 与 Edge 并行访问时，Chrome 已完成 13/13；Edge 在首次导航返回 `net::ERR_CONNECTION_CLOSED`，没有产出有效报告。随后单独重跑 Edge，13/13 完整通过；没有把失败的初跑当作通过，也没有修改应用绕过网络。
+- 公开验证只证明该时刻 Windows 主机上的 Chrome/Edge 和触控仿真实际可用，不将实体 Android、Windows 触摸硬件、豆包 IGA Pages 或真实电气设备写成已通过。
