@@ -1,0 +1,68 @@
+{
+  "checkedOn": "2026-12-24",
+  "repository": {
+    "url": "https://github.com/cuangying/DDL19-3D-Lab",
+    "private": false,
+    "defaultBranch": "main",
+    "license": "MIT",
+    "tag": "v1.0.1",
+    "annotatedTagObject": "60c265e3a4325c40c2fa54df47caad29f317a7d3",
+    "initialReleaseCommit": "7df7ecfb3a00f88fd9e02d082515492d91527490"
+  },
+  "release": {
+    "id": 495663277,
+    "url": "https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v1.0.1",
+    "draft": false,
+    "prerelease": false,
+    "publishedAt": "2026-12-24T05:23:42Z",
+    "assets": [
+      {
+        "name": "DDL19-3D-Lab-v1.0.1-full.zip",
+        "state": "uploaded",
+        "bytes": 3345098,
+        "sha256": "466812d8a7df7c5b0744be41ee86c945dd56bfcf1c60a1218b4a38c290787bd0",
+        "anonymousDownloadVerified": true,
+        "archiveEntries": 61,
+        "containsCredentialsOrDependencyFolders": false
+      },
+      {
+        "name": "DDL19-Offline.html",
+        "state": "uploaded",
+        "bytes": 811262,
+        "sha256": "5a3197ced910d4ae0074292d7de4fd19d3b35a54fc20a6d3169a6311c4015a0f",
+        "anonymousDownloadVerified": true
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "state": "uploaded",
+        "bytes": 180,
+        "sha256": "1a41cf88c55051a63ff53b3daa4f8bd87db8f0badd15f2de48eac30482258410",
+        "anonymousDownloadVerified": true,
+        "matchesDownloadedAssets": true
+      }
+    ]
+  },
+  "pages": {
+    "url": "https://cuangying.github.io/DDL19-3D-Lab/",
+    "status": "built",
+    "buildType": "legacy",
+    "sourceBranch": "main",
+    "sourcePath": "/",
+    "httpsEnforced": true
+  },
+  "publicBrowserRegression": {
+    "chrome": {
+      "version": "159.0.8154.109",
+      "passed": 13,
+      "total": 13,
+      "report": "browser-chrome-public.json"
+    },
+    "edge": {
+      "version": "159.0.4402.78",
+      "passed": 13,
+      "total": 13,
+      "report": "browser-edge-public.json"
+    },
+    "androidScope": "Chromium mobile viewport and CDP touch emulation on Windows host; not physical phone hardware"
+  }
+}

@@ -118,14 +118,30 @@
 - 公开仓库：<https://github.com/cuangying/DDL19-3D-Lab>
 - 在线体验：<https://cuangying.github.io/DDL19-3D-Lab/>
 - 版本发布页：<https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v1.0.1>
-- Release 附件下载基址：`https://github.com/cuangying/DDL19-3D-Lab/releases/download/v1.0.1/`。实际附件 SHA-256、大小及公开下载核验在发布完成后追加，资产清单以 Release 页面与随附 `SHA256SUMS.txt` 为准。
+- Release 附件下载基址：`https://github.com/cuangying/DDL19-3D-Lab/releases/download/v1.0.1/`。GitHub API 确认 Release id `495663277`、标签 `v1.0.1`、`draft=false`、`prerelease=false`、发布时间 `2026-12-24T05:23:42Z`；三个附件均为 `uploaded`。
 
-首次提交为 `7df7ecfb3a00f88fd9e02d082515492d91527490`（`release: DDL19-3D-Lab v1.0.1`）。推送前在候选目录发现 4 个与本项目无关的 `.blend` 文件，已在本地修正提交并从受版本控制文件与 Git 对象清理；公开 `main` 仅含 53 个项目文件，没有这些文件。完整发布记录以最终标签/`main` 为准。
+首次发布提交为 `7df7ecfb3a00f88fd9e02d082515492d91527490`（`release: DDL19-3D-Lab v1.0.1`），随后 `46c3a25e73b680d8282fc2c00f2e04f9cd6b8ae1` 记录本地/离线回归和首次公网回归。附注标签 `v1.0.1` 的标签对象为 `60c265e3a4325c40c2fa54df47caad29f317a7d3`，解引用到发布提交 `46c3a25…`。推送前在候选目录发现 4 个与本项目无关的 `.blend` 文件，已在本地修正提交并从受版本控制文件与 Git 对象清理；公开版本没有这些文件。
 
-### 8.2 公网软件回归
+### 8.2 Release 附件公开下载回验
+
+从 GitHub API 返回的 `browser_download_url` 匿名下载到审查目录并计算 SHA-256，与上传前本地资产及附件内 `SHA256SUMS.txt` 对照：
+
+| Release 资产 | 字节 | 实测 SHA-256 | 公开下载结果 |
+| --- | ---: | --- | --- |
+| `DDL19-3D-Lab-v1.0.1-full.zip` | 3,345,098 | `466812d8a7df7c5b0744be41ee86c945dd56bfcf1c60a1218b4a38c290787bd0` | 下载成功，哈希一致；ZIP 可读，含标签导出源码、原 GLB、离线 HTML、文档、截图和证据，无 `.git`/`node_modules` |
+| `DDL19-Offline.html` | 811,262 | `5a3197ced910d4ae0074292d7de4fd19d3b35a54fc20a6d3169a6311c4015a0f` | 下载成功，与本地重建件及归档内离线件哈希一致 |
+| `SHA256SUMS.txt` | 180 | `1a41cf88c55051a63ff53b3daa4f8bd87db8f0badd15f2de48eac30482258410` | 下载成功；两行哈希与实际两个文件一致 |
+
+### 8.3 公网软件回归
 
 - 两层平台证据：GitHub REST 返回 `private=false`、`license.spdx_id=MIT`、`pages.status=built`、`source.branch=main`、`source.path=/`、`https_enforced=true`；随后用真实浏览器打开正式 HTTPS 地址。
 - **Chrome 159.0.8154.109**：公网完整回归 13/13 PASS，包括点动 12 线、自锁 15 线保持/停止、触控仿真，以及 10 个自身资源请求、0 外部请求、无错误。脱敏原始报告：[browser-chrome-public.json](evidence/browser-chrome-public.json)。
 - **Edge 159.0.4402.78**：公网完整回归 13/13 PASS，点动、自锁、触控仿真和网络/错误检查同套用例全部通过。脱敏原始报告：[browser-edge-public.json](evidence/browser-edge-public.json)。
 - **失败尝试如实保留**：首次 Chrome 与 Edge 并行访问时，Chrome 已完成 13/13；Edge 在首次导航返回 `net::ERR_CONNECTION_CLOSED`，没有产出有效报告。随后单独重跑 Edge，13/13 完整通过；没有把失败的初跑当作通过，也没有修改应用绕过网络。
 - 公开验证只证明该时刻 Windows 主机上的 Chrome/Edge 和触控仿真实际可用，不将实体 Android、Windows 触摸硬件、豆包 IGA Pages 或真实电气设备写成已通过。
+
+### 8.4 大文件通道与宣传视频核对
+
+- 用户更新：ChatGPT 网页端已成功上传 13.40 MB ZIP，之前 5 MB 推测并非全局限制，因此不强制做 4.5 MB 分卷。DSH 为本项目正式开发与交付通道，源码由本地 Git 提交/推送，不依赖聊天附件。
+- 本机实际见到 `publish/DDL19-3D-Lab.zip`：13,396,136 字节，SHA-256 `feacfa1f0f27f4a61d58f4ec54b179f6daf6ef2b60467e8527c2588f4bc633af`，127 条目，包含 `.git`/`node_modules`，文件名清单无视频。它是聊天打包上下文副本，不是正式 Release 资产。
+- 原始输入 ZIP、工作树及本机聊天打包副本均未含宣传视频；因此本轮没有对任何视频做画质改动，亦不能虚构已交付不存在的视频。后续提供原视频路径时，应保持原始媒体字节不变并通过 Release 交付；若某附件通道实际拒收再按 [开发与交付流程](DELIVERY.md) 按需无损分卷。
