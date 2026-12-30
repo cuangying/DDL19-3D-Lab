@@ -55,4 +55,4 @@ python tests/browser_release.py --browser $env:CHROME --url "file:///.../DDL19-O
 - 原始R2验收报告承认不是照片级：个别微距曲面离散、某角度总览遮挡、软件高档/极致慢；没有“全部GPU/全部手机都流畅”的断言。
 - 本次未进行实体Android、长时温度/内存/显存或实体220/380接线测试；没有AI效果图、付费API、新商用字体或新电气引擎。
 
-原始详细材料在Release附件 `DDL19-V2.0-R2-QA性能与测试证据.zip`、`DDL19-V2.0-R2-同机位证据-R1原版.zip`（历史基线）、`DDL19-V2.0-R2-同机位证据-R2精修.zip`、`DDL19-V2.0-R2-初轮专项实拍对照.zip`。仓库只保留精选报告、九张R2图与小型本次复跑JSON，避免重复提交大二进制包。
+原始详细材料在Release附件 `DDL19-V2.0-R2-QA-Performance-and-Test-Evidence.zip`、`DDL19-V2.0-R2-Same-Camera-Evidence-R1.zip`（历史基线）、`DDL19-V2.0-R2-Same-Camera-Evidence-R2-Refined.zip`、`DDL19-V2.0-R2-Initial-Field-Comparison.zip`；它们在用户原交付目录的原中文名及SHA见Release说明/`release-manifest.json`。仓库只保留精选报告、九张R2图与小型本次复跑JSON，避免重复提交大二进制包。

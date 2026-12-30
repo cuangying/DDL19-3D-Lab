@@ -6,50 +6,65 @@
   "branch": "release/ddl19-v2.0-r2",
   "assets": [
     {
-      "name": "DDL19-V2.0-R2-初轮专项实拍对照.zip",
-      "bytes": 1450481,
-      "sha256": "a9f120064116a87e171c4794411629b0934bae3d15b9701b5353b2b96f579b2a"
+      "assetName": "DDL19-V2.0-R2-Source.zip",
+      "sourceName": "DDL19-V2.0-R2-Source.zip",
+      "bytes": 2802440,
+      "sha256": "ab0076dc7c254506e1f670a2d9e82b0cd8624b77d283ae31d1ffbe34707011c4"
     },
     {
-      "name": "DDL19-V2.0-R2-精修验收报告.md",
-      "bytes": 11135,
-      "sha256": "4576230740dcda78a0380802125d96ea665f1ebfa76416fabee7c39ce22cc0d1"
-    },
-    {
-      "name": "DDL19-V2.0-R2-同机位证据-R1原版.zip",
-      "bytes": 3878139,
-      "sha256": "90e50f6911e99c6778aa81a525cfa0dbfcfc5f1145489eace3978f0e0a16af54"
-    },
-    {
-      "name": "DDL19-V2.0-R2-同机位证据-R2精修.zip",
-      "bytes": 2855710,
-      "sha256": "337a94789884604381fea1546d7e673c19254964362f196368c24572e5274071"
-    },
-    {
-      "name": "DDL19-V2.0-R2-Model.zip",
+      "assetName": "DDL19-V2.0-R2-Model.zip",
+      "sourceName": "DDL19-V2.0-R2-Model.zip",
       "bytes": 2005767,
       "sha256": "f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106"
     },
     {
-      "name": "DDL19-V2.0-R2-Offline.html",
+      "assetName": "DDL19-V2.0-R2-Offline.html",
+      "sourceName": "DDL19-V2.0-R2-Offline.html",
       "bytes": 826973,
       "sha256": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57"
     },
     {
-      "name": "DDL19-V2.0-R2-QA性能与测试证据.zip",
-      "bytes": 1596643,
-      "sha256": "d881f4105a4d340cdcfc8138a4db34f2c4cceb95e8d242b8287e6ee0d787e368"
-    },
-    {
-      "name": "DDL19-V2.0-R2-SHA256.txt",
+      "assetName": "DDL19-V2.0-R2-SHA256.txt",
+      "sourceName": "DDL19-V2.0-R2-SHA256.txt",
       "bytes": 917,
       "sha256": "1a53fdea8aa7aae5ab0699a96e5fa2dac75d55fdf9f7fa31235a9ade1d5e728d"
     },
     {
-      "name": "DDL19-V2.0-R2-Source.zip",
-      "bytes": 2802440,
-      "sha256": "ab0076dc7c254506e1f670a2d9e82b0cd8624b77d283ae31d1ffbe34707011c4"
+      "assetName": "DDL19-V2.0-R2-Acceptance-Report.md",
+      "sourceName": "DDL19-V2.0-R2-精修验收报告.md",
+      "bytes": 11135,
+      "sha256": "4576230740dcda78a0380802125d96ea665f1ebfa76416fabee7c39ce22cc0d1"
+    },
+    {
+      "assetName": "DDL19-V2.0-R2-QA-Performance-and-Test-Evidence.zip",
+      "sourceName": "DDL19-V2.0-R2-QA性能与测试证据.zip",
+      "bytes": 1596643,
+      "sha256": "d881f4105a4d340cdcfc8138a4db34f2c4cceb95e8d242b8287e6ee0d787e368"
+    },
+    {
+      "assetName": "DDL19-V2.0-R2-Same-Camera-Evidence-R1.zip",
+      "sourceName": "DDL19-V2.0-R2-同机位证据-R1原版.zip",
+      "bytes": 3878139,
+      "sha256": "90e50f6911e99c6778aa81a525cfa0dbfcfc5f1145489eace3978f0e0a16af54"
+    },
+    {
+      "assetName": "DDL19-V2.0-R2-Same-Camera-Evidence-R2-Refined.zip",
+      "sourceName": "DDL19-V2.0-R2-同机位证据-R2精修.zip",
+      "bytes": 2855710,
+      "sha256": "337a94789884604381fea1546d7e673c19254964362f196368c24572e5274071"
+    },
+    {
+      "assetName": "DDL19-V2.0-R2-Initial-Field-Comparison.zip",
+      "sourceName": "DDL19-V2.0-R2-初轮专项实拍对照.zip",
+      "bytes": 1450481,
+      "sha256": "a9f120064116a87e171c4794411629b0934bae3d15b9701b5353b2b96f579b2a"
     }
   ],
+  "additionalHelperAssets": [
+    "SHA256SUMS.verified-nine.txt",
+    "release-manifest.json",
+    "LOCAL_VALIDATION.md"
+  ],
+  "attachmentNamingNote": "GitHub附件名仅使用ASCII；sourceName为原始交付文件名，字节与SHA不变。",
   "manifestNote": "原始清单多列未交付的 DDL19-V2.0-R2-同机位九图对照.jpg；九项实际附件见assets"
 }

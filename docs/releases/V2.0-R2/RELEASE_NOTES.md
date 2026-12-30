@@ -25,19 +25,21 @@
 
 ## Release 资产
 
-Release 附件直接使用用户交付的九项原文件，不改写其字节；另附仓库签核辅助材料仅限文本。下表为原始清单中实际存在的文件及本次重算 SHA-256：
+Release 附件直接使用用户交付的九项原文件，不改写其字节。含中文的原名在GitHub上传时会被接口截成点号，故这五项使用语义相同的ASCII附件名，原文件名与字节由 `release-manifest.json` 和原SHA清单共同锁定；另附三个只含核验文本的辅助文件。下表为实际可下载附件与本次重算 SHA-256：
 
-| 附件 | 字节 | SHA-256 |
-| --- | ---: | --- |
-| `DDL19-V2.0-R2-Offline.html` | 826,973 | `82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57` |
-| `DDL19-V2.0-R2-Source.zip` | 2,802,440 | `ab0076dc7c254506e1f670a2d9e82b0cd8624b77d283ae31d1ffbe34707011c4` |
-| `DDL19-V2.0-R2-Model.zip` | 2,005,767 | `f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106` |
-| `DDL19-V2.0-R2-SHA256.txt` | 917 | `1a53fdea8aa7aae5ab0699a96e5fa2dac75d55fdf9f7fa31235a9ade1d5e728d` |
-| `DDL19-V2.0-R2-精修验收报告.md` | 11,135 | `4576230740dcda78a0380802125d96ea665f1ebfa76416fabee7c39ce22cc0d1` |
-| `DDL19-V2.0-R2-QA性能与测试证据.zip` | 1,596,643 | `d881f4105a4d340cdcfc8138a4db34f2c4cceb95e8d242b8287e6ee0d787e368` |
-| `DDL19-V2.0-R2-同机位证据-R1原版.zip` | 3,878,139 | `90e50f6911e99c6778aa81a525cfa0dbfcfc5f1145489eace3978f0e0a16af54` |
-| `DDL19-V2.0-R2-同机位证据-R2精修.zip` | 2,855,710 | `337a94789884604381fea1546d7e673c19254964362f196368c24572e5274071` |
-| `DDL19-V2.0-R2-初轮专项实拍对照.zip` | 1,450,481 | `a9f120064116a87e171c4794411629b0934bae3d15b9701b5353b2b96f579b2a` |
+| Release附件名（实际下载） | 原交付文件名（字节相同） | 字节 | SHA-256 |
+| --- | --- | ---: | --- |
+| `DDL19-V2.0-R2-Offline.html` | 同名 | 826,973 | `82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57` |
+| `DDL19-V2.0-R2-Source.zip` | 同名 | 2,802,440 | `ab0076dc7c254506e1f670a2d9e82b0cd8624b77d283ae31d1ffbe34707011c4` |
+| `DDL19-V2.0-R2-Model.zip` | 同名 | 2,005,767 | `f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106` |
+| `DDL19-V2.0-R2-SHA256.txt` | 同名 | 917 | `1a53fdea8aa7aae5ab0699a96e5fa2dac75d55fdf9f7fa31235a9ade1d5e728d` |
+| `DDL19-V2.0-R2-Acceptance-Report.md` | `DDL19-V2.0-R2-精修验收报告.md` | 11,135 | `4576230740dcda78a0380802125d96ea665f1ebfa76416fabee7c39ce22cc0d1` |
+| `DDL19-V2.0-R2-QA-Performance-and-Test-Evidence.zip` | `DDL19-V2.0-R2-QA性能与测试证据.zip` | 1,596,643 | `d881f4105a4d340cdcfc8138a4db34f2c4cceb95e8d242b8287e6ee0d787e368` |
+| `DDL19-V2.0-R2-Same-Camera-Evidence-R1.zip` | `DDL19-V2.0-R2-同机位证据-R1原版.zip` | 3,878,139 | `90e50f6911e99c6778aa81a525cfa0dbfcfc5f1145489eace3978f0e0a16af54` |
+| `DDL19-V2.0-R2-Same-Camera-Evidence-R2-Refined.zip` | `DDL19-V2.0-R2-同机位证据-R2精修.zip` | 2,855,710 | `337a94789884604381fea1546d7e673c19254964362f196368c24572e5274071` |
+| `DDL19-V2.0-R2-Initial-Field-Comparison.zip` | `DDL19-V2.0-R2-初轮专项实拍对照.zip` | 1,450,481 | `a9f120064116a87e171c4794411629b0934bae3d15b9701b5353b2b96f579b2a` |
+
+辅助附件：`SHA256SUMS.verified-nine.txt`（仅九个原文件的实算哈希）、`release-manifest.json`（原名/附件名/大小/SHA映射）、`LOCAL_VALIDATION.md`（本次Git整理复测摘要）。原清单自身不列入原清单，其哈希在上表。
 
 模型 ZIP 的 `f1971…a106` 与其内 GLB `f4859f…1788` 是两级不同校验。
 
