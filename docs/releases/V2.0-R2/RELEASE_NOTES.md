@@ -1,6 +1,6 @@
 # DDL-19 V2.0 R2 — High-Fidelity Refinement
 
-**版本性质：** V2.0 第二轮视觉精修，用户观看认可后冻结，GitHub **预发布候选验收版本**。标签 `v2.0-r2`，发布分支 `release/ddl19-v2.0-r2`，Draft Pull Request [#1](https://github.com/cuangying/DDL19-3D-Lab/pull/1)，发布日期 2026-12-30。先等待用户验收；本版不合并 `main`、不修改 Pages、不覆盖 v1.0.1、不开始 R3。
+**版本性质：** V2.0 第二轮视觉精修的 **GitHub 正式最新版**。用户实际在电脑、手机试用并验收后，Pull Request [#1](https://github.com/cuangying/DDL19-3D-Lab/pull/1) 已合并到 `main`（合并提交 `344b412a5da1e30a0b4d49009c879256da7dc21e`），标签 `v2.0-r2` 的 Release 已从预发布提升为正式最新版；GitHub Pages 已自动构建并提供 [R2 在线体验](https://cuangying.github.io/DDL19-3D-Lab/)。发布日期 2026-12-30。本次仍不覆盖 v1.0.1、不开始 R3。
 
 > **仅用于虚拟教学和电工实操考试复习。未经专业教师现场核验，不得作为真实 220V 或 380V 电气接线依据。** 本版是视觉精修，不是照片级/实物测绘级模型，不是完整工业物理电气仿真。
 
@@ -25,7 +25,7 @@
 
 ## Release 资产
 
-Release 附件直接使用用户交付的九项原文件，不改写其字节。含中文的原名在GitHub上传时会被接口截成点号，故这五项使用语义相同的ASCII附件名，原文件名与字节由 `release-manifest.json` 和原SHA清单共同锁定；另附三个只含核验文本的辅助文件。下表为实际可下载附件与本次重算 SHA-256：
+Release 附件直接使用用户交付的九项原文件，不改写其字节。含中文的原名在GitHub上传时会被接口截成点号，故这五项使用语义相同的ASCII附件名，原文件名与字节由 `release-manifest.json` 和原SHA清单共同锁定；另附四个只含核验文本的辅助文件。下表为实际可下载附件与本次重算 SHA-256：
 
 | Release附件名（实际下载） | 原交付文件名（字节相同） | 字节 | SHA-256 |
 | --- | --- | ---: | --- |
@@ -57,4 +57,4 @@ Release 附件直接使用用户交付的九项原文件，不改写其字节。
 
 - 最终用户直接打开离线 HTML；源码维护 `npm ci`、`npm test`、`python -m http.server 8190 --bind 127.0.0.1`。详 [安装说明](INSTALL_OFFLINE.md)。
 - 保留原 MIT `LICENSE`、原作者与 vendor 许可；没有新增付费服务或外部素材依赖。
-- 本分支/标签/预发布不动 `main`、Pages、`v1.0.1`。回滚见 [ROLLBACK.md](ROLLBACK.md)。
+- R2 合并/正式发布只更新当前最新版本；`v1.0.1` 标签/Release资产、历史提交及备份保持，不重写历史。需要撤回时用普通 revert，见 [ROLLBACK.md](ROLLBACK.md)。

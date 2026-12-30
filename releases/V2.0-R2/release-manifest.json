@@ -1,7 +1,7 @@
 {
   "tag": "v2.0-r2",
   "title": "DDL-19 V2.0 R2 — High-Fidelity Refinement",
-  "prerelease": true,
+  "prerelease": false,
   "releaseDate": "2026-12-30",
   "branch": "release/ddl19-v2.0-r2",
   "assets": [
@@ -67,5 +67,7 @@
     "RELEASE_VERIFICATION.md"
   ],
   "attachmentNamingNote": "GitHub附件名仅使用ASCII；sourceName为原始交付文件名，字节与SHA不变。",
-  "manifestNote": "原始清单多列未交付的 DDL19-V2.0-R2-同机位九图对照.jpg；九项实际附件见assets"
+  "manifestNote": "原始清单多列未交付的 DDL19-V2.0-R2-同机位九图对照.jpg；九项实际附件见assets",
+  "releaseStatus": "official-latest",
+  "mergedMainCommit": "344b412a5da1e30a0b4d49009c879256da7dc21e"
 }

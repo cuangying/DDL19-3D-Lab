@@ -1,6 +1,6 @@
 # DDL-19 V2.0 R2 — High-Fidelity Refinement
 
-**DDL-19 电工虚拟实训平台 · V2.0 R2 视觉精修候选版**。R2 经用户观看认可后冻结为本次提交对象；它延续 V1.0.1 的虚拟电工实训结构，重点提升模型标识、机械外观、材质光照与近景可读性，**不是电气引擎重构，也不是完整工业级物理仿真**。
+**DDL-19 电工虚拟实训平台 · V2.0 R2 视觉精修正式版**。R2 经用户观看并在电脑、手机实际试用后验收发布；它延续 V1.0.1 的虚拟电工实训结构，重点提升模型标识、机械外观、材质光照与近景可读性，**不是电气引擎重构，也不是完整工业级物理仿真**。
 
 > **安全声明：本项目仅用于虚拟教学和电工实操考试复习。未经专业教师现场核验，不得作为真实 220V 或 380V 电气接线依据。**
 >
@@ -10,8 +10,8 @@
 
 ## 发布状态
 
-- 本目录是独立发布分支 `release/ddl19-v2.0-r2` 上的版本更新，已创建 Draft Pull Request [#1](https://github.com/cuangying/DDL19-3D-Lab/pull/1)，等待维护者/用户验收后再合并 `main`。
-- **现有 GitHub Pages 线上体验未在本次更新中修改或部署。** 合并前 [原在线地址](https://cuangying.github.io/DDL19-3D-Lab/) 仍由 `main` 的 V1.0.1 提供，不能用它代替 R2 验片；R2 请下载 v2.0-r2 Release 的离线 HTML 或在本分支构建/运行。
+- 用户确认“电脑手机都试过了，发布最新版”后，Pull Request [#1](https://github.com/cuangying/DDL19-3D-Lab/pull/1) 已合并到 `main`，合并提交 `344b412a5da1e30a0b4d49009c879256da7dc21e`；`v2.0-r2` 已提升为最新正式 Release（不再预发布）。
+- [在线体验](https://cuangying.github.io/DDL19-3D-Lab/) 已由 GitHub Pages 从该 `main` 自动构建；公网 `index.html` 与离线 HTML 的 SHA-256 均与 R2 冻结件一致，构建后公网浏览器回归13/13（含移动触控仿真）。实体电脑/手机主观体验由用户实际验收确认。
 - `v1.0.1` 标签、Release、历史提交和原始发行资产保持不变。V2.0 R1 是本地冻结的上一轮基线，未作为 GitHub 标签/Release 发布；其离线版本、对照图和说明在本地原件及 v2.0-r2 Release 证据中保留。
 
 ## R2 实际画面
@@ -67,7 +67,7 @@ R2 是外观和显示/交互细节精修：`model.mjs` 的局部壳体、插孔�
 
 1. 打开 [v2.0-r2 Release](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0-r2)，下载 `DDL19-V2.0-R2-Offline.html`，校验 SHA-256 为 `82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57`。
 2. Windows 双击该 HTML，或用 Edge/Chrome 打开；不需要联网，运行资源均已内嵌。
-3. 安卓可将同一 HTML 保存到本机，用支持本地脚本与 WebGL2 的浏览器打开；若文件预览器禁脚本，使用可信局域网方式或等待维护者合并后使用 Pages（本次不改线上站）。实体安卓性能仍需真机验证。
+3. 安卓推荐直接用手机浏览器打开 [R2 Pages 在线体验](https://cuangying.github.io/DDL19-3D-Lab/)，或将同一 HTML 保存到本机用支持本地脚本与 WebGL2 的系统浏览器打开；文件预览器禁脚本时可使用可信局域网。用户已实际试用电脑和手机验收；长期/全机型性能边界仍见后文。
 4. 画质建议：移动设备可先用「流畅」；「高清/极致」几何更细，软件栅格可能明显变慢，不保证即时响应或固定帧率。
 
 完整安装、源码/模型 ZIP 的合并使用和排障见 [R2 安装与离线运行](docs/releases/V2.0-R2/INSTALL_OFFLINE.md)。仓库根目录的 [DDL19-Offline.html](DDL19-Offline.html) 已是同一冻结 R2 交付件，[DDL19-Lab.glb](DDL19-Lab.glb) 是独立静态模型。
