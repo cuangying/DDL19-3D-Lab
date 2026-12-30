@@ -20,7 +20,7 @@
 ## 预发布 Release 回验
 
 - Release id `504097253`，标签 `v2.0-r2`，标题 **DDL-19 V2.0 R2 — High-Fidelity Refinement**，`draft=false`、`prerelease=true`，URL <https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0-r2>。
-- 所有附件为 `uploaded`；通过每个API返回的匿名 `browser_download_url` 实际下载到审查目录、重算SHA-256，与本机对应源文件完全一致。共 **12/12**个附件下载核验通过（九项用户原件+三/四小型辅助文本，本报告追加后最新辅助文本清单以下载页为准）。
+- 所有附件为 `uploaded`；通过每个API返回的匿名 `browser_download_url` 实际下载到审查目录、重算SHA-256，与本机对应源文件完全一致。本报告追加为附件后共 **13/13** 个附件下载核验通过（九项用户原件+四项小型辅助文本：九项校验、附件名映射、本地复测、本报告）。
 - GitHub上传接口把中文名截断为点号；为保证各客户端可正确下载，五个含中文名附件使用语义相同的ASCII别名，原文件字节未改。原名/新名映射保存在 `release-manifest.json`；首次中文名残片仅属本次刚创建的预发布附件，已删除并用ASCII重新上传，未触碰任何旧版Release资产。
 
 | GitHub 实际附件（匿名回验） | 原交付名 | 字节 | 下载SHA匹配 |
