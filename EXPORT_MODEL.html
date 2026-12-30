@@ -11,7 +11,7 @@ window.doExport=async()=>{
  const root=lab.root||scene;
  root.traverse(obj=>{if(obj.userData.terminalId)obj.visible=false;});
  root.updateMatrixWorld(true);
- const buffer=await new GLTFExporter().parseAsync(root,{binary:true,onlyVisible:true,maxTextureSize:1024});
+ const buffer=await new GLTFExporter().parseAsync(root,{binary:true,onlyVisible:true,maxTextureSize:2048});
  return new Blob([buffer],{type:'model/gltf-binary'});
 };
 document.querySelector('#export').onclick=async()=>{

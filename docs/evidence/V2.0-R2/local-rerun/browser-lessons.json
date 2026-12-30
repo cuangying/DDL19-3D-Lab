@@ -1,0 +1,5295 @@
+{
+  "suite": "r2qa-r2-lessons-offline-ourcheck",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scope": "Linux Chromium, SwiftShader software WebGL. Mouse/keyboard/touch CDP input only. No direct simulator or scene model mutation. Physical devices NOT TESTED.",
+  "cases": [
+    {
+      "name": "delta 从空白接线/送电/按键/断电及18旗标逐状态",
+      "result": "PASS",
+      "evidence": {
+        "wiring": {
+          "score": 100,
+          "wires": 6,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "接线、未送电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "送电",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "断电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          }
+        ],
+        "shaftRotation": [
+          {
+            "before": 0,
+            "whileMotorRunning": 1.08375
+          }
+        ],
+        "shaftAfterStop": [
+          1.08375,
+          1.08375
+        ]
+      }
+    },
+    {
+      "name": "jog 从空白接线/送电/按键/断电及18旗标逐状态",
+      "result": "PASS",
+      "evidence": {
+        "wiring": {
+          "score": 100,
+          "wires": 12,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "接线、未送电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "送电",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "SB1 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                true,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB1 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "断电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          }
+        ],
+        "shaftRotation": [
+          {
+            "before": 1.08375,
+            "whileMotorRunning": 1.75875
+          }
+        ],
+        "shaftAfterStop": [
+          1.75875,
+          1.75875
+        ]
+      }
+    },
+    {
+      "name": "hold 从空白接线/送电/按键/断电及18旗标逐状态",
+      "result": "PASS",
+      "evidence": {
+        "wiring": {
+          "score": 100,
+          "wires": 15,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "接线、未送电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "送电",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "SB1 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                true,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB1 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB2 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                true,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB2 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "断电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          }
+        ],
+        "shaftRotation": [
+          {
+            "before": 2.2589999999999986,
+            "whileMotorRunning": 2.6220000000000026
+          }
+        ],
+        "shaftAfterStop": [
+          3.25875,
+          3.25875
+        ]
+      }
+    },
+    {
+      "name": "reverse 从空白接线/送电/按键/断电及18旗标逐状态",
+      "result": "PASS",
+      "evidence": {
+        "wiring": {
+          "score": 100,
+          "wires": 12,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "接线、未送电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "送电",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "SB1 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                true,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": -1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB1 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "断电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          }
+        ],
+        "shaftRotation": [
+          {
+            "before": 3.25875,
+            "whileMotorRunning": 2.58375
+          }
+        ],
+        "shaftAfterStop": [
+          2.58375,
+          2.58375
+        ]
+      }
+    },
+    {
+      "name": "contactorInterlock 从空白接线/送电/按键/断电及18旗标逐状态",
+      "result": "PASS",
+      "evidence": {
+        "wiring": {
+          "score": 100,
+          "wires": 28,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "接线、未送电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "送电",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "SB1 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                true,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB1 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB3 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                true
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0.415
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB3 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB2 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                true,
+                false
+              ],
+              "coils": [
+                false,
+                true
+              ],
+              "motor": true,
+              "direction": -1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB2 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                true
+              ],
+              "motor": true,
+              "direction": -1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB3 反向停止按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                true
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0.415
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB3 反向停止松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "断电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          }
+        ],
+        "shaftRotation": [
+          {
+            "before": 2.58375,
+            "whileMotorRunning": 3.25875
+          }
+        ],
+        "shaftAfterStop": [
+          2.668499999999994,
+          2.668499999999994
+        ]
+      }
+    },
+    {
+      "name": "buttonInterlock 从空白接线/送电/按键/断电及18旗标逐状态",
+      "result": "PASS",
+      "evidence": {
+        "wiring": {
+          "score": 100,
+          "wires": 28,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "接线、未送电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "送电",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "SB1 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                true,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB1 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB3 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                true
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0.415
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB3 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB2 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                true,
+                false
+              ],
+              "coils": [
+                false,
+                true
+              ],
+              "motor": true,
+              "direction": -1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB2 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                true
+              ],
+              "motor": true,
+              "direction": -1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB3 反向停止按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                true
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0.415
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB3 反向停止松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "断电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          }
+        ],
+        "shaftRotation": [
+          {
+            "before": 2.668499999999994,
+            "whileMotorRunning": 3.343499999999994
+          }
+        ],
+        "shaftAfterStop": [
+          2.6692499999999972,
+          2.6692499999999972
+        ]
+      }
+    },
+    {
+      "name": "doubleInterlock 从空白接线/送电/按键/断电及18旗标逐状态",
+      "result": "PASS",
+      "evidence": {
+        "wiring": {
+          "score": 100,
+          "wires": 30,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "接线、未送电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "送电",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          },
+          {
+            "action": "SB1 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                true,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB1 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB3 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                true
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0.415
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB3 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB2 按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                true,
+                false
+              ],
+              "coils": [
+                false,
+                true
+              ],
+              "motor": true,
+              "direction": -1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB2 松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                true
+              ],
+              "motor": true,
+              "direction": -1,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "SB3 反向停止按住",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                true
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0.415
+                }
+              ],
+              "changedFromPrevious": 8
+            }
+          },
+          {
+            "action": "SB3 反向停止松手",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 2
+            }
+          },
+          {
+            "action": "断电",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "contacts": {
+              "flags": [
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜KM2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB1 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB2 常闭",
+                  "rotation": 0
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常开",
+                  "rotation": 0.415
+                },
+                {
+                  "name": "虚拟触点示教片｜SB3 常闭",
+                  "rotation": 0
+                }
+              ],
+              "changedFromPrevious": 0
+            }
+          }
+        ],
+        "shaftRotation": [
+          {
+            "before": 2.6692499999999972,
+            "whileMotorRunning": 3.344249999999997
+          }
+        ],
+        "shaftAfterStop": [
+          2.669250000000025,
+          2.669250000000025
+        ]
+      }
+    }
+  ],
+  "browserVersion": "159.0.8154.109",
+  "offlineSHA256": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57",
+  "UTC": "2026-12-30T14:57:50.978953+00:00",
+  "contexts": [
+    {
+      "viewport": {
+        "w": 1080,
+        "h": 765,
+        "dpr": 0.550000011920929,
+        "overflow": 0
+      },
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "readyWallMs": 2108.14,
+      "stats": {
+        "frames": 2,
+        "calls": 228,
+        "triangles": 122332,
+        "terminals": 50,
+        "quality": "high",
+        "pixelRatio": 0.550000011920929,
+        "drawingBuffer": [
+          356,
+          218
+        ],
+        "webgl": true,
+        "contextLost": false
+      },
+      "errorLog": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "external": []
+      }
+    }
+  ],
+  "summary": {
+    "PASS": 7,
+    "FAIL": 0
+  }
+}

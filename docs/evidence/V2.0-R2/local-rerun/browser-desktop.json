@@ -1,0 +1,325 @@
+{
+  "suite": "r2qa-r2-desktop-offline-ourcheck",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scope": "Linux Chromium, SwiftShader software WebGL. Mouse/keyboard/touch CDP input only. No direct simulator or scene model mutation. Physical devices NOT TESTED.",
+  "cases": [
+    {
+      "name": "初始化画面、无页面横溢",
+      "result": "PASS",
+      "evidence": {
+        "stats": {
+          "frames": 2,
+          "calls": 228,
+          "triangles": 122332,
+          "terminals": 50,
+          "quality": "high",
+          "pixelRatio": 1,
+          "drawingBuffer": [
+            835,
+            468
+          ],
+          "webgl": true,
+          "contextLost": false
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "3档画质、状态DPR与空闲绘制",
+      "result": "PASS",
+      "evidence": [
+        {
+          "quality": "smooth",
+          "canvas": [
+            835,
+            468,
+            835,
+            468
+          ],
+          "stats": {
+            "frames": 3,
+            "calls": 218,
+            "triangles": 91844,
+            "terminals": 50,
+            "quality": "smooth",
+            "pixelRatio": 1,
+            "drawingBuffer": [
+              835,
+              468
+            ],
+            "webgl": true,
+            "contextLost": false
+          },
+          "idleSample": {
+            "durationMs": 815.6,
+            "frames": 0,
+            "renderedFPS": 0.0,
+            "stats": {
+              "frames": 3,
+              "calls": 218,
+              "triangles": 91844,
+              "terminals": 50,
+              "quality": "smooth",
+              "pixelRatio": 1,
+              "drawingBuffer": [
+                835,
+                468
+              ],
+              "webgl": true,
+              "contextLost": false
+            }
+          }
+        },
+        {
+          "quality": "high",
+          "canvas": [
+            835,
+            468,
+            835,
+            468
+          ],
+          "stats": {
+            "frames": 4,
+            "calls": 228,
+            "triangles": 122332,
+            "terminals": 50,
+            "quality": "high",
+            "pixelRatio": 1,
+            "drawingBuffer": [
+              835,
+              468
+            ],
+            "webgl": true,
+            "contextLost": false
+          },
+          "idleSample": {
+            "durationMs": 812.2,
+            "frames": 0,
+            "renderedFPS": 0.0,
+            "stats": {
+              "frames": 4,
+              "calls": 228,
+              "triangles": 122332,
+              "terminals": 50,
+              "quality": "high",
+              "pixelRatio": 1,
+              "drawingBuffer": [
+                835,
+                468
+              ],
+              "webgl": true,
+              "contextLost": false
+            }
+          }
+        },
+        {
+          "quality": "ultra",
+          "canvas": [
+            1336,
+            748,
+            835,
+            468
+          ],
+          "stats": {
+            "frames": 5,
+            "calls": 228,
+            "triangles": 122332,
+            "terminals": 50,
+            "quality": "ultra",
+            "pixelRatio": 1.6,
+            "drawingBuffer": [
+              1336,
+              748
+            ],
+            "webgl": true,
+            "contextLost": false
+          },
+          "idleSample": {
+            "durationMs": 816.8,
+            "frames": 0,
+            "renderedFPS": 0.0,
+            "stats": {
+              "frames": 5,
+              "calls": 228,
+              "triangles": 122332,
+              "terminals": 50,
+              "quality": "ultra",
+              "pixelRatio": 1.6,
+              "drawingBuffer": [
+                1336,
+                748
+              ],
+              "webgl": true,
+              "contextLost": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "50端子真实逐孔点击选择，独立UI核对每个ID",
+      "result": "PASS",
+      "evidence": {
+        "total": 50,
+        "passed": 50
+      }
+    },
+    {
+      "name": "桌面真实旋转／滚轮缩放／右键平移",
+      "result": "PASS",
+      "evidence": {
+        "initial": [
+          1.1413272763109277,
+          3.942654552621855,
+          11.4897835839136
+        ],
+        "rotate": [
+          -4.559349313250258,
+          6.165152010726294,
+          9.762279481583757
+        ],
+        "zoom": [
+          -3.6851555896306527,
+          5.30134988872534,
+          8.009370723496213
+        ],
+        "pan": [
+          -3.2885677389119303,
+          5.356385021348779,
+          8.18003285535968
+        ]
+      }
+    },
+    {
+      "name": "真实场景点击成线、撤销",
+      "result": "PASS",
+      "evidence": [
+        [
+          "M.A",
+          "M.Z"
+        ]
+      ]
+    },
+    {
+      "name": "电机运行下三档渲染短窗",
+      "result": "PASS",
+      "evidence": [
+        {
+          "quality": "smooth",
+          "sample": {
+            "durationMs": 3014.4,
+            "frames": 55,
+            "renderedFPS": 18.25,
+            "stats": {
+              "frames": 92,
+              "calls": 112,
+              "triangles": 67246,
+              "terminals": 50,
+              "quality": "smooth",
+              "pixelRatio": 1,
+              "drawingBuffer": [
+                835,
+                468
+              ],
+              "webgl": true,
+              "contextLost": false
+            }
+          }
+        },
+        {
+          "quality": "high",
+          "sample": {
+            "durationMs": 3006.7,
+            "frames": 14,
+            "renderedFPS": 4.66,
+            "stats": {
+              "frames": 109,
+              "calls": 117,
+              "triangles": 97248,
+              "terminals": 50,
+              "quality": "high",
+              "pixelRatio": 1,
+              "drawingBuffer": [
+                835,
+                468
+              ],
+              "webgl": true,
+              "contextLost": false
+            }
+          }
+        },
+        {
+          "quality": "ultra",
+          "sample": {
+            "durationMs": 3020.4,
+            "frames": 8,
+            "renderedFPS": 2.65,
+            "stats": {
+              "frames": 119,
+              "calls": 117,
+              "triangles": 99456,
+              "terminals": 50,
+              "quality": "ultra",
+              "pixelRatio": 1.6,
+              "drawingBuffer": [
+                1336,
+                748
+              ],
+              "webgl": true,
+              "contextLost": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "请求及页面异常",
+      "result": "PASS",
+      "evidence": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "external": []
+      }
+    }
+  ],
+  "browserVersion": "159.0.8154.109",
+  "offlineSHA256": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57",
+  "UTC": "2026-12-30T14:57:20.324331+00:00",
+  "contexts": [
+    {
+      "viewport": {
+        "w": 1280,
+        "h": 900,
+        "dpr": 1,
+        "overflow": 0
+      },
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "readyWallMs": 2590.65,
+      "stats": {
+        "frames": 2,
+        "calls": 228,
+        "triangles": 122332,
+        "terminals": 50,
+        "quality": "high",
+        "pixelRatio": 1,
+        "drawingBuffer": [
+          835,
+          468
+        ],
+        "webgl": true,
+        "contextLost": false
+      },
+      "errorLog": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "external": []
+      }
+    }
+  ],
+  "summary": {
+    "PASS": 7,
+    "FAIL": 0
+  }
+}

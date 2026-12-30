@@ -1,0 +1,172 @@
+{
+  "checkedDate": "2026-12-30",
+  "frozen": {
+    "offlineHtml": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57",
+    "modelZip": "f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106",
+    "modelGlbInsideZip": "f4859fbea894a7b41a4e4d6e3110e07373bd3478a743411f13c10b6f76d91788"
+  },
+  "files": {
+    "DDL19-V2.0-R2-Source.zip": {
+      "bytes": 2802440,
+      "sha256": "ab0076dc7c254506e1f670a2d9e82b0cd8624b77d283ae31d1ffbe34707011c4",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0-R2-Model.zip": {
+      "bytes": 2005767,
+      "sha256": "f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0-R2-Offline.html": {
+      "bytes": 826973,
+      "sha256": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0-R2-SHA256.txt": {
+      "bytes": 917,
+      "sha256": "1a53fdea8aa7aae5ab0699a96e5fa2dac75d55fdf9f7fa31235a9ade1d5e728d",
+      "manifestMatch": null
+    },
+    "DDL19-V2.0-R2-精修验收报告.md": {
+      "bytes": 11135,
+      "sha256": "4576230740dcda78a0380802125d96ea665f1ebfa76416fabee7c39ce22cc0d1",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0-R2-QA性能与测试证据.zip": {
+      "bytes": 1596643,
+      "sha256": "d881f4105a4d340cdcfc8138a4db34f2c4cceb95e8d242b8287e6ee0d787e368",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0-R2-同机位证据-R1原版.zip": {
+      "bytes": 3878139,
+      "sha256": "90e50f6911e99c6778aa81a525cfa0dbfcfc5f1145489eace3978f0e0a16af54",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0-R2-同机位证据-R2精修.zip": {
+      "bytes": 2855710,
+      "sha256": "337a94789884604381fea1546d7e673c19254964362f196368c24572e5274071",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0-R2-初轮专项实拍对照.zip": {
+      "bytes": 1450481,
+      "sha256": "a9f120064116a87e171c4794411629b0934bae3d15b9701b5353b2b96f579b2a",
+      "manifestMatch": true
+    }
+  },
+  "archives": {
+    "DDL19-V2.0-R2-Source.zip": {
+      "crcBadFile": null,
+      "fileCount": 64,
+      "dirCount": 0,
+      "uncompressedBytes": 5414715,
+      "topLevel": [
+        "DDL19-V2.0-R2"
+      ],
+      "extensions": {
+        ".py": 10,
+        ".md": 13,
+        ".html": 3,
+        "(none)": 2,
+        ".cmd": 3,
+        ".mjs": 8,
+        ".json": 10,
+        ".png": 8,
+        ".css": 2,
+        ".js": 4,
+        ".patch": 1
+      },
+      "suspiciousNameCount": 0,
+      "duplicateNameCount": 0
+    },
+    "DDL19-V2.0-R2-Model.zip": {
+      "crcBadFile": null,
+      "fileCount": 1,
+      "dirCount": 0,
+      "uncompressedBytes": 5877384,
+      "topLevel": [
+        "DDL19-Lab.glb"
+      ],
+      "extensions": {
+        ".glb": 1
+      },
+      "suspiciousNameCount": 0,
+      "duplicateNameCount": 0
+    },
+    "DDL19-V2.0-R2-QA性能与测试证据.zip": {
+      "crcBadFile": null,
+      "fileCount": 73,
+      "dirCount": 0,
+      "uncompressedBytes": 2839787,
+      "topLevel": [
+        "evidence",
+        "qa",
+        "README-EVIDENCE.md"
+      ],
+      "extensions": {
+        ".log": 20,
+        ".jsonl": 6,
+        ".json": 19,
+        ".png": 6,
+        ".py": 12,
+        ".md": 6,
+        ".sha256": 1,
+        ".mjs": 2,
+        ".patch": 1
+      },
+      "suspiciousNameCount": 0,
+      "duplicateNameCount": 0
+    },
+    "DDL19-V2.0-R2-同机位证据-R1原版.zip": {
+      "crcBadFile": null,
+      "fileCount": 13,
+      "dirCount": 0,
+      "uncompressedBytes": 3894413,
+      "topLevel": [
+        "evidence"
+      ],
+      "extensions": {
+        ".png": 9,
+        ".json": 2,
+        ".log": 2
+      },
+      "suspiciousNameCount": 0,
+      "duplicateNameCount": 0
+    },
+    "DDL19-V2.0-R2-同机位证据-R2精修.zip": {
+      "crcBadFile": null,
+      "fileCount": 13,
+      "dirCount": 0,
+      "uncompressedBytes": 2872782,
+      "topLevel": [
+        "evidence"
+      ],
+      "extensions": {
+        ".png": 9,
+        ".json": 2,
+        ".log": 2
+      },
+      "suspiciousNameCount": 0,
+      "duplicateNameCount": 0
+    },
+    "DDL19-V2.0-R2-初轮专项实拍对照.zip": {
+      "crcBadFile": null,
+      "fileCount": 9,
+      "dirCount": 0,
+      "uncompressedBytes": 1499224,
+      "topLevel": [
+        "evidence",
+        "qa",
+        "README-EVIDENCE.md"
+      ],
+      "extensions": {
+        ".png": 4,
+        ".json": 4,
+        ".md": 1
+      },
+      "suspiciousNameCount": 0,
+      "duplicateNameCount": 0
+    }
+  },
+  "manifestMissingFromDelivery": [
+    "DDL19-V2.0-R2-同机位九图对照.jpg"
+  ]
+}

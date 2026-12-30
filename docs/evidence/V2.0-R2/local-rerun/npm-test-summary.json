@@ -1,0 +1,10 @@
+{
+  "command": "node --test circuit.test.mjs extension.test.mjs",
+  "node": "v22.24.0",
+  "tests": 46,
+  "pass": 46,
+  "fail": 0,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0
+}
