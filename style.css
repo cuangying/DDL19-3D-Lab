@@ -8,3 +8,8 @@ dialog{color:var(--ink);border:1px solid #ccd9cd;border-radius:14px;padding:16px
 #extension-panel{margin-top:12px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 14px}#extension-panel summary{font-size:12px;font-weight:650;color:#486450;cursor:pointer}#extensions{margin-top:10px}.focused #extension-panel{display:none}.helpBox{border:1px solid var(--line);padding:8px 12px;border-radius:8px;margin-bottom:10px;background:#f0f4ed}.helpBox p{margin:4px 0}.termMenu button.sel{background:#d5ead8;box-shadow:inset 0 0 0 1px #659473}.termMenu button.suggested{border:1px solid #b99855}.holdNote{margin:9px 0 0;font-size:11px;line-height:1.5}.failstage{display:flex;align-items:center;justify-content:center;height:100%;text-align:center;color:#486252}
 
 .stepHead #previewWire{font:inherit;font-size:11px;color:var(--green,#215c47);background:transparent;border:1px solid #a5b9a5;border-radius:5px;padding:3px 7px;min-height:26px;cursor:pointer}.stepHead #previewWire[aria-pressed="false"]{color:#6f786f;border-style:dashed}.stepHead #previewWire:disabled{opacity:.45}
+
+/* Refinement quality selector, distinct from camera controls. */
+#quality{min-width:60px;border:1px solid var(--line);border-radius:6px;padding:4px 5px;background:#f4f7f2;}
+@media(max-width:700px){.tools #view{max-width:105px}.tools #quality{min-width:52px;max-width:65px;padding:3px 2px}.sectitle{white-space:nowrap}.tools{flex-shrink:0}}
+@media(max-width:360px){.stagebar{padding:0 5px}.sectitle{font-size:10px}.tools #view{max-width:88px}.tools .iconbtn{width:25px}}

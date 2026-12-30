@@ -11,27 +11,48 @@ function icon(id){const ns='http://www.w3.org/2000/svg',s=document.createElement
 let mode='guide',sim=new Simulator(EXERCISES[0].id),selected=null,shownResult=null,toastTimer,modalView='',ext=null;
 const view=$('viewport'), scene=new THREE.Scene(), background=0xe9efeb;
 scene.background=new THREE.Color(background);
-const light=new THREE.HemisphereLight(0xf9fff8,0xb5c3bc,1.95);scene.add(light);
-const sun=new THREE.DirectionalLight(0xfff0d9,2.15);sun.position.set(-5,8,9);scene.add(sun);
-const fill=new THREE.DirectionalLight(0xc7e5f3,.95);fill.position.set(5,3,4);scene.add(fill);
+const light=new THREE.HemisphereLight(0xfffdf8,0xa4adb2,.76);scene.add(light);
+const sun=new THREE.DirectionalLight(0xfff5e8,2.35);sun.position.set(-6,9,6);scene.add(sun);sun.castShadow=true;sun.shadow.camera.left=-6.3;sun.shadow.camera.right=6.3;sun.shadow.camera.top=6;sun.shadow.camera.bottom=-6;sun.shadow.camera.near=.5;sun.shadow.camera.far=30;sun.shadow.mapSize.set(1024,1024);sun.shadow.normalBias=.012;sun.shadow.bias=-.00011;sun.shadow.radius=2;
+const fill=new THREE.DirectionalLight(0xe7efff,.68);fill.position.set(5,3,4);scene.add(fill);
 const labModel=buildLab(THREE,scene),terms=labModel.terminals,groups=new Map();
 for(const id of terms.keys()){const k=id.split('.')[0];if(!groups.has(k))groups.set(k,[]);groups.get(k).push(id)}
 const groupName=k=>k==='P'?'三相电源':k==='M'?'电动机':k[0]==='K'?'接触器 KM'+k[1]:'按钮 SB'+k[1];
 const clr=id=>{const v=terms.get(id)?.color;if(v===undefined)return '#4e8672';try{return '#'+new THREE.Color(v).getHexString()}catch{return '#4e8672'}};
 const camera=new THREE.PerspectiveCamera(36,1,.025,150),target=new THREE.Vector3(0,1.66,.62),cameraDir=new THREE.Vector3(.105,.21,1).normalize();
 let renderer=null,controls=null,frameHandle=0,needsRender=true,renderedFrames=0,contextLost=false,focusedModule='',onlyOnceError=false;
+const QUALITY={smooth:{dpr:1,pixels:850000,wireRadial:5,wireFactor:.7,fps:24,environment:false,shadow:false},high:{dpr:1.5,pixels:1800000,wireRadial:8,wireFactor:1,fps:31,environment:true,shadow:true},ultra:{dpr:2,pixels:3200000,wireRadial:10,wireFactor:1.35,fps:45,environment:true,shadow:true}};
+let wireSignature=null;
+let quality=matchMedia('(pointer:coarse)').matches||innerWidth<760?'smooth':'high',environmentTex=null;
+// Locally generated neutral workshop reflection field (no external image or estimated physical light values).
+function makeEnvironment(){
+  // Soft-edged virtual lightboxes rather than painted highlights. Procedural linear HDR reflection field.
+  const w=256,h=128,data=new Float32Array(w*h*4);
+  const smooth=(a,b,x)=>{let t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)};
+  const band=(x,a,b,f)=>smooth(a-f,a+f,x)*(1-smooth(b-f,b+f,x));
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+    const v=y/(h-1),u=x/w,sky=Math.max(0,1-v),lightbox=band(v,.115,.235,.018)*(band(u,.065,.31,.026)+band(u,.53,.765,.026))*3.25;
+    const side=band(u,.36,.43,.012)*band(v,.29,.64,.03)*1.76;
+    const top=Math.exp(-Math.pow((v-.075)/.05,2))*.52;
+    const c=.11+.32*sky+lightbox+side+top,i=(y*w+x)*4;
+    data[i]=c*1.018;data[i+1]=c;data[i+2]=c*.982;data[i+3]=1;
+  }
+  const t=new THREE.DataTexture(data,w,h,THREE.RGBAFormat,THREE.FloatType);t.mapping=THREE.EquirectangularReflectionMapping;t.colorSpace=THREE.LinearSRGBColorSpace;t.needsUpdate=true;return t;
+}
+function sizeRenderer(){if(!renderer)return;const q=QUALITY[quality],w=Math.max(view.clientWidth,1),h=Math.max(view.clientHeight,1);renderer.setPixelRatio(Math.min(quality==='ultra'?Math.max(1.6,devicePixelRatio||1):devicePixelRatio||1,q.dpr,Math.sqrt(q.pixels/(w*h))));renderer.setSize(w,h,false);}
+function applyQuality(next,redraw=true){if(!QUALITY[next])return;quality=next;$('quality').value=quality;const q=QUALITY[quality];if(renderer){if(q.environment&&!environmentTex){try{environmentTex=makeEnvironment()}catch(e){console.warn('Reflection field unavailable',e)}}scene.environment=q.environment?environmentTex:null;scene.environmentIntensity=.55;renderer.shadowMap.enabled=q.shadow;const shadowSize=quality==='ultra'?1536:768;if(sun.shadow.mapSize.x!==shadowSize){sun.shadow.map?.dispose();sun.shadow.map=null;sun.shadow.mapSize.set(shadowSize,shadowSize);}renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;labModel.root.traverse(o=>{if(o.isMesh&&!o.userData.terminalId&&o.material?.visible!==false&&!o.material?.transparent){o.castShadow=q.shadow&&!o.material?.map;o.receiveShadow=q.shadow;o.material.needsUpdate=true;}});labModel.setDetail?.(quality);sizeRenderer();}if(redraw){buildWires();needsRender=true;}}
 const wireLayer=new THREE.Group();scene.add(wireLayer);const ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),tmpVec=new THREE.Vector3();let hint=null,previewOn=true,ghost=null;
 const pinNodes=[$('pinA'),$('pinB')],pinIds=[null,null];
 function ring(color){const c=document.createElement('canvas');c.width=c.height=96;const ctx=c.getContext('2d');ctx.strokeStyle='#ffffff';ctx.lineWidth=16;ctx.beginPath();ctx.arc(48,48,32,0,Math.PI*2);ctx.stroke();ctx.strokeStyle=color;ctx.lineWidth=8;ctx.stroke();const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;const m=new THREE.SpriteMaterial({map:tex,transparent:true,depthWrite:false,depthTest:false,toneMapped:false});const sprite=new THREE.Sprite(m);sprite.visible=false;sprite.renderOrder=50;scene.add(sprite);return sprite}
 const rings=[ring('#257555'),ring('#d79828')];
-try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:'default'});renderer.setClearColor(background);renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.65));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.domElement.setAttribute('aria-label','可旋转的三维虚拟实训台，点击两个插孔接线');view.prepend(renderer.domElement);controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=false;controls.minDistance=1.8;controls.maxDistance=79;controls.maxPolarAngle=Math.PI*.91;controls.zoomSpeed=.83;controls.panSpeed=.8;controls.rotateSpeed=.65;controls.addEventListener('change',()=>{needsRender=true});$('loadState').hidden=true}
+try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:'default'});renderer.setClearColor(background);renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.65));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.02;renderer.domElement.setAttribute('aria-label','可旋转的三维虚拟实训台，点击两个插孔接线');view.prepend(renderer.domElement);controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=false;controls.minDistance=1.8;controls.maxDistance=79;controls.maxPolarAngle=Math.PI*.91;controls.zoomSpeed=.83;controls.panSpeed=.8;controls.rotateSpeed=.65;controls.addEventListener('change',()=>{needsRender=true});$('loadState').hidden=true;applyQuality(quality,false)}
 catch(e){$('loadState').textContent='此浏览器未能启动三维图形。仍可通过「选插孔」完成电路练习。';view.querySelector('.camtip').hidden=true}
-function fit(k=''){if(!renderer)return;const w=Math.max(view.clientWidth,1),h=Math.max(view.clientHeight,1),asp=w/h;camera.aspect=asp;camera.updateProjectionMatrix();const full=!k||!groups.has(k);let center=target.clone(),bw=11.5,bh=5.4;
- if(!full){const box=new THREE.Box3();for(const id of groups.get(k))box.expandByPoint(terms.get(id).position);center=box.getCenter(new THREE.Vector3());const size=box.getSize(new THREE.Vector3());bw=Math.max(1.5,size.x+.9);bh=Math.max(1.15,size.y+1.25);if(k==='M'){bw=Math.max(2,bw);bh=Math.max(1.8,bh)}}
+function fit(k=''){if(!renderer)return;const w=Math.max(view.clientWidth,1),h=Math.max(view.clientHeight,1),asp=w/h;camera.aspect=asp;camera.updateProjectionMatrix();const deviceFocus={panel19:[.30,1.79,.06,4.65,4.32],panel19a:[3.85,1.79,.06,2.62,4.32],panel01:[-3.55,1.94,.06,3.46,3.42],motorBody:[2.93,.58,1.55,2.6,1.9],km1Detail:[.30,2.766,.16,1.04,1.02],km2Detail:[.30,1.588,.16,1.04,1.02],km3Detail:[3.846,2.67,.13,.94,.98],jackDetail:[-1.20,2.856,.05,.55,.57]};const full=!k||(!groups.has(k)&&!deviceFocus[k]);let center=target.clone(),bw=11.5,bh=5.4;
+ if(deviceFocus[k]){const [x,y,z,w,h]=deviceFocus[k];center.set(x,y,z);bw=w;bh=h;}
+ if(!full&&groups.has(k)){const box=new THREE.Box3();for(const id of groups.get(k))box.expandByPoint(terms.get(id).position);center=box.getCenter(new THREE.Vector3());const size=box.getSize(new THREE.Vector3());bw=Math.max(1.5,size.x+.9);bh=Math.max(1.15,size.y+1.25);if(k==='M'){bw=Math.max(2,bw);bh=Math.max(1.8,bh)}}
  const halfFov=camera.fov*Math.PI/360,dist=1.04*Math.max(bh/(2*Math.tan(halfFov)),bw/(asp*2*Math.tan(halfFov)))+(full?.85:.5);
- const dir=k==='M'?new THREE.Vector3(.01,1,.75).normalize():cameraDir;
- camera.position.copy(center).addScaledVector(dir,dist);controls.target.copy(center);controls.update();camera.updateMatrixWorld();focusedModule=k||'';needsRender=true}
-function onResize(){if(!renderer)return;const w=view.clientWidth,h=view.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);fit(focusedModule);needsRender=true}
+ const dir=k==='M'?new THREE.Vector3(.01,1,.75).normalize():k==='motorBody'?new THREE.Vector3(.36,.56,1).normalize():k==='B3'?new THREE.Vector3(-.72,.16,1).normalize():k==='panel19a'?new THREE.Vector3(.53,.12,1).normalize():k==='km3Detail'?new THREE.Vector3(.22,.10,1).normalize():k.endsWith('Detail')?new THREE.Vector3(.21,.10,1).normalize():cameraDir;
+ controls.minDistance=k.endsWith('Detail')?.54:full?1.8:.9;camera.position.copy(center).addScaledVector(dir,dist);controls.target.copy(center);controls.update();camera.updateMatrixWorld();focusedModule=k||'';needsRender=true}
+function onResize(){if(!renderer)return;const w=view.clientWidth,h=view.clientHeight;if(!w||!h)return;sizeRenderer();fit(focusedModule);needsRender=true}
 if(renderer){if(window.ResizeObserver)new ResizeObserver(onResize).observe(view);else window.addEventListener('resize',onResize);onResize()}
 const drawables=[];const terminalByObject=new Map(),buttonByObject=new Map();
 function indexObject(obj,map,key){if(!obj)return;drawables.push(obj);obj.traverse(n=>map.set(n,key))}
@@ -41,7 +62,7 @@ function hit(x,y){if(!renderer||contextLost)return null;const r=renderer.domElem
  // A selectable proxy must not be behind opaque physical geometry.
  // Test only the lab model on actual pointer interaction, never per frame.
  const candidate=ray.intersectObjects(drawables,true)[0];if(!candidate)return null;
- const occluder=ray.intersectObject(labModel.root,true).find(h=>{const o=h.object;if(!o.visible||terminalByObject.has(o))return false;const m=Array.isArray(o.material)?o.material:[o.material];return m.some(x=>x&&x.visible!==false&&!x.transparent)});
+ const occluder=ray.intersectObject(labModel.root,true).find(h=>{const o=h.object;for(let n=o;n;n=n.parent)if(!n.visible)return false;if(terminalByObject.has(o))return false;const m=Array.isArray(o.material)?o.material:[o.material];return m.some(x=>x&&x.visible!==false&&!x.transparent)});
  if(occluder&&occluder.distance<candidate.distance-.015)return null;
  let o=candidate.object;while(o){if(terminalByObject.has(o))return {term:terminalByObject.get(o)};if(buttonByObject.has(o))return {btn:parseInt(buttonByObject.get(o).slice(1),10)-1};o=o.parent}return null}
 function projected(id){if(!terms.has(id)||!renderer)return null;const pos=tmpVec.copy(terms.get(id).position).project(camera),r=renderer.domElement.getBoundingClientRect();return {x:r.left+(pos.x*.5+.5)*r.width,y:r.top+(-pos.y*.5+.5)*r.height,visible:Math.abs(pos.x)<=1&&Math.abs(pos.y)<=1&&pos.z>=-1&&pos.z<=1}}
@@ -63,11 +84,48 @@ function preview(){
  const g=new THREE.BufferGeometry().setFromPoints(curve.getPoints(48)),mat=new THREE.LineDashedMaterial({color:0x16664f,dashSize:.105,gapSize:.068,opacity:.95,transparent:true,depthTest:false,depthWrite:false,toneMapped:false});
  ghost=new THREE.Line(g,mat);ghost.computeLineDistances();ghost.renderOrder=45;ghost.name='当步虚线预览（非接线）';scene.add(ghost);needsRender=true}
 $('previewWire').onclick=()=>{previewOn=!previewOn;preview();needsRender=true};
-function buildWires(){while(wireLayer.children.length){const c=wireLayer.children[0];wireLayer.remove(c);c.geometry.dispose();c.material.dispose()}for(let i=0;i<sim.wires.length;i++){const {a,b,color}=sim.wires[i];if(!terms.has(a)||!terms.has(b))continue;const p=terms.get(a).position.clone(),q=terms.get(b).position.clone(),d=p.distanceTo(q),depth=Math.min(1.05,.23+d*.12)+(i%4)*.045;
- const mid=p.clone().lerp(q,.5);mid.z+=depth;mid.y-=Math.min(.45,d*.085);
- const v1=p.clone();v1.z+=a.startsWith('M.')?.08:.21;v1.y+=a.startsWith('M.')?.22:0;
- const v2=q.clone();v2.z+=b.startsWith('M.')?.08:.21;v2.y+=b.startsWith('M.')?.22:0;
- const path=new THREE.CatmullRomCurve3([p,v1,mid,v2,q],false,'centripetal'),geom=new THREE.TubeGeometry(path,Math.max(12,Math.min(36,Math.ceil(d*6))),.027,6,false),mat=new THREE.MeshStandardMaterial({color,roughness:.68,metalness:.06});wireLayer.add(new THREE.Mesh(geom,mat))}needsRender=true}
+// One watertight variable-radius tube per visual lead. The centerline and its endpoints retain R1 geometry.
+function buildLeadGeometry(path,qualityOpt){
+ const len=path.getLength(),plug=Math.min(.245,len*.30),radial=qualityOpt.wireRadial,
+ segments=Math.max(14,Math.min(64,Math.ceil(len*9*qualityOpt.wireFactor)));
+ // Arc-length ring positions ensure plug details do not disappear on long cables.
+ const stops=new Set(Array.from({length:segments+1},(_,j)=>j/segments));
+ const profile=radial<=5?[[0,.036,.75],[.07,.052,1],[.36,.056,1],[.57,.050,1],[.76,.039,.83],[1,.027,1]]:
+ [[0,.035,.72],[.06,.050,.90],[.13,.056,1],[.38,.056,1],[.43,.052,.9],[.50,.048,1],[.56,.045,.90],[.59,.045,.90],[.62,.049,1],[.66,.045,.9],[.70,.041,.88],[.73,.045,1],[.77,.041,.9],[.80,.037,.87],[.84,.041,1],[.88,.037,.9],[.93,.032,1],[1,.027,1]];
+ for(const [f] of profile){const u=f*plug/len;stops.add(u);stops.add(1-u);}
+ const sample=[...stops].sort((a,b)=>a-b).filter((u,i,arr)=>!i||u-arr[i-1]>1e-6);
+ function radiusAt(u){const f=Math.min(u,1-u)*len/plug;if(f>=1)return [.027,1];let i=1;while(i<profile.length-1&&profile[i][0]<f)i++;const a=profile[i-1],b=profile[i],t=(f-a[0])/(b[0]-a[0]);return [a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];}
+ const pos=[],colors=[],idx=[],normal=new THREE.Vector3(),binormal=new THREE.Vector3(),prev=new THREE.Vector3(),axis=new THREE.Vector3(),pt=new THREE.Vector3(),rpt=new THREE.Vector3(),rot=new THREE.Quaternion();
+ sample.forEach((u,j)=>{
+   path.getPointAt(u,pt);path.getTangentAt(u,axis).normalize();
+   if(j===0){normal.set(Math.abs(axis.y)<.8?0:1,Math.abs(axis.y)<.8?1:0,0);normal.addScaledVector(axis,-normal.dot(axis)).normalize();}
+   else{rot.setFromUnitVectors(prev,axis);normal.applyQuaternion(rot).addScaledVector(axis,-normal.dot(axis)).normalize();}
+   binormal.crossVectors(axis,normal).normalize();prev.copy(axis);
+   const [r,shade]=radiusAt(u);
+   for(let k=0;k<radial;k++){const a=k/radial*Math.PI*2;rpt.copy(pt).addScaledVector(normal,r*Math.cos(a)).addScaledVector(binormal,r*Math.sin(a));pos.push(rpt.x,rpt.y,rpt.z);colors.push(shade,shade,shade);}
+ });
+ for(let j=0;j<sample.length-1;j++)for(let k=0;k<radial;k++){const a=j*radial+k,b=j*radial+(k+1)%radial,c=(j+1)*radial+k,d=(j+1)*radial+(k+1)%radial;idx.push(a,b,c,b,d,c);}
+ const first=pos.length/3;path.getPointAt(0,pt);pos.push(pt.x,pt.y,pt.z);colors.push(.72,.72,.72);
+ const last=pos.length/3;path.getPointAt(1,pt);pos.push(pt.x,pt.y,pt.z);colors.push(.72,.72,.72);
+ const end=(sample.length-1)*radial;
+ for(let k=0;k<radial;k++){let n=(k+1)%radial;idx.push(first,n,k,last,end+k,end+n);}
+ const geom=new THREE.BufferGeometry();geom.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geom.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));geom.setIndex(idx);geom.computeVertexNormals();geom.computeBoundingSphere();return geom;
+}
+function buildWires(){
+ const signature=JSON.stringify([quality,sim.wires.map(({a,b,color})=>[a,b,color])]);if(signature===wireSignature)return;wireSignature=signature;
+ while(wireLayer.children.length){const c=wireLayer.children[0];wireLayer.remove(c);c.geometry.dispose();c.material.dispose()}
+ for(let i=0;i<sim.wires.length;i++){
+  const {a,b,color}=sim.wires[i];if(!terms.has(a)||!terms.has(b))continue;
+  const p=terms.get(a).position.clone(),q=terms.get(b).position.clone(),d=p.distanceTo(q),depth=Math.min(1.05,.23+d*.12)+(i%4)*.045;
+  const mid=p.clone().lerp(q,.5);mid.z+=depth;mid.y-=Math.min(.45,d*.085);
+  const v1=p.clone();v1.z+=a.startsWith('M.')?.08:.21;v1.y+=a.startsWith('M.')?.22:0;
+  const v2=q.clone();v2.z+=b.startsWith('M.')?.08:.21;v2.y+=b.startsWith('M.')?.22:0;
+  const path=new THREE.CatmullRomCurve3([p,v1,mid,v2,q],false,'centripetal'),geom=buildLeadGeometry(path,QUALITY[quality]),mat=new THREE.MeshStandardMaterial({color,vertexColors:true,roughness:.42,metalness:0});
+  const wire=new THREE.Mesh(geom,mat);wire.name='仿真导线｜'+a+'→'+b;wire.userData={a,b,anchorA:p.toArray(),anchorB:q.toArray()};wire.castShadow=quality==='ultra';wire.receiveShadow=QUALITY[quality].shadow;wireLayer.add(wire);
+ }
+ if(renderer&&QUALITY[quality].shadow)renderer.shadowMap.needsUpdate=true;
+ needsRender=true;
+}
 function toast(msg){$('toast').textContent=msg;$('toast').classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('visible'),2350)}
 function clearFeedback(){shownResult=null;$('result').hidden=true;$('result').replaceChildren()}
 function feedback(t,pass=false){const f=$('result');f.hidden=false;f.classList.toggle('good',pass);f.textContent=t}
@@ -97,7 +155,7 @@ if(renderer){const c=renderer.domElement;
  c.addEventListener('pointerup',e=>{const p=activePointers.get(e.pointerId);release(e.pointerId);activePointers.delete(e.pointerId);if(!p||p.multi||p.drag||p.button||e.button!==0||Math.hypot(e.clientX-p.x,e.clientY-p.y)>7)return;
  const h=hit(e.clientX,e.clientY);if(h?.term)choose(h.term);else if(h?.btn!=null)toast('虚拟断电。接线检查后可模拟送电。')},{capture:true});
  for(const n of ['pointercancel','lostpointercapture'])c.addEventListener(n,e=>{release(e.pointerId);activePointers.delete(e.pointerId)});
- c.addEventListener('webglcontextlost',e=>{e.preventDefault();contextLost=true;sim.setPower(false);releaseButtons();refresh();$('loadState').hidden=false;$('loadState').textContent='图形上下文已暂停，已模拟断电；仍可使用插孔列表。'});c.addEventListener('webglcontextrestored',()=>{contextLost=false;$('loadState').hidden=true;onResize();needsRender=true})
+ c.addEventListener('webglcontextlost',e=>{e.preventDefault();contextLost=true;sim.setPower(false);releaseButtons();refresh();$('loadState').hidden=false;$('loadState').textContent='图形上下文已暂停，已模拟断电；仍可使用插孔列表。'});c.addEventListener('webglcontextrestored',()=>{contextLost=false;$('loadState').hidden=true;renderer.shadowMap.needsUpdate=true;onResize();needsRender=true})
 }
 window.addEventListener('pointerup',e=>release(e.pointerId));window.addEventListener('pointercancel',e=>release(e.pointerId));window.addEventListener('blur',()=>{held.clear();activePointers.clear();if(controls)controls.enabled=true;releaseButtons()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){held.clear();activePointers.clear();if(controls)controls.enabled=true;releaseButtons();sim.setPower(false);refresh()}else needsRender=true});
@@ -125,14 +183,14 @@ function drawTermMenu(){const pre=$('dialogBody').scrollTop,body=openDlg('选择
  function filter(){filterGroup=sg.value;filterText=inp.value;content.replaceChildren();let any=false;for(const [k,ids] of groups){if(filterGroup&&filterGroup!==k)continue;const matches=ids.filter(id=>(terminalLabel(id)+' '+id).toLowerCase().includes(filterText.toLowerCase()));if(!matches.length)continue;any=true;content.append(el('h3','',groupName(k)));const grid=el('div','termMenu');for(const id of matches){const b=el('button',id===selected?'sel':mode==='guide'&&hint&&(id===hint.a||id===hint.b)?'suggested':''),i=el('i');i.style.backgroundColor=clr(id);b.dataset.term=id;b.append(i,terminalLabel(id),el('small','',id+' · 仿真编号'));b.onclick=()=>{const had=selected;choose(id);if(!had||selected){drawTermMenu()}else{closeDlg()}};grid.append(b)}content.append(grid)}if(!any)content.append(el('p','','没有匹配的插孔。'))}
  sg.onchange=filter;inp.oninput=filter;filter();body.scrollTop=pre}
 $('terminalPick').onclick=()=>{filterText='';filterGroup='';drawTermMenu()};
-$('help').onclick=()=>{const body=openDlg('怎样使用这台虚拟工位','help');for(const [h,t] of [['01 · 看清实训台','拖动背景旋转，滚轮或双指捏合缩放，右键拖动或双指平移。用「整台视图」菜单聚焦器件，房屋图标回到总览。'],['02 · 练习接线','在虚拟断电状态，依次点两个插孔，生成一根可见导线。屏幕小时用「选插孔」按器件操作。引导模式高亮当前两端；考试隐藏提示。'],['03 · 观察动作','检查接线后打开虚拟电源。按住 SB 按钮，观察 KM 吸合和电机转动；松开再比较点动和自锁。改线前先模拟断电。'],['04 · 照片与边界','电机端子按照片显示为上 A、B、C，下 Z、X、Y。L/R 是软件左右位置，不是实物端子编号。DDL-19A 未拍全，不把遮挡插孔作为已核验端子。'],['仅供虚拟教学','本程序不连接任何设备，不替代验电、实物检查和老师现场核验。模型动作、颜色和考试分数都不作为真实高压接线许可。']]){const p=el('div','helpBox');p.append(el('b','',h),el('p','',t));body.append(p)}};
-for(const k of groups.keys())addOption($('view'),k,groupName(k));$('view').onchange=()=>fit($('view').value);$('home').onclick=()=>{$('view').value='';fit('')};
+$('help').onclick=()=>{const body=openDlg('怎样使用这台虚拟工位','help');for(const [h,t] of [['01 · 看清实训台','拖动背景旋转，滚轮或双指捏合缩放，右键拖动或双指平移。用「整台视图」菜单聚焦器件或整块面板，房屋图标回到总览。可切换流畅、高清、极致三档画质；DDL-19A 仅供外观观察。'],['02 · 练习接线','在虚拟断电状态，依次点两个插孔，生成一根可见导线。屏幕小时用「选插孔」按器件操作。引导模式高亮当前两端；考试隐藏提示。'],['03 · 观察动作','检查接线后打开虚拟电源。按住 SB 按钮，观察 KM 吸合和电机转动；松开再比较点动和自锁。改线前先模拟断电。'],['04 · 照片与边界','电机端子按照片显示为上 A、B、C，下 Z、X、Y。L/R 是软件左右位置，不是实物端子编号。DDL-19A 已依新增照片精修，仅展示外观，内部通断及尺寸未核验，不开放接线。'],['仅供虚拟教学','本程序不连接任何设备，不替代验电、实物检查和老师现场核验。模型动作、颜色和考试分数都不作为真实高压接线许可。']]){const p=el('div','helpBox');p.append(el('b','',h),el('p','',t));body.append(p)}};
+for(const k of groups.keys())addOption($('view'),k,groupName(k));for(const [key,label] of [['panel01','DDL-01 面板'],['panel19','DDL-19 面板'],['panel19a','DDL-19A 外观·待核验'],['motorBody','电机外观'],['km1Detail','KM1 外壳特写'],['km2Detail','KM2 外壳特写'],['km3Detail','KM3 外壳特写·待核验'],['jackDetail','插孔特写']])addOption($('view'),key,label);$('view').onchange=()=>fit($('view').value);$('home').onclick=()=>{$('view').value='';fit('')};$('quality').onchange=()=>applyQuality($('quality').value);$('quality').value=quality;
 $('expand').onclick=()=>{document.body.classList.toggle('focused');$('expand').setAttribute('aria-label',document.body.classList.contains('focused')?'退出专注视图':'专注视图');onResize();window.scrollTo({top:0,behavior:'instant'})};window.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').open){if(document.body.classList.contains('focused'))$('expand').click();else if(selected){selected=null;refresh()}}});
 $('extension-panel').addEventListener('toggle',()=>{if($('extension-panel').open){if(!ext)ext=mountExtensions($('extensions'));else ext.refresh?.()}else{ext?.dispose?.();ext=null;$('extensions').replaceChildren()}});
 let last=performance.now(),lastDraw=0;
 function frame(t){frameHandle=requestAnimationFrame(frame);if(document.hidden||!renderer||contextLost)return;const dt=Math.min(.07,Math.max(0,(t-last)*.001));last=t;const active=sim.motor;
- if(active&&t-lastDraw<1000/31)return;if(!needsRender&&!active)return;
+ if(active&&t-lastDraw<1000/QUALITY[quality].fps)return;if(!needsRender&&!active)return;
  // Circuit topology only changes on UI edges; do not rebuild/solve it per frame.
  const state=sim.getState();labModel.update(state,active?Math.min(.09,Math.max(.001,(t-lastDraw)*.001)):0);updatePins();renderer.render(scene,camera);renderedFrames++;lastDraw=t;needsRender=false}
 refresh();if(renderer){onResize();frameHandle=requestAnimationFrame(frame)}
-window.lab={get sim(){return sim},get exerciseId(){return sim.exercise.id},get mode(){return mode},get checked(){return shownResult},get stats(){return {frames:renderedFrames,calls:renderer?.info.render.calls||0,triangles:renderer?.info.render.triangles||0,terminals:terms.size,webgl:!!renderer&&!contextLost,contextLost}},terminalScreen:projected,scene,camera,model:labModel,choose,refresh,fit};
+window.lab={get sim(){return sim},get exerciseId(){return sim.exercise.id},get mode(){return mode},get checked(){return shownResult},get stats(){return {frames:renderedFrames,calls:renderer?.info.render.calls||0,triangles:renderer?.info.render.triangles||0,terminals:terms.size,quality,pixelRatio:renderer?.getPixelRatio()||0,drawingBuffer:renderer?renderer.getDrawingBufferSize(new THREE.Vector2()).toArray():null,webgl:!!renderer&&!contextLost,contextLost}},terminalScreen:projected,scene,camera,model:labModel,choose,refresh,fit};

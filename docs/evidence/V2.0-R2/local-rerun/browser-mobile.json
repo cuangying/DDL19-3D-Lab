@@ -1,0 +1,251 @@
+{
+  "suite": "r2qa-r2-mobile-offline-ourcheck",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scope": "Linux Chromium, SwiftShader software WebGL. Mouse/keyboard/touch CDP input only. No direct simulator or scene model mutation. Physical devices NOT TESTED.",
+  "cases": [
+    {
+      "name": "portrait 视口及真实触控旋转缩放",
+      "result": "PASS",
+      "evidence": {
+        "before": [
+          1.7485600896675497,
+          5.1571201793351,
+          17.272953234929048
+        ],
+        "rotate": [
+          -3.8306287999709805,
+          8.590324952358412,
+          15.782619906605058
+        ],
+        "pinch": [
+          -1.726287415065623,
+          4.7304324742685635,
+          7.330328418070014
+        ],
+        "stats": {
+          "frames": 10,
+          "calls": 169,
+          "triangles": 83484,
+          "terminals": 50,
+          "quality": "smooth",
+          "pixelRatio": 1,
+          "drawingBuffer": [
+            394,
+            348
+          ],
+          "webgl": true,
+          "contextLost": false
+        }
+      }
+    },
+    {
+      "name": "portrait screenshot",
+      "result": "PASS",
+      "evidence": "r2qa-r2-mobile-offline-ourcheck-portrait.png"
+    },
+    {
+      "name": "portrait 15次接线对触屏自锁启动/停止",
+      "result": "PASS",
+      "evidence": {
+        "wiring": {
+          "score": 100,
+          "wires": 15,
+          "complete": true
+        },
+        "held": {
+          "power": true,
+          "pressed": [
+            true,
+            false,
+            false
+          ],
+          "coils": [
+            true,
+            false
+          ],
+          "motor": true,
+          "direction": 1,
+          "fault": "",
+          "time": 0
+        },
+        "released": {
+          "power": true,
+          "pressed": [
+            false,
+            false,
+            false
+          ],
+          "coils": [
+            true,
+            false
+          ],
+          "motor": true,
+          "direction": 1,
+          "fault": "",
+          "time": 0
+        },
+        "stopHeld": {
+          "power": true,
+          "pressed": [
+            false,
+            true,
+            false
+          ],
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false,
+          "direction": 0,
+          "fault": "",
+          "time": 0
+        },
+        "stopReleased": {
+          "power": true,
+          "pressed": [
+            false,
+            false,
+            false
+          ],
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false,
+          "direction": 0,
+          "fault": "",
+          "time": 0
+        }
+      }
+    },
+    {
+      "name": "portrait 网络与页面异常",
+      "result": "PASS",
+      "evidence": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "external": []
+      }
+    },
+    {
+      "name": "landscape 视口及真实触控旋转缩放",
+      "result": "PASS",
+      "evidence": {
+        "before": [
+          0.9702893526384176,
+          3.6005787052768348,
+          9.86085097750874
+        ],
+        "rotate": [
+          -3.394265630673589,
+          6.410446654396305,
+          8.104173390555873
+        ],
+        "pinch": [
+          -1.5266988445685805,
+          3.764652491074782,
+          3.9254286396881826
+        ],
+        "stats": {
+          "frames": 10,
+          "calls": 195,
+          "triangles": 90492,
+          "terminals": 50,
+          "quality": "smooth",
+          "pixelRatio": 1,
+          "drawingBuffer": [
+            661,
+            231
+          ],
+          "webgl": true,
+          "contextLost": false
+        }
+      }
+    },
+    {
+      "name": "landscape screenshot",
+      "result": "PASS",
+      "evidence": "r2qa-r2-mobile-offline-ourcheck-landscape.png"
+    },
+    {
+      "name": "landscape 网络与页面异常",
+      "result": "PASS",
+      "evidence": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "external": []
+      }
+    }
+  ],
+  "browserVersion": "159.0.8154.109",
+  "offlineSHA256": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57",
+  "UTC": "2026-12-30T14:58:19.927316+00:00",
+  "contexts": [
+    {
+      "viewport": {
+        "w": 412,
+        "h": 915,
+        "dpr": 2,
+        "overflow": 0
+      },
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "readyWallMs": 1618.73,
+      "stats": {
+        "frames": 2,
+        "calls": 218,
+        "triangles": 91844,
+        "terminals": 50,
+        "quality": "smooth",
+        "pixelRatio": 1,
+        "drawingBuffer": [
+          394,
+          348
+        ],
+        "webgl": true,
+        "contextLost": false
+      },
+      "errorLog": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "external": []
+      }
+    },
+    {
+      "viewport": {
+        "w": 915,
+        "h": 412,
+        "dpr": 2,
+        "overflow": 0
+      },
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "readyWallMs": 680.2,
+      "stats": {
+        "frames": 2,
+        "calls": 218,
+        "triangles": 91844,
+        "terminals": 50,
+        "quality": "smooth",
+        "pixelRatio": 1,
+        "drawingBuffer": [
+          661,
+          231
+        ],
+        "webgl": true,
+        "contextLost": false
+      },
+      "errorLog": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "external": []
+      }
+    }
+  ],
+  "summary": {
+    "PASS": 7,
+    "FAIL": 0
+  }
+}

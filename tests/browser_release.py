@@ -71,7 +71,9 @@ STATE_JS = r"""
   const s = lab.sim.getState();
   const checked = lab.sim.check();
   let tubeCount = 0;
-  lab.scene.traverse(o => { if (o.geometry && o.geometry.type === 'TubeGeometry') tubeCount++; });
+  // V1 used TubeGeometry; V2 R2 renders insulated wire plugs as named variable-radius
+  // BufferGeometry meshes. Count both so the regression covers the shipped geometry.
+  lab.scene.traverse(o => { if (o.geometry && (o.geometry.type === 'TubeGeometry' || (o.name || '').startsWith('仿真导线｜'))) tubeCount++; });
   const result = document.getElementById('result');
   return {
     exercise: lab.exerciseId, mode: lab.mode, ...s,
