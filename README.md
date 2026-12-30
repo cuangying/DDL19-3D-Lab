@@ -10,7 +10,7 @@
 
 ## 发布状态
 
-- 本目录是独立发布分支 `release/ddl19-v2.0-r2` 上的版本更新，先推送分支并创建 Pull Request，等待维护者/用户验收后再合并 `main`。
+- 本目录是独立发布分支 `release/ddl19-v2.0-r2` 上的版本更新，已创建 Draft Pull Request [#1](https://github.com/cuangying/DDL19-3D-Lab/pull/1)，等待维护者/用户验收后再合并 `main`。
 - **现有 GitHub Pages 线上体验未在本次更新中修改或部署。** 合并前 [原在线地址](https://cuangying.github.io/DDL19-3D-Lab/) 仍由 `main` 的 V1.0.1 提供，不能用它代替 R2 验片；R2 请下载 v2.0-r2 Release 的离线 HTML 或在本分支构建/运行。
 - `v1.0.1` 标签、Release、历史提交和原始发行资产保持不变。V2.0 R1 是本地冻结的上一轮基线，未作为 GitHub 标签/Release 发布；其离线版本、对照图和说明在本地原件及 v2.0-r2 Release 证据中保留。
 
