@@ -6,7 +6,7 @@
 >
 > 模型、铭牌、端子和颜色仅作教学示意；不是照片级、扫描级或实物测绘级数字孪生。照片未核验的内部通断、额定参数、绝缘和安全条件不得依据本软件推定。
 
-[正式版本与下载](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0-r2) · [R2 版本说明与安装](docs/releases/V2.0-R2/RELEASE_NOTES.md) · [QA 与复现](docs/releases/V2.0-R2/QA_TESTING.md) · [模型资产](docs/releases/V2.0-R2/MODEL_ASSETS.md) · [回滚指南](docs/releases/V2.0-R2/ROLLBACK.md)
+[正式版本与下载](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0-r2) · [R2 版本说明与安装](docs/releases/V2.0-R2/RELEASE_NOTES.md) · [QA 与复现](docs/releases/V2.0-R2/QA_TESTING.md) · [模型资产](docs/releases/V2.0-R2/MODEL_ASSETS.md) · [回滚指南](docs/releases/V2.0-R2/ROLLBACK.md) · [发布回验](docs/releases/V2.0-R2/RELEASE_VERIFICATION.md)
 
 ## 发布状态
 
