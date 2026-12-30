@@ -63,7 +63,8 @@
   "additionalHelperAssets": [
     "SHA256SUMS.verified-nine.txt",
     "release-manifest.json",
-    "LOCAL_VALIDATION.md"
+    "LOCAL_VALIDATION.md",
+    "RELEASE_VERIFICATION.md"
   ],
   "attachmentNamingNote": "GitHub附件名仅使用ASCII；sourceName为原始交付文件名，字节与SHA不变。",
   "manifestNote": "原始清单多列未交付的 DDL19-V2.0-R2-同机位九图对照.jpg；九项实际附件见assets"

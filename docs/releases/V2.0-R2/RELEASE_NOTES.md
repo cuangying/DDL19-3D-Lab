@@ -39,7 +39,7 @@ Release 附件直接使用用户交付的九项原文件，不改写其字节。
 | `DDL19-V2.0-R2-Same-Camera-Evidence-R2-Refined.zip` | `DDL19-V2.0-R2-同机位证据-R2精修.zip` | 2,855,710 | `337a94789884604381fea1546d7e673c19254964362f196368c24572e5274071` |
 | `DDL19-V2.0-R2-Initial-Field-Comparison.zip` | `DDL19-V2.0-R2-初轮专项实拍对照.zip` | 1,450,481 | `a9f120064116a87e171c4794411629b0934bae3d15b9701b5353b2b96f579b2a` |
 
-辅助附件：`SHA256SUMS.verified-nine.txt`（仅九个原文件的实算哈希）、`release-manifest.json`（原名/附件名/大小/SHA映射）、`LOCAL_VALIDATION.md`（本次Git整理复测摘要）。原清单自身不列入原清单，其哈希在上表。
+辅助附件：`SHA256SUMS.verified-nine.txt`（仅九个原文件的实算哈希）、`release-manifest.json`（原名/附件名/大小/SHA映射）、`LOCAL_VALIDATION.md`（本次Git整理复测摘要）、`RELEASE_VERIFICATION.md`（实际推送/附件匿名下载回验）。原清单自身不列入原清单，其哈希在上表。
 
 模型 ZIP 的 `f1971…a106` 与其内 GLB `f4859f…1788` 是两级不同校验。
 
