@@ -1,0 +1,66 @@
+{
+  "suite": "candidate-ports",
+  "sha256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+  "OS": "Windows-11-10.0.26300-SP0",
+  "ua": "Chromium CDP Android metrics, not Android or Windows hardware",
+  "method": "Real browser touchscreen.tap, CDP dispatchTouchEvent and keyboard. Model only read. Native select controls for lesson/view/input setup use Playwright select_option; quality receives keyboard events. All electrical and terminal actions use real input.",
+  "cases": [
+    {
+      "name": "50/50 independent touchscreen terminal ray hits",
+      "result": "PASS",
+      "evidence": {
+        "total": 50,
+        "passed": 50,
+        "ledger": "candidate-ports-detail.json"
+      }
+    },
+    {
+      "name": "offline operation without external requests or uncaught page errors",
+      "result": "PASS",
+      "evidence": {
+        "requests": [],
+        "uncaught": []
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "browserVersion": "159.0.8154.109",
+  "initial": {
+    "focused": false,
+    "nativeFullscreen": false,
+    "worksheetVisible": true,
+    "stack": true,
+    "view": [
+      375,
+      332
+    ],
+    "canvas": [
+      375,
+      332,
+      375,
+      332
+    ],
+    "aspect": 1.1295180722891567,
+    "cam": [
+      1.7524818921295744,
+      5.1649637842591485,
+      17.310303734567377
+    ],
+    "frames": 2,
+    "quality": "smooth",
+    "screen": [
+      393,
+      873
+    ],
+    "client": [
+      393,
+      873
+    ],
+    "overflow": 0
+  },
+  "summary": {
+    "PASS": 2,
+    "FAIL": 0
+  }
+}

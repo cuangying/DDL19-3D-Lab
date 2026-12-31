@@ -1,0 +1,282 @@
+[
+  {
+    "inner": [
+      393,
+      850
+    ],
+    "clientWidth": 393,
+    "scrollWidth": 393,
+    "screen": [
+      393,
+      850
+    ],
+    "visual": [
+      393,
+      850,
+      1
+    ],
+    "dpr": 1,
+    "pointerCoarse": true,
+    "portrait": true,
+    "singleRule": true,
+    "workspaceDisplay": "flex",
+    "workspaceCols": "minmax(0px, 1fr) minmax(255px, 30%)",
+    "stage": {
+      "x": 8,
+      "y": 124,
+      "width": 377,
+      "height": 436,
+      "right": 385,
+      "bottom": 560
+    },
+    "worksheet": {
+      "x": 8,
+      "y": 568,
+      "width": 377,
+      "height": 395.671875,
+      "right": 385,
+      "bottom": 963.671875
+    },
+    "viewport": {
+      "x": 9,
+      "y": 165,
+      "width": 375,
+      "height": 323,
+      "right": 384,
+      "bottom": 488
+    },
+    "canvas": {
+      "x": 9,
+      "y": 165,
+      "width": 375,
+      "height": 323,
+      "right": 384,
+      "bottom": 488
+    },
+    "check": {
+      "x": 22,
+      "y": 849.671875,
+      "width": 252.984375,
+      "height": 37,
+      "right": 274.984375,
+      "bottom": 886.671875
+    },
+    "webgl": true,
+    "frames": 3,
+    "quality": "ultra",
+    "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+    "profile": "portrait-393",
+    "browser": "138.0.7204.0",
+    "screenshot": "r2-public-audit-portrait-393.png"
+  },
+  {
+    "inner": [
+      980,
+      1650
+    ],
+    "clientWidth": 980,
+    "scrollWidth": 980,
+    "screen": [
+      393,
+      850
+    ],
+    "visual": [
+      980,
+      1650,
+      1
+    ],
+    "dpr": 1,
+    "pointerCoarse": true,
+    "portrait": true,
+    "singleRule": false,
+    "workspaceDisplay": "grid",
+    "workspaceCols": "558.469px 335px",
+    "stage": {
+      "x": 35.265625,
+      "y": 161.53125,
+      "width": 558.46875,
+      "height": 798,
+      "right": 593.734375,
+      "bottom": 959.53125
+    },
+    "worksheet": {
+      "x": 609.734375,
+      "y": 161.53125,
+      "width": 335,
+      "height": 467.171875,
+      "right": 944.734375,
+      "bottom": 628.703125
+    },
+    "viewport": {
+      "x": 36.265625,
+      "y": 214.53125,
+      "width": 556.46875,
+      "height": 655,
+      "right": 592.734375,
+      "bottom": 869.53125
+    },
+    "canvas": {
+      "x": 36.265625,
+      "y": 214.53125,
+      "width": 556.46875,
+      "height": 655,
+      "right": 592.734375,
+      "bottom": 869.53125
+    },
+    "check": {
+      "x": 628.734375,
+      "y": 508.703125,
+      "width": 200.984375,
+      "height": 37,
+      "right": 829.71875,
+      "bottom": 545.703125
+    },
+    "webgl": true,
+    "frames": 3,
+    "quality": "ultra",
+    "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+    "profile": "wide-980",
+    "browser": "138.0.7204.0",
+    "screenshot": "r2-public-audit-wide-980.png"
+  },
+  {
+    "inner": [
+      980,
+      1650
+    ],
+    "clientWidth": 980,
+    "scrollWidth": 980,
+    "screen": [
+      393,
+      850
+    ],
+    "visual": [
+      393.006103515625,
+      661.6939697265625,
+      2.4935998916625977
+    ],
+    "dpr": 1,
+    "pointerCoarse": true,
+    "portrait": true,
+    "singleRule": false,
+    "workspaceDisplay": "grid",
+    "workspaceCols": "558.469px 335px",
+    "stage": {
+      "x": 35.265625,
+      "y": 161.53125,
+      "width": 558.46875,
+      "height": 798,
+      "right": 593.734375,
+      "bottom": 959.53125
+    },
+    "worksheet": {
+      "x": 609.734375,
+      "y": 161.53125,
+      "width": 335,
+      "height": 467.171875,
+      "right": 944.734375,
+      "bottom": 628.703125
+    },
+    "viewport": {
+      "x": 36.265625,
+      "y": 214.53125,
+      "width": 556.46875,
+      "height": 655,
+      "right": 592.734375,
+      "bottom": 869.53125
+    },
+    "canvas": {
+      "x": 36.265625,
+      "y": 214.53125,
+      "width": 556.46875,
+      "height": 655,
+      "right": 592.734375,
+      "bottom": 869.53125
+    },
+    "check": {
+      "x": 628.734375,
+      "y": 508.703125,
+      "width": 200.984375,
+      "height": 37,
+      "right": 829.71875,
+      "bottom": 545.703125
+    },
+    "webgl": true,
+    "frames": 3,
+    "quality": "ultra",
+    "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+    "profile": "wide-980-zoomed",
+    "browser": "138.0.7204.0",
+    "screenshot": "r2-public-audit-wide-980-zoomed.png"
+  },
+  {
+    "inner": [
+      393,
+      850
+    ],
+    "clientWidth": 393,
+    "scrollWidth": 393,
+    "screen": [
+      393,
+      850
+    ],
+    "visual": [
+      245.625,
+      531.25,
+      1.600000023841858
+    ],
+    "dpr": 1,
+    "pointerCoarse": true,
+    "portrait": true,
+    "singleRule": true,
+    "workspaceDisplay": "flex",
+    "workspaceCols": "minmax(0px, 1fr) minmax(255px, 30%)",
+    "stage": {
+      "x": 8,
+      "y": 124,
+      "width": 377,
+      "height": 436,
+      "right": 385,
+      "bottom": 560
+    },
+    "worksheet": {
+      "x": 8,
+      "y": 568,
+      "width": 377,
+      "height": 395.671875,
+      "right": 385,
+      "bottom": 963.671875
+    },
+    "viewport": {
+      "x": 9,
+      "y": 165,
+      "width": 375,
+      "height": 323,
+      "right": 384,
+      "bottom": 488
+    },
+    "canvas": {
+      "x": 9,
+      "y": 165,
+      "width": 375,
+      "height": 323,
+      "right": 384,
+      "bottom": 488
+    },
+    "check": {
+      "x": 22,
+      "y": 849.671875,
+      "width": 252.984375,
+      "height": 37,
+      "right": 274.984375,
+      "bottom": 886.671875
+    },
+    "webgl": true,
+    "frames": 3,
+    "quality": "ultra",
+    "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+    "profile": "portrait-393-zoomed",
+    "browser": "138.0.7204.0",
+    "screenshot": null
+  }
+]

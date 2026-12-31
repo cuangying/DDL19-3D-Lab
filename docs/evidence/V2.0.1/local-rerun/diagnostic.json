@@ -1,0 +1,207 @@
+{
+  "standalone": {
+    "build": "DDL-19 V2.0.1 正式版",
+    "timestamp": "2026-12-31T04:20:37.124Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "viewportMeta": "width=device-width,initial-scale=1,viewport-fit=cover",
+    "innerWidth": 393,
+    "innerHeight": 852,
+    "outerWidth": 393,
+    "outerHeight": 852,
+    "documentClientWidth": 393,
+    "documentClientHeight": 852,
+    "documentScrollWidth": 393,
+    "documentScrollHeight": 852,
+    "bodyScrollWidth": 393,
+    "visualViewport": {
+      "width": 393,
+      "height": 852,
+      "scale": 1,
+      "offsetLeft": 0,
+      "offsetTop": 0
+    },
+    "screen": {
+      "width": 393,
+      "height": 852,
+      "availWidth": 393,
+      "availHeight": 852,
+      "orientation": "portrait-primary",
+      "angle": 0
+    },
+    "legacyOrientation": 0,
+    "devicePixelRatio": 2,
+    "maxTouchPoints": 1,
+    "media": {
+      "portrait": true,
+      "coarse": true,
+      "anyCoarse": true,
+      "hover": false,
+      "narrow700": true
+    },
+    "layout": {
+      "rootClass": "",
+      "bodyClass": "",
+      "workspace": null,
+      "stage": null,
+      "worksheet": null,
+      "viewport": null,
+      "canvas": null,
+      "operation": null,
+      "tools": null
+    },
+    "support": {
+      "resizeObserver": true,
+      "visualViewport": true,
+      "dynamicViewport": true,
+      "dialog": true,
+      "cssZoom": true
+    },
+    "probeWidth": 361
+  },
+  "integrated": {
+    "build": "DDL-19 V2.0.1 正式版",
+    "timestamp": "2026-12-31T04:20:38.855Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "viewportMeta": "width=device-width,initial-scale=1,viewport-fit=cover",
+    "innerWidth": 393,
+    "innerHeight": 852,
+    "outerWidth": 393,
+    "outerHeight": 852,
+    "documentClientWidth": 393,
+    "documentClientHeight": 852,
+    "documentScrollWidth": 393,
+    "documentScrollHeight": 1060,
+    "bodyScrollWidth": 393,
+    "visualViewport": {
+      "width": 393,
+      "height": 852,
+      "scale": 1,
+      "offsetLeft": 0,
+      "offsetTop": 0
+    },
+    "screen": {
+      "width": 393,
+      "height": 852,
+      "availWidth": 393,
+      "availHeight": 852,
+      "orientation": "portrait-primary",
+      "angle": 0
+    },
+    "legacyOrientation": 0,
+    "devicePixelRatio": 2,
+    "maxTouchPoints": 1,
+    "media": {
+      "portrait": true,
+      "coarse": true,
+      "anyCoarse": true,
+      "hover": false,
+      "narrow700": true
+    },
+    "layout": {
+      "rootClass": "",
+      "bodyClass": "",
+      "workspace": {
+        "left": 8,
+        "top": 120.8,
+        "width": 377,
+        "height": 831.42,
+        "clientWidth": 377,
+        "clientHeight": 831,
+        "scrollWidth": 377,
+        "display": "flex",
+        "gridTemplateColumns": "minmax(0px, 1fr) minmax(255px, 30%)"
+      },
+      "stage": {
+        "left": 8,
+        "top": 120.8,
+        "width": 377,
+        "height": 434.75,
+        "clientWidth": 375,
+        "clientHeight": 433,
+        "scrollWidth": 375,
+        "display": "block",
+        "gridTemplateColumns": "none"
+      },
+      "worksheet": {
+        "left": 8,
+        "top": 563.55,
+        "width": 377,
+        "height": 388.67,
+        "clientWidth": 375,
+        "clientHeight": 387,
+        "scrollWidth": 375,
+        "display": "flex",
+        "gridTemplateColumns": "none"
+      },
+      "viewport": {
+        "left": 9,
+        "top": 161.8,
+        "width": 375,
+        "height": 323.75,
+        "clientWidth": 375,
+        "clientHeight": 324,
+        "scrollWidth": 375,
+        "display": "block",
+        "gridTemplateColumns": "none"
+      },
+      "canvas": null,
+      "operation": {
+        "left": 9,
+        "top": 485.55,
+        "width": 375,
+        "height": 47,
+        "clientWidth": 375,
+        "clientHeight": 46,
+        "scrollWidth": 375,
+        "display": "flex",
+        "gridTemplateColumns": "none"
+      },
+      "tools": {
+        "left": 152,
+        "top": 127.8,
+        "width": 224,
+        "height": 27,
+        "clientWidth": 224,
+        "clientHeight": 27,
+        "scrollWidth": 224,
+        "display": "flex",
+        "gridTemplateColumns": "none"
+      }
+    },
+    "support": {
+      "resizeObserver": true,
+      "visualViewport": true,
+      "dynamicViewport": true,
+      "dialog": true,
+      "cssZoom": true
+    },
+    "responsive": {
+      "preference": "auto",
+      "mode": "phone",
+      "reason": "portrait touch display",
+      "layoutWidth": 393,
+      "layoutHeight": 852,
+      "screenWidth": 393,
+      "screenHeight": 852,
+      "availableWidth": 393,
+      "availableHeight": 852,
+      "visualWidth": 393,
+      "visualHeight": 852,
+      "visualScale": 1,
+      "dpr": 2,
+      "touch": true,
+      "portrait": true,
+      "constrained": false,
+      "contentWidth": 393,
+      "contentHeight": 852,
+      "bodyZoom": 1,
+      "zoomSupported": true,
+      "densityFallback": false
+    },
+    "camera": null
+  },
+  "manualTogglePassed": true,
+  "errors": [],
+  "browserVersion": "159.0.8154.109",
+  "scope": "Actual Chromium offline no-WebGL DOM diagnosis, touch profile emulation only."
+}

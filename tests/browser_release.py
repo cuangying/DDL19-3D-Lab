@@ -531,7 +531,7 @@ def main():
     report = {
         "schema": 1,
         "project": "DDL19-3D-Lab",
-        "version": "1.0.1",
+        "version": "2.0.1",
         "startedUTC": datetime.now(timezone.utc).isoformat(),
         "host": {
             "system": platform.system(), "release": platform.release(), "platform": platform.platform(),

@@ -1,0 +1,175 @@
+{
+  "baselineInputSHA256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+  "method": "Linux Chromium CDP actual page pinch. For fit-only test, in-memory local response strips viewport meta to model a browser ignoring the author’s viewport. No change to delivered source. For cropped-wide, keep original meta and override layout width=980, screen width=393. No native Redmi claim.",
+  "cases": [
+    {
+      "mode": "desktop-fit",
+      "removedViewportTagsInMemory": 1,
+      "before": {
+        "inner": 980,
+        "client": 980,
+        "screen": [
+          393,
+          873
+        ],
+        "visual": [
+          980,
+          2176.946533203125,
+          0.4010204076766968
+        ],
+        "bodyZoom": 2.49364,
+        "bodyWidth": 980,
+        "ws": [
+          19.9375,
+          1421.40625,
+          940.125,
+          956.28125
+        ],
+        "stage": [
+          19.9375,
+          301.75,
+          940.125,
+          1099.71875
+        ],
+        "stack": true,
+        "layout": "phone",
+        "overflow": 0
+      },
+      "zoomed": {
+        "inner": 980,
+        "client": 980,
+        "screen": [
+          393,
+          873
+        ],
+        "visual": [
+          162.68600463867188,
+          361.386474609375,
+          2.415696382522583
+        ],
+        "bodyZoom": 2.49364,
+        "bodyWidth": 980,
+        "ws": [
+          19.9375,
+          1421.40625,
+          940.125,
+          956.28125
+        ],
+        "stage": [
+          19.9375,
+          301.75,
+          940.125,
+          1099.71875
+        ],
+        "stack": true,
+        "layout": "phone",
+        "overflow": 0
+      },
+      "pickerBox": {
+        "x": 47.3828125,
+        "y": 224.6875,
+        "width": 885.2344360351562,
+        "height": 1727.5625
+      },
+      "actualUIWire": {
+        "selected": [
+          "M.A",
+          "M.Z"
+        ],
+        "saved": [
+          [
+            "M.A",
+            "M.Z"
+          ]
+        ],
+        "countAfterUndo": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "mode": "cropped-wide",
+      "removedViewportTagsInMemory": 0,
+      "before": {
+        "inner": 980,
+        "client": 980,
+        "screen": [
+          393,
+          873
+        ],
+        "visual": [
+          980,
+          1760,
+          1
+        ],
+        "bodyZoom": 1,
+        "bodyWidth": 393,
+        "ws": [
+          8,
+          571.53125,
+          377,
+          388.671875
+        ],
+        "stage": [
+          8,
+          120.796875,
+          377,
+          442.734375
+        ],
+        "stack": true,
+        "layout": "phone",
+        "overflow": 0
+      },
+      "zoomed": {
+        "inner": 980,
+        "client": 980,
+        "screen": [
+          393,
+          873
+        ],
+        "visual": [
+          630.8446655273438,
+          1132.945556640625,
+          1.553472638130188
+        ],
+        "bodyZoom": 1,
+        "bodyWidth": 393,
+        "ws": [
+          8,
+          571.53125,
+          377,
+          388.671875
+        ],
+        "stage": [
+          8,
+          120.796875,
+          377,
+          442.734375
+        ],
+        "stack": true,
+        "layout": "phone",
+        "overflow": 0
+      },
+      "pickerBox": {
+        "x": 10,
+        "y": 89.8046875,
+        "width": 373,
+        "height": 693.390625
+      },
+      "actualUIWire": {
+        "selected": [
+          "M.A",
+          "M.Z"
+        ],
+        "saved": [
+          [
+            "M.A",
+            "M.Z"
+          ]
+        ],
+        "countAfterUndo": 0
+      },
+      "result": "PASS"
+    }
+  ],
+  "browserVersion": "159.0.8154.109"
+}

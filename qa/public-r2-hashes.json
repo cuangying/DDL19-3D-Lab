@@ -1,0 +1,414 @@
+{
+  "publicURL": "https://cuangying.github.io/DDL19-3D-Lab/",
+  "repository": "cuangying/DDL19-3D-Lab",
+  "commit": "b393451fe1ad7ae80914fcf8fd1679a838e5f3aa",
+  "scope": "只读下载、解压后的响应体字节 SHA-256。未读出原手机浏览器缓存；ETag 不作为内容相同的依据。",
+  "checkedUTC": "2026-12-31T02:32:48.663292+00:00",
+  "rows": [
+    {
+      "file": "index.html",
+      "baseline": {
+        "bytes": 6790,
+        "sha256": "0d9fe1c7dd3ce74a7e2e92fab422be2c358c1ef8a73da944d03c8a196994d3e7"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/index.html",
+        "http": 200,
+        "bytes": 6790,
+        "sha256": "0d9fe1c7dd3ce74a7e2e92fab422be2c358c1ef8a73da944d03c8a196994d3e7",
+        "contentType": "text/html; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-1a86\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/index.html",
+        "http": 200,
+        "bytes": 6790,
+        "sha256": "0d9fe1c7dd3ce74a7e2e92fab422be2c358c1ef8a73da944d03c8a196994d3e7",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"9bc9cedd8311b888d6e1b0ba9ca4ef79b7a99e180be81a3ab3b0cdb816bc85f7\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "style.css",
+      "baseline": {
+        "bytes": 15414,
+        "sha256": "fb20682380fd3a9714ae2a294450ce67f06109ba26abd970ea5490079879e410"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/style.css",
+        "http": 200,
+        "bytes": 15414,
+        "sha256": "fb20682380fd3a9714ae2a294450ce67f06109ba26abd970ea5490079879e410",
+        "contentType": "text/css; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-3c36\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/style.css",
+        "http": 200,
+        "bytes": 15414,
+        "sha256": "fb20682380fd3a9714ae2a294450ce67f06109ba26abd970ea5490079879e410",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"d41e97b715c9988aead9963256af3b92ed1d74ae638fc06ba241472079f03c10\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "extensions.css",
+      "baseline": {
+        "bytes": 2211,
+        "sha256": "bdf2dfb78cb5b7271fcf47b9470a66cde1f919ac877da863351377a5a403c911"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/extensions.css",
+        "http": 200,
+        "bytes": 2211,
+        "sha256": "bdf2dfb78cb5b7271fcf47b9470a66cde1f919ac877da863351377a5a403c911",
+        "contentType": "text/css; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-8a3\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/extensions.css",
+        "http": 200,
+        "bytes": 2211,
+        "sha256": "bdf2dfb78cb5b7271fcf47b9470a66cde1f919ac877da863351377a5a403c911",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"79e114c6aca86b63eeb69752ac131f33cd4e28fa0db739649c299479884446d3\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "app.mjs",
+      "baseline": {
+        "bytes": 34459,
+        "sha256": "db522b23bf1e78f477790dc2117cc08b481345e6576359808ab00b021e1bb0b4"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/app.mjs",
+        "http": 200,
+        "bytes": 34459,
+        "sha256": "db522b23bf1e78f477790dc2117cc08b481345e6576359808ab00b021e1bb0b4",
+        "contentType": "text/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-869b\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/app.mjs",
+        "http": 200,
+        "bytes": 34459,
+        "sha256": "db522b23bf1e78f477790dc2117cc08b481345e6576359808ab00b021e1bb0b4",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"8b67bbfa4b2265a90db1c1c87485673548dc0a2bcc07367e72eaf6ed469c2dbb\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "extensions.mjs",
+      "baseline": {
+        "bytes": 11706,
+        "sha256": "b768f9902866606f32227d3f937f91c4010ee194b5663189b7d13703e4051640"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/extensions.mjs",
+        "http": 200,
+        "bytes": 11706,
+        "sha256": "b768f9902866606f32227d3f937f91c4010ee194b5663189b7d13703e4051640",
+        "contentType": "text/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522bc-2dba\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/extensions.mjs",
+        "http": 200,
+        "bytes": 11706,
+        "sha256": "b768f9902866606f32227d3f937f91c4010ee194b5663189b7d13703e4051640",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"e7312a8802a78ca7855fb9d4150b34c777fa25a319c00cf728398d65e46e11f2\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "model.mjs",
+      "baseline": {
+        "bytes": 37582,
+        "sha256": "7db4399cd666c33d034703ec4e0d98b30902f9663ab59dac99cfd2733767a039"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/model.mjs",
+        "http": 200,
+        "bytes": 37582,
+        "sha256": "7db4399cd666c33d034703ec4e0d98b30902f9663ab59dac99cfd2733767a039",
+        "contentType": "text/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522bc-92ce\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/model.mjs",
+        "http": 200,
+        "bytes": 37582,
+        "sha256": "7db4399cd666c33d034703ec4e0d98b30902f9663ab59dac99cfd2733767a039",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"3b0b83f214e75f6bcf0ff5288f52fa1d246e38c461d95b47edeabb7724336934\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "circuit.mjs",
+      "baseline": {
+        "bytes": 13076,
+        "sha256": "448c701548f0d8c7825b0bf57ed70a9950ef05cec2d3ff7b1ed1d9830fe2eb26"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/circuit.mjs",
+        "http": 200,
+        "bytes": 13076,
+        "sha256": "448c701548f0d8c7825b0bf57ed70a9950ef05cec2d3ff7b1ed1d9830fe2eb26",
+        "contentType": "text/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-3314\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/circuit.mjs",
+        "http": 200,
+        "bytes": 13076,
+        "sha256": "448c701548f0d8c7825b0bf57ed70a9950ef05cec2d3ff7b1ed1d9830fe2eb26",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"9f7cff6a430d0c399e3f08232ab344f4203027ea70d8d99c190c0388fc18df79\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "vendor/three.module.js",
+      "baseline": {
+        "bytes": 603113,
+        "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.module.js",
+        "http": 200,
+        "bytes": 603113,
+        "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+        "contentType": "application/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522bc-933e9\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/vendor/three.module.js",
+        "http": 200,
+        "bytes": 603113,
+        "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"9c6abd5469fb0c8c2fbdcd551368332de02b64efcf6418cfb2122f3a8b0e2927\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "vendor/three.core.js",
+      "baseline": {
+        "bytes": 1403455,
+        "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.core.js",
+        "http": 200,
+        "bytes": 1403455,
+        "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+        "contentType": "application/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-156a3f\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/vendor/three.core.js",
+        "http": 200,
+        "bytes": 1403455,
+        "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"a670417ef2855b4341fde23fc738765acb3fa14fde68681f02b29cea3c204be3\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "vendor/OrbitControls.js",
+      "baseline": {
+        "bytes": 38703,
+        "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/vendor/OrbitControls.js",
+        "http": 200,
+        "bytes": 38703,
+        "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+        "contentType": "application/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-972f\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/vendor/OrbitControls.js",
+        "http": 200,
+        "bytes": 38703,
+        "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"5d8b8923ef4270e042a9fcdc034da2e7cdcb5394c8cc8438776891a86a59c97a\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "DDL19-Offline.html",
+      "baseline": {
+        "bytes": 826973,
+        "sha256": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/DDL19-Offline.html",
+        "http": 200,
+        "bytes": 826973,
+        "sha256": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57",
+        "contentType": "text/html; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-c9e5d\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/DDL19-Offline.html",
+        "http": 200,
+        "bytes": 826973,
+        "sha256": "82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"9576113c7f217b5ea358cfd82a6d0f66993b01674371ddf51c47befa2074c095\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "DDL19-Lab.glb",
+      "baseline": {
+        "bytes": 5877384,
+        "sha256": "f4859fbea894a7b41a4e4d6e3110e07373bd3478a743411f13c10b6f76d91788"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/DDL19-Lab.glb",
+        "http": 200,
+        "bytes": 5877384,
+        "sha256": "f4859fbea894a7b41a4e4d6e3110e07373bd3478a743411f13c10b6f76d91788",
+        "contentType": "model/gltf-binary",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-59ae88\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/DDL19-Lab.glb",
+        "http": 200,
+        "bytes": 5877384,
+        "sha256": "f4859fbea894a7b41a4e4d6e3110e07373bd3478a743411f13c10b6f76d91788",
+        "contentType": "application/octet-stream",
+        "cacheControl": "max-age=300",
+        "etag": "\"551311bb82d70ec510b1a909102c03e1fafc8e14f72d2774f81890da30c9202b\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "circuit.test.mjs",
+      "baseline": {
+        "bytes": 10183,
+        "sha256": "ff9a2e4aec775c4ab4b864f78b5de41c3466e1034ed28384a4a1adbcc074f58c"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/circuit.test.mjs",
+        "http": 200,
+        "bytes": 10183,
+        "sha256": "ff9a2e4aec775c4ab4b864f78b5de41c3466e1034ed28384a4a1adbcc074f58c",
+        "contentType": "text/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522bc-27c7\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/circuit.test.mjs",
+        "http": 200,
+        "bytes": 10183,
+        "sha256": "ff9a2e4aec775c4ab4b864f78b5de41c3466e1034ed28384a4a1adbcc074f58c",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"e7332eb30feb2400945e2f08617aecfd8689c300d58f408c9933972894fec792\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "extension.test.mjs",
+      "baseline": {
+        "bytes": 1827,
+        "sha256": "a591e13eba763ea5dd3c53d8da5c56e1b3b9ff109798dd63be1e4b24c40edbde"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/extension.test.mjs",
+        "http": 200,
+        "bytes": 1827,
+        "sha256": "a591e13eba763ea5dd3c53d8da5c56e1b3b9ff109798dd63be1e4b24c40edbde",
+        "contentType": "text/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-723\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/extension.test.mjs",
+        "http": 200,
+        "bytes": 1827,
+        "sha256": "a591e13eba763ea5dd3c53d8da5c56e1b3b9ff109798dd63be1e4b24c40edbde",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"ae423dbf40246a6e75716a4a8fb385a330212541834e7d05099fe8aeaa7916bc\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    },
+    {
+      "file": "qa/geometry-lock-R2.mjs",
+      "baseline": {
+        "bytes": 40750,
+        "sha256": "b86eecc12f8475cfb02d3dbb8a836ede02375ca161174c1072b386544655fc8e"
+      },
+      "pages": {
+        "url": "https://cuangying.github.io/DDL19-3D-Lab/qa/geometry-lock-R2.mjs",
+        "http": 200,
+        "bytes": 40750,
+        "sha256": "b86eecc12f8475cfb02d3dbb8a836ede02375ca161174c1072b386544655fc8e",
+        "contentType": "text/javascript; charset=utf-8",
+        "cacheControl": "max-age=600",
+        "etag": "\"6b3522be-9f2e\""
+      },
+      "github": {
+        "url": "https://raw.githubusercontent.com/cuangying/DDL19-3D-Lab/b393451fe1ad7ae80914fcf8fd1679a838e5f3aa/qa/geometry-lock-R2.mjs",
+        "http": 200,
+        "bytes": 40750,
+        "sha256": "b86eecc12f8475cfb02d3dbb8a836ede02375ca161174c1072b386544655fc8e",
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "max-age=300",
+        "etag": "\"7ba0d8918c656d5ecbf95801f0bea0c38509393daf34f9f06f6e49fd3b44a764\""
+      },
+      "pagesMatch": true,
+      "githubMatch": true
+    }
+  ]
+}

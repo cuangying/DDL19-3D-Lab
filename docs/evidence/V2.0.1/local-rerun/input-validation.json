@@ -1,0 +1,998 @@
+{
+  "directory": "dot-delivery (host path omitted)",
+  "manifest": {
+    "DDL19-Mobile-Viewport-Diagnostic.html": "da6e5d2faebed112334800af90f6c7d4bd603a3f11233ec1fb627607d2ee039e",
+    "DDL19-R2-Model-Unchanged.zip": "f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106",
+    "DDL19-V2.0.1-GitHub更新与回滚指南.md": "037a96026f6938c86d71b5ee5451493227c9d9a42f67be4c352189bb54b67910",
+    "DDL19-V2.0.1-Mobile-Hotfix-Offline.html": "a6d387e1196745c2eaf7307e6ad86c0b82a094dd66b3f3fcdf574eb2c6b9555c",
+    "DDL19-V2.0.1-QA-Evidence.zip": "31cb319c46dac52ed81a51b8fe21432a551d7de2157810b4da842d3b3f731429",
+    "DDL19-V2.0.1-Source.zip": "f7e737eb8e251884231deb5eeb6bd819ea55dd1fe33dcf39abd4926910008661",
+    "DDL19-V2.0.1-修改文件清单.md": "620318fcb59b8a36a231ec783074c08c832a4df25dcfb83d466919d42eb26705",
+    "DDL19-V2.0.1-同视口修复对照.jpg": "55e9f5157501fba980ff6ce271969b00e9e6578ddd730c8638d0f7d6a9796e66",
+    "DDL19-V2.0.1-根因与验收报告.md": "9a5c960d59f68a797ff06d6920963accfa7cd73d7a4bd17a72eb417969e0781a"
+  },
+  "manifestEntryCount": 9,
+  "deliveredFiles": {
+    "DDL19-Mobile-Viewport-Diagnostic.html": {
+      "bytes": 5271,
+      "sha256": "da6e5d2faebed112334800af90f6c7d4bd603a3f11233ec1fb627607d2ee039e",
+      "manifestHash": "da6e5d2faebed112334800af90f6c7d4bd603a3f11233ec1fb627607d2ee039e",
+      "manifestMatch": true
+    },
+    "DDL19-R2-Model-Unchanged.zip": {
+      "bytes": 2005767,
+      "sha256": "f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106",
+      "manifestHash": "f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0.1-GitHub更新与回滚指南.md": {
+      "bytes": 4137,
+      "sha256": "037a96026f6938c86d71b5ee5451493227c9d9a42f67be4c352189bb54b67910",
+      "manifestHash": "037a96026f6938c86d71b5ee5451493227c9d9a42f67be4c352189bb54b67910",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0.1-Mobile-Hotfix-Offline.html": {
+      "bytes": 838576,
+      "sha256": "a6d387e1196745c2eaf7307e6ad86c0b82a094dd66b3f3fcdf574eb2c6b9555c",
+      "manifestHash": "a6d387e1196745c2eaf7307e6ad86c0b82a094dd66b3f3fcdf574eb2c6b9555c",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0.1-QA-Evidence.zip": {
+      "bytes": 2908748,
+      "sha256": "31cb319c46dac52ed81a51b8fe21432a551d7de2157810b4da842d3b3f731429",
+      "manifestHash": "31cb319c46dac52ed81a51b8fe21432a551d7de2157810b4da842d3b3f731429",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0.1-SHA256.txt": {
+      "bytes": 910,
+      "sha256": "be6c74050f5c5cbcb4cb580f3ba13dfac2fdc82dee232a30bbce607e48c7b52a",
+      "manifestHash": null,
+      "manifestMatch": null
+    },
+    "DDL19-V2.0.1-Source.zip": {
+      "bytes": 2852673,
+      "sha256": "f7e737eb8e251884231deb5eeb6bd819ea55dd1fe33dcf39abd4926910008661",
+      "manifestHash": "f7e737eb8e251884231deb5eeb6bd819ea55dd1fe33dcf39abd4926910008661",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0.1-修改文件清单.md": {
+      "bytes": 4405,
+      "sha256": "620318fcb59b8a36a231ec783074c08c832a4df25dcfb83d466919d42eb26705",
+      "manifestHash": "620318fcb59b8a36a231ec783074c08c832a4df25dcfb83d466919d42eb26705",
+      "manifestMatch": true
+    },
+    "DDL19-V2.0.1-根因与验收报告.md": {
+      "bytes": 11497,
+      "sha256": "9a5c960d59f68a797ff06d6920963accfa7cd73d7a4bd17a72eb417969e0781a",
+      "manifestHash": "9a5c960d59f68a797ff06d6920963accfa7cd73d7a4bd17a72eb417969e0781a",
+      "manifestMatch": true
+    }
+  },
+  "archives": {
+    "DDL19-R2-Model-Unchanged.zip": {
+      "crcBadFile": null,
+      "fileCount": 1,
+      "dirCount": 0,
+      "uncompressedBytes": 5877384,
+      "extensions": {
+        ".glb": 1
+      },
+      "topLevel": [
+        "DDL19-Lab.glb"
+      ],
+      "suspicious": [],
+      "duplicates": [],
+      "entries": [
+        {
+          "name": "DDL19-Lab.glb",
+          "bytes": 5877384,
+          "crc32": "edabc80f"
+        }
+      ]
+    },
+    "DDL19-V2.0.1-QA-Evidence.zip": {
+      "crcBadFile": null,
+      "fileCount": 87,
+      "dirCount": 0,
+      "uncompressedBytes": 4012455,
+      "extensions": {
+        ".md": 9,
+        ".json": 25,
+        ".log": 4,
+        ".jsonl": 3,
+        ".png": 11,
+        ".jpg": 13,
+        ".py": 19,
+        ".mjs": 2,
+        ".patch": 1
+      },
+      "topLevel": [
+        "docs",
+        "evidence",
+        "qa"
+      ],
+      "suspicious": [],
+      "duplicates": [],
+      "entries": [
+        {
+          "name": "docs/MOBILE_LAYOUT_EVIDENCE_201.md",
+          "bytes": 4864,
+          "crc32": "c24a1dc6"
+        },
+        {
+          "name": "evidence/geometry-lock/3d-port-picking-mouse.json",
+          "bytes": 42931,
+          "crc32": "196be117"
+        },
+        {
+          "name": "evidence/geometry-lock/3d-port-picking-touch.json",
+          "bytes": 14873,
+          "crc32": "5530d693"
+        },
+        {
+          "name": "evidence/geometry-lock/GEOMETRY_LOCK_HOTFIX.md",
+          "bytes": 4083,
+          "crc32": "a2f9394e"
+        },
+        {
+          "name": "evidence/geometry-lock/geometry-lock.json",
+          "bytes": 329113,
+          "crc32": "7d8c5772"
+        },
+        {
+          "name": "evidence/geometry-lock/original-46.log",
+          "bytes": 4319,
+          "crc32": "d1968980"
+        },
+        {
+          "name": "evidence/geometry-lock/reproducible-offline.json",
+          "bytes": 381,
+          "crc32": "763609a9"
+        },
+        {
+          "name": "evidence/hotfix/camera-after.json",
+          "bytes": 12216,
+          "crc32": "e6d0f8a2"
+        },
+        {
+          "name": "evidence/hotfix/camera-before.json",
+          "bytes": 12124,
+          "crc32": "cd00de5a"
+        },
+        {
+          "name": "evidence/interactions/QA-移动交互回归.md",
+          "bytes": 5708,
+          "crc32": "7583ce04"
+        },
+        {
+          "name": "evidence/interactions/candidate-accessibility-zoom.json",
+          "bytes": 3621,
+          "crc32": "6c90dc0c"
+        },
+        {
+          "name": "evidence/interactions/candidate-courses-wire-events.jsonl",
+          "bytes": 6659,
+          "crc32": "b9a8a574"
+        },
+        {
+          "name": "evidence/interactions/candidate-courses.json",
+          "bytes": 162511,
+          "crc32": "431b04d5"
+        },
+        {
+          "name": "evidence/interactions/candidate-layouts.json",
+          "bytes": 65529,
+          "crc32": "2307073d"
+        },
+        {
+          "name": "evidence/interactions/candidate-phone.png",
+          "bytes": 111449,
+          "crc32": "710b740f"
+        },
+        {
+          "name": "evidence/interactions/candidate-render.json",
+          "bytes": 7022,
+          "crc32": "6168dcf1"
+        },
+        {
+          "name": "evidence/interactions/candidate-touch-motor-held.png",
+          "bytes": 155484,
+          "crc32": "572179e0"
+        },
+        {
+          "name": "evidence/interactions/candidate-touch-wire-events.jsonl",
+          "bytes": 1351,
+          "crc32": "63e50490"
+        },
+        {
+          "name": "evidence/interactions/candidate-touch.json",
+          "bytes": 15878,
+          "crc32": "f2556f64"
+        },
+        {
+          "name": "evidence/interactions/candidate-wide-portrait.png",
+          "bytes": 150286,
+          "crc32": "75cc04a2"
+        },
+        {
+          "name": "evidence/interactions/r2-accessibility-zoom.json",
+          "bytes": 2937,
+          "crc32": "eb697dae"
+        },
+        {
+          "name": "evidence/interactions/r2-layouts.json",
+          "bytes": 66397,
+          "crc32": "6a113a34"
+        },
+        {
+          "name": "evidence/interactions/r2-phone.png",
+          "bytes": 111545,
+          "crc32": "04ff18ac"
+        },
+        {
+          "name": "evidence/interactions/r2-render.json",
+          "bytes": 7132,
+          "crc32": "e5bba02f"
+        },
+        {
+          "name": "evidence/interactions/r2-touch-motor-held.png",
+          "bytes": 155601,
+          "crc32": "01c07616"
+        },
+        {
+          "name": "evidence/interactions/r2-touch-wire-events.jsonl",
+          "bytes": 1351,
+          "crc32": "63e50490"
+        },
+        {
+          "name": "evidence/interactions/r2-touch.json",
+          "bytes": 15434,
+          "crc32": "05e325ea"
+        },
+        {
+          "name": "evidence/interactions/r2-wide-portrait.png",
+          "bytes": 207207,
+          "crc32": "c5cab097"
+        },
+        {
+          "name": "evidence/mobile-layout/after-measurements.json",
+          "bytes": 18141,
+          "crc32": "19c118c0"
+        },
+        {
+          "name": "evidence/mobile-layout/after-normal-393.jpg",
+          "bytes": 63755,
+          "crc32": "616a970b"
+        },
+        {
+          "name": "evidence/mobile-layout/after-wide-crop-393.jpg",
+          "bytes": 63947,
+          "crc32": "c113f275"
+        },
+        {
+          "name": "evidence/mobile-layout/after-wide-fit-393.jpg",
+          "bytes": 62993,
+          "crc32": "b3c33181"
+        },
+        {
+          "name": "evidence/mobile-layout/after-wide-landscape-915.jpg",
+          "bytes": 74967,
+          "crc32": "f16f93e1"
+        },
+        {
+          "name": "evidence/mobile-layout/before-measurements.json",
+          "bytes": 3420,
+          "crc32": "b53267c8"
+        },
+        {
+          "name": "evidence/mobile-layout/before-normal-393.jpg",
+          "bytes": 63864,
+          "crc32": "c106c6ec"
+        },
+        {
+          "name": "evidence/mobile-layout/before-wide-crop-393.jpg",
+          "bytes": 39471,
+          "crc32": "5779a167"
+        },
+        {
+          "name": "evidence/mobile-layout/before-wide-fit-393.jpg",
+          "bytes": 30215,
+          "crc32": "e07705b8"
+        },
+        {
+          "name": "evidence/mobile-layout-frozen/after-measurements.json",
+          "bytes": 4763,
+          "crc32": "6732f6d6"
+        },
+        {
+          "name": "evidence/mobile-layout-frozen/after-normal-393.jpg",
+          "bytes": 63766,
+          "crc32": "c08da31f"
+        },
+        {
+          "name": "evidence/mobile-layout-frozen/after-wide-crop-393.jpg",
+          "bytes": 63947,
+          "crc32": "c113f275"
+        },
+        {
+          "name": "evidence/mobile-layout-frozen/after-wide-fit-393.jpg",
+          "bytes": 62993,
+          "crc32": "b3c33181"
+        },
+        {
+          "name": "evidence/mobile-layout-frozen/before-measurements.json",
+          "bytes": 3544,
+          "crc32": "153fdbdc"
+        },
+        {
+          "name": "evidence/mobile-layout-frozen/before-normal-393.jpg",
+          "bytes": 63864,
+          "crc32": "c106c6ec"
+        },
+        {
+          "name": "evidence/mobile-layout-frozen/before-wide-crop-393.jpg",
+          "bytes": 39487,
+          "crc32": "091e93ae"
+        },
+        {
+          "name": "evidence/mobile-layout-frozen/before-wide-fit-393.jpg",
+          "bytes": 30215,
+          "crc32": "e07705b8"
+        },
+        {
+          "name": "evidence/r2-public-audit-portrait-393.png",
+          "bytes": 126459,
+          "crc32": "bc913fb0"
+        },
+        {
+          "name": "evidence/r2-public-audit-wide-980-zoomed.png",
+          "bytes": 337538,
+          "crc32": "c0eee242"
+        },
+        {
+          "name": "evidence/r2-public-audit-wide-980.png",
+          "bytes": 228662,
+          "crc32": "a00b2428"
+        },
+        {
+          "name": "evidence/windows/WINDOWS_QA_zh-CN.md",
+          "bytes": 2851,
+          "crc32": "b3a1e4ea"
+        },
+        {
+          "name": "evidence/windows/chrome-1440x900-offline.png",
+          "bytes": 329313,
+          "crc32": "02919378"
+        },
+        {
+          "name": "evidence/windows/msedge-1024x768-offline.png",
+          "bytes": 190712,
+          "crc32": "644e1fcb"
+        },
+        {
+          "name": "evidence/windows/raw-result.log",
+          "bytes": 52562,
+          "crc32": "a8e528fd"
+        },
+        {
+          "name": "evidence/windows/windows-offline-result.json",
+          "bytes": 72401,
+          "crc32": "80604382"
+        },
+        {
+          "name": "evidence/windows/windows_snapshots.py",
+          "bytes": 932,
+          "crc32": "c0d08828"
+        },
+        {
+          "name": "evidence/windows/windows_v201_offline_qa.py",
+          "bytes": 18463,
+          "crc32": "838aaa63"
+        },
+        {
+          "name": "qa/PLAN_HOTFIX.md",
+          "bytes": 1024,
+          "crc32": "c710f427"
+        },
+        {
+          "name": "qa/PLAN_R2.md",
+          "bytes": 792,
+          "crc32": "90c39301"
+        },
+        {
+          "name": "qa/TYPOGRAPHY_R2.md",
+          "bytes": 3985,
+          "crc32": "cc3084a7"
+        },
+        {
+          "name": "qa/apply_typography.py",
+          "bytes": 10952,
+          "crc32": "e8dd38d3"
+        },
+        {
+          "name": "qa/diagnostic-test.json",
+          "bytes": 5239,
+          "crc32": "693f2ffe"
+        },
+        {
+          "name": "qa/diagnostic-test.log",
+          "bytes": 46,
+          "crc32": "915e348d"
+        },
+        {
+          "name": "qa/diagnostic-test.py",
+          "bytes": 1758,
+          "crc32": "920984e3"
+        },
+        {
+          "name": "qa/geometry-lock-R2.mjs",
+          "bytes": 40750,
+          "crc32": "56d961f0"
+        },
+        {
+          "name": "qa/hotfix/CAMERA_QA.md",
+          "bytes": 4509,
+          "crc32": "96c977fd"
+        },
+        {
+          "name": "qa/hotfix/camera_viewport.py",
+          "bytes": 10152,
+          "crc32": "72e5b015"
+        },
+        {
+          "name": "qa/interactions/report.py",
+          "bytes": 6026,
+          "crc32": "a88c1ca7"
+        },
+        {
+          "name": "qa/interactions/test_layout.py",
+          "bytes": 6098,
+          "crc32": "54ea5b0c"
+        },
+        {
+          "name": "qa/interactions/test_touch.py",
+          "bytes": 11753,
+          "crc32": "a0c795a0"
+        },
+        {
+          "name": "qa/interactions/test_zoom.py",
+          "bytes": 5231,
+          "crc32": "557720f8"
+        },
+        {
+          "name": "qa/lead_macro.py",
+          "bytes": 5207,
+          "crc32": "eaa35bb7"
+        },
+        {
+          "name": "qa/mechanical/probe-live-r2.py",
+          "bytes": 3078,
+          "crc32": "1e199721"
+        },
+        {
+          "name": "qa/mechanical/probe-mechanical.mjs",
+          "bytes": 2651,
+          "crc32": "86ec6688"
+        },
+        {
+          "name": "qa/mobile-geometry-lock-pins.json",
+          "bytes": 798,
+          "crc32": "1949d5a1"
+        },
+        {
+          "name": "qa/mobile-geometry-lock.py",
+          "bytes": 6127,
+          "crc32": "f7a49f63"
+        },
+        {
+          "name": "qa/mobile-layout.py",
+          "bytes": 7360,
+          "crc32": "7cc87a8e"
+        },
+        {
+          "name": "qa/mobile-port-picking.py",
+          "bytes": 4675,
+          "crc32": "a66a321f"
+        },
+        {
+          "name": "qa/public-audit.md",
+          "bytes": 5946,
+          "crc32": "cece2ba3"
+        },
+        {
+          "name": "qa/public-r2-hashes.json",
+          "bytes": 16390,
+          "crc32": "ff669816"
+        },
+        {
+          "name": "qa/r2-baseline-profiles.json",
+          "bytes": 5605,
+          "crc32": "48039d9f"
+        },
+        {
+          "name": "qa/r2-browser-captures.py",
+          "bytes": 8415,
+          "crc32": "cccc003d"
+        },
+        {
+          "name": "qa/r2-browser-ui.py",
+          "bytes": 20836,
+          "crc32": "ade9ccde"
+        },
+        {
+          "name": "qa/source-entry-test.json",
+          "bytes": 1426,
+          "crc32": "64877c9d"
+        },
+        {
+          "name": "qa/source-entry-test.log",
+          "bytes": 71,
+          "crc32": "588e751e"
+        },
+        {
+          "name": "qa/source_entry_test.py",
+          "bytes": 2701,
+          "crc32": "e3e143e2"
+        },
+        {
+          "name": "qa/typography-qa.py",
+          "bytes": 5840,
+          "crc32": "4978046c"
+        },
+        {
+          "name": "qa/typography-visual-fix.py",
+          "bytes": 890,
+          "crc32": "62b6ae83"
+        },
+        {
+          "name": "qa/typography.patch",
+          "bytes": 14873,
+          "crc32": "0392758f"
+        }
+      ]
+    },
+    "DDL19-V2.0.1-Source.zip": {
+      "crcBadFile": null,
+      "fileCount": 82,
+      "dirCount": 0,
+      "uncompressedBytes": 5495495,
+      "extensions": {
+        ".py": 20,
+        ".md": 19,
+        ".html": 4,
+        "(none)": 2,
+        ".cmd": 3,
+        ".mjs": 10,
+        ".png": 8,
+        ".css": 2,
+        ".json": 7,
+        ".log": 2,
+        ".patch": 1,
+        ".js": 4
+      },
+      "topLevel": [
+        "DDL19-V2.0.1"
+      ],
+      "suspicious": [],
+      "duplicates": [],
+      "entries": [
+        {
+          "name": "DDL19-V2.0.1/BUILD.py",
+          "bytes": 2564,
+          "crc32": "c6ab4f38"
+        },
+        {
+          "name": "DDL19-V2.0.1/CHANGELOG.md",
+          "bytes": 3627,
+          "crc32": "b4c0c1d0"
+        },
+        {
+          "name": "DDL19-V2.0.1/DDL19-Mobile-Viewport-Diagnostic.html",
+          "bytes": 5271,
+          "crc32": "3b586408"
+        },
+        {
+          "name": "DDL19-V2.0.1/DDL19-Offline.html",
+          "bytes": 838576,
+          "crc32": "758483d9"
+        },
+        {
+          "name": "DDL19-V2.0.1/EXPORT_MODEL.html",
+          "bytes": 1359,
+          "crc32": "599a0322"
+        },
+        {
+          "name": "DDL19-V2.0.1/LICENSE",
+          "bytes": 1066,
+          "crc32": "da0ac5aa"
+        },
+        {
+          "name": "DDL19-V2.0.1/README.md",
+          "bytes": 3508,
+          "crc32": "e2ba9af1"
+        },
+        {
+          "name": "DDL19-V2.0.1/START_LAN.cmd",
+          "bytes": 411,
+          "crc32": "9316740a"
+        },
+        {
+          "name": "DDL19-V2.0.1/START_LOCAL_SERVER.cmd",
+          "bytes": 290,
+          "crc32": "d1db5e89"
+        },
+        {
+          "name": "DDL19-V2.0.1/START_WINDOWS.cmd",
+          "bytes": 151,
+          "crc32": "569ab10d"
+        },
+        {
+          "name": "DDL19-V2.0.1/THIRD_PARTY_NOTICES.md",
+          "bytes": 2389,
+          "crc32": "96ddbbf7"
+        },
+        {
+          "name": "DDL19-V2.0.1/app.mjs",
+          "bytes": 37733,
+          "crc32": "382c13e1"
+        },
+        {
+          "name": "DDL19-V2.0.1/circuit.mjs",
+          "bytes": 13076,
+          "crc32": "2410164a"
+        },
+        {
+          "name": "DDL19-V2.0.1/circuit.test.mjs",
+          "bytes": 10183,
+          "crc32": "37a8d893"
+        },
+        {
+          "name": "DDL19-V2.0.1/diagnostic.mjs",
+          "bytes": 4067,
+          "crc32": "7900ab3d"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/DELIVERY.md",
+          "bytes": 3557,
+          "crc32": "5b54d167"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/DEPLOYMENT.md",
+          "bytes": 3904,
+          "crc32": "ba3781bc"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/GITHUB_UPDATE_V201.md",
+          "bytes": 4137,
+          "crc32": "78fd7b2d"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/LOGIC_REPORT.md",
+          "bytes": 4438,
+          "crc32": "b3ea4c4e"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/MOBILE_LAYOUT_EVIDENCE_201.md",
+          "bytes": 4864,
+          "crc32": "c24a1dc6"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/MODEL_EVIDENCE.md",
+          "bytes": 4993,
+          "crc32": "fe569a24"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/TEST_REPORT.md",
+          "bytes": 15319,
+          "crc32": "7b06f76f"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/USAGE.md",
+          "bytes": 10167,
+          "crc32": "8914f3b9"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/V101-README.md",
+          "bytes": 11962,
+          "crc32": "03706e33"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/V20-R1-README.md",
+          "bytes": 2146,
+          "crc32": "adbea965"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/V20-R2-README.md",
+          "bytes": 2816,
+          "crc32": "6bd962b1"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/screenshots/desktop-overview.png",
+          "bytes": 194689,
+          "crc32": "064bc834"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/screenshots/desktop-selflock-running.png",
+          "bytes": 219634,
+          "crc32": "6b98b662"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/screenshots/desktop-selflock-stopped.png",
+          "bytes": 219146,
+          "crc32": "b153c87c"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/screenshots/desktop-wired.png",
+          "bytes": 219975,
+          "crc32": "597769d0"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/screenshots/mobile-landscape-overview.png",
+          "bytes": 305714,
+          "crc32": "93fc7669"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/screenshots/mobile-portrait-overview.png",
+          "bytes": 262509,
+          "crc32": "cd331a56"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/screenshots/mobile-portrait-selflock-running.png",
+          "bytes": 296359,
+          "crc32": "31b49904"
+        },
+        {
+          "name": "DDL19-V2.0.1/docs/screenshots/mobile-portrait-wired.png",
+          "bytes": 302134,
+          "crc32": "9fca6d13"
+        },
+        {
+          "name": "DDL19-V2.0.1/export_model.py",
+          "bytes": 1555,
+          "crc32": "58d08a3e"
+        },
+        {
+          "name": "DDL19-V2.0.1/extension.test.mjs",
+          "bytes": 1827,
+          "crc32": "e8ce647f"
+        },
+        {
+          "name": "DDL19-V2.0.1/extensions.css",
+          "bytes": 2211,
+          "crc32": "e7b32443"
+        },
+        {
+          "name": "DDL19-V2.0.1/extensions.mjs",
+          "bytes": 11706,
+          "crc32": "f923c272"
+        },
+        {
+          "name": "DDL19-V2.0.1/index.html",
+          "bytes": 6805,
+          "crc32": "75ff966c"
+        },
+        {
+          "name": "DDL19-V2.0.1/model.mjs",
+          "bytes": 37582,
+          "crc32": "d22b22d0"
+        },
+        {
+          "name": "DDL19-V2.0.1/package-lock.json",
+          "bytes": 14578,
+          "crc32": "88aa611b"
+        },
+        {
+          "name": "DDL19-V2.0.1/package.json",
+          "bytes": 346,
+          "crc32": "23b6c5cf"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/PLAN_HOTFIX.md",
+          "bytes": 1024,
+          "crc32": "c710f427"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/PLAN_R2.md",
+          "bytes": 792,
+          "crc32": "90c39301"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/TYPOGRAPHY_R2.md",
+          "bytes": 3985,
+          "crc32": "cc3084a7"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/apply_typography.py",
+          "bytes": 10952,
+          "crc32": "e8dd38d3"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/diagnostic-test.json",
+          "bytes": 5239,
+          "crc32": "693f2ffe"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/diagnostic-test.log",
+          "bytes": 46,
+          "crc32": "915e348d"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/diagnostic-test.py",
+          "bytes": 1758,
+          "crc32": "920984e3"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/geometry-lock-R2.mjs",
+          "bytes": 40750,
+          "crc32": "56d961f0"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/hotfix/CAMERA_QA.md",
+          "bytes": 4509,
+          "crc32": "96c977fd"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/hotfix/camera_viewport.py",
+          "bytes": 10152,
+          "crc32": "72e5b015"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/interactions/report.py",
+          "bytes": 6026,
+          "crc32": "a88c1ca7"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/interactions/test_layout.py",
+          "bytes": 6098,
+          "crc32": "54ea5b0c"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/interactions/test_touch.py",
+          "bytes": 11753,
+          "crc32": "a0c795a0"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/interactions/test_zoom.py",
+          "bytes": 5231,
+          "crc32": "557720f8"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/lead_macro.py",
+          "bytes": 5207,
+          "crc32": "eaa35bb7"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/mechanical/probe-live-r2.py",
+          "bytes": 3078,
+          "crc32": "1e199721"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/mechanical/probe-mechanical.mjs",
+          "bytes": 2651,
+          "crc32": "86ec6688"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/mobile-geometry-lock-pins.json",
+          "bytes": 798,
+          "crc32": "1949d5a1"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/mobile-geometry-lock.py",
+          "bytes": 6127,
+          "crc32": "f7a49f63"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/mobile-layout.py",
+          "bytes": 7360,
+          "crc32": "7cc87a8e"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/mobile-port-picking.py",
+          "bytes": 4675,
+          "crc32": "a66a321f"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/public-audit.md",
+          "bytes": 5946,
+          "crc32": "cece2ba3"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/public-r2-hashes.json",
+          "bytes": 16390,
+          "crc32": "ff669816"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/r2-baseline-profiles.json",
+          "bytes": 5605,
+          "crc32": "48039d9f"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/r2-browser-captures.py",
+          "bytes": 8415,
+          "crc32": "cccc003d"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/r2-browser-ui.py",
+          "bytes": 20836,
+          "crc32": "ade9ccde"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/source-entry-test.json",
+          "bytes": 1426,
+          "crc32": "64877c9d"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/source-entry-test.log",
+          "bytes": 71,
+          "crc32": "588e751e"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/source_entry_test.py",
+          "bytes": 2701,
+          "crc32": "e3e143e2"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/typography-qa.py",
+          "bytes": 5840,
+          "crc32": "4978046c"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/typography-visual-fix.py",
+          "bytes": 890,
+          "crc32": "62b6ae83"
+        },
+        {
+          "name": "DDL19-V2.0.1/qa/typography.patch",
+          "bytes": 14873,
+          "crc32": "0392758f"
+        },
+        {
+          "name": "DDL19-V2.0.1/responsive.mjs",
+          "bytes": 5297,
+          "crc32": "9ffcac19"
+        },
+        {
+          "name": "DDL19-V2.0.1/style.css",
+          "bytes": 18195,
+          "crc32": "a8c4095b"
+        },
+        {
+          "name": "DDL19-V2.0.1/tests/browser_release.py",
+          "bytes": 28711,
+          "crc32": "b9f3f016"
+        },
+        {
+          "name": "DDL19-V2.0.1/vendor/GLTFExporter.js",
+          "bytes": 86392,
+          "crc32": "40489a9e"
+        },
+        {
+          "name": "DDL19-V2.0.1/vendor/LICENSE",
+          "bytes": 1081,
+          "crc32": "0bca3308"
+        },
+        {
+          "name": "DDL19-V2.0.1/vendor/OrbitControls.js",
+          "bytes": 38703,
+          "crc32": "06358752"
+        },
+        {
+          "name": "DDL19-V2.0.1/vendor/three.core.js",
+          "bytes": 1403455,
+          "crc32": "166e2a0d"
+        },
+        {
+          "name": "DDL19-V2.0.1/vendor/three.module.js",
+          "bytes": 603113,
+          "crc32": "61e34d20"
+        }
+      ]
+    }
+  },
+  "missingFromDelivery": [
+    "DDL19-V2.0.1-同视口修复对照.jpg"
+  ],
+  "extraNotInManifest": [
+    "DDL19-V2.0.1-SHA256.txt"
+  ]
+}

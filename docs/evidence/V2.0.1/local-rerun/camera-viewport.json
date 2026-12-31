@@ -1,0 +1,512 @@
+{
+  "version": "V2.0.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scope": "Chromium (Playwright), software WebGL + Android-sized touch emulation; not a device test",
+  "cases": [
+    {
+      "name": "portrait: camera and drawing buffer match viewport",
+      "status": "PASS",
+      "details": {
+        "w": 375,
+        "h": 312,
+        "aspect": 1.2019230769230769,
+        "buffer": [
+          375,
+          312
+        ],
+        "dpr": 1,
+        "dir": [
+          -0.10222034500908131,
+          -0.20444069001816256,
+          -0.9735270953245841
+        ],
+        "pos": [
+          1.6521448681011497,
+          4.964289736202299,
+          16.35471302953476
+        ],
+        "zoomFraction": 1.0000000000000004,
+        "focused": false,
+        "fullscreen": false,
+        "inner": 393,
+        "visual": 1,
+        "scrollX": 0
+      }
+    },
+    {
+      "name": "real drag / wheel changed R2 camera",
+      "status": "PASS",
+      "details": {
+        "initial": {
+          "w": 375,
+          "h": 312,
+          "aspect": 1.2019230769230769,
+          "buffer": [
+            375,
+            312
+          ],
+          "dpr": 1,
+          "dir": [
+            -0.10222034500908131,
+            -0.20444069001816256,
+            -0.9735270953245841
+          ],
+          "pos": [
+            1.6521448681011497,
+            4.964289736202299,
+            16.35471302953476
+          ],
+          "zoomFraction": 1.0000000000000004,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 393,
+          "visual": 1,
+          "scrollX": 0
+        },
+        "afterInput": {
+          "w": 375,
+          "h": 312,
+          "aspect": 1.2019230769230769,
+          "buffer": [
+            375,
+            312
+          ],
+          "dpr": 1,
+          "dir": [
+            0.3984083837074225,
+            -0.37940383212562934,
+            -0.8350589751388982
+          ],
+          "pos": [
+            -6.271563433216124,
+            7.632402432496391,
+            13.765118293760633
+          ],
+          "zoomFraction": 0.9739497877448583,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 393,
+          "visual": 1,
+          "scrollX": 0
+        }
+      }
+    },
+    {
+      "name": "rotate window: aspect/buffer update",
+      "status": "PASS",
+      "details": {
+        "w": 566,
+        "h": 212,
+        "aspect": 2.669811320754717,
+        "buffer": [
+          566,
+          212
+        ],
+        "dpr": 1,
+        "dir": [
+          0.3984083837074225,
+          -0.37940383212562934,
+          -0.8350589751388982
+        ],
+        "pos": [
+          -3.6832310175317438,
+          5.167536537388106,
+          8.340006015130843
+        ],
+        "zoomFraction": 0.9739497877448581,
+        "focused": false,
+        "fullscreen": false,
+        "inner": 820,
+        "visual": 1,
+        "scrollX": 0
+      }
+    },
+    {
+      "name": "rotate window: preserve orbit and relative zoom",
+      "status": "PASS",
+      "details": {
+        "before": {
+          "w": 375,
+          "h": 312,
+          "aspect": 1.2019230769230769,
+          "buffer": [
+            375,
+            312
+          ],
+          "dpr": 1,
+          "dir": [
+            0.3984083837074225,
+            -0.37940383212562934,
+            -0.8350589751388982
+          ],
+          "pos": [
+            -6.271563433216124,
+            7.632402432496391,
+            13.765118293760633
+          ],
+          "zoomFraction": 0.9739497877448583,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 393,
+          "visual": 1,
+          "scrollX": 0
+        },
+        "after": {
+          "w": 566,
+          "h": 212,
+          "aspect": 2.669811320754717,
+          "buffer": [
+            566,
+            212
+          ],
+          "dpr": 1,
+          "dir": [
+            0.3984083837074225,
+            -0.37940383212562934,
+            -0.8350589751388982
+          ],
+          "pos": [
+            -3.6832310175317438,
+            5.167536537388106,
+            8.340006015130843
+          ],
+          "zoomFraction": 0.9739497877448581,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 820,
+          "visual": 1,
+          "scrollX": 0
+        }
+      }
+    },
+    {
+      "name": "app focus: enter/exit matches parent and retains view",
+      "status": "PASS",
+      "details": {
+        "open": {
+          "w": 802,
+          "h": 291,
+          "aspect": 2.7560137457044673,
+          "buffer": [
+            802,
+            291
+          ],
+          "dpr": 1,
+          "dir": [
+            0.3984083837074224,
+            -0.37940383212562934,
+            -0.8350589751388979
+          ],
+          "pos": [
+            -3.683231017531743,
+            5.167536537388106,
+            8.340006015130841
+          ],
+          "zoomFraction": 0.973949787744858,
+          "focused": true,
+          "fullscreen": false,
+          "inner": 820,
+          "visual": 1,
+          "scrollX": 0
+        },
+        "close": {
+          "w": 566,
+          "h": 212,
+          "aspect": 2.669811320754717,
+          "buffer": [
+            566,
+            212
+          ],
+          "dpr": 1,
+          "dir": [
+            0.3984083837074224,
+            -0.37940383212562934,
+            -0.8350589751388979
+          ],
+          "pos": [
+            -3.683231017531743,
+            5.167536537388106,
+            8.340006015130841
+          ],
+          "zoomFraction": 0.973949787744858,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 820,
+          "visual": 1,
+          "scrollX": 0
+        }
+      }
+    },
+    {
+      "name": "accessibility zoom (CDP scale): no second camera zoom or CSS-size distortion",
+      "status": "PASS",
+      "details": {
+        "before": {
+          "w": 375,
+          "h": 312,
+          "aspect": 1.2019230769230769,
+          "buffer": [
+            375,
+            312
+          ],
+          "dpr": 1,
+          "dir": [
+            0.3984083837074223,
+            -0.3794038321256294,
+            -0.8350589751388979
+          ],
+          "pos": [
+            -6.271563433216122,
+            7.6324024324963915,
+            13.765118293760628
+          ],
+          "zoomFraction": 0.973949787744858,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 393,
+          "visual": 1,
+          "scrollX": 0
+        },
+        "pinch": {
+          "w": 375,
+          "h": 312,
+          "aspect": 1.2019230769230769,
+          "buffer": [
+            375,
+            312
+          ],
+          "dpr": 1,
+          "dir": [
+            0.3984083837074223,
+            -0.3794038321256294,
+            -0.8350589751388979
+          ],
+          "pos": [
+            -6.271563433216122,
+            7.6324024324963915,
+            13.765118293760628
+          ],
+          "zoomFraction": 0.973949787744858,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 393,
+          "visual": 1.5,
+          "scrollX": 0
+        },
+        "release": {
+          "w": 375,
+          "h": 312,
+          "aspect": 1.2019230769230769,
+          "buffer": [
+            375,
+            312
+          ],
+          "dpr": 1,
+          "dir": [
+            0.3984083837074223,
+            -0.3794038321256294,
+            -0.8350589751388979
+          ],
+          "pos": [
+            -6.271563433216122,
+            7.6324024324963915,
+            13.765118293760628
+          ],
+          "zoomFraction": 0.973949787744858,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 393,
+          "visual": 1,
+          "scrollX": 0
+        }
+      }
+    },
+    {
+      "name": "pan: real secondary-button drag and viewport change preserve target",
+      "status": "PASS",
+      "details": {
+        "homeTarget": [
+          6.661338147750939e-16,
+          1.660000000000002,
+          0.6200000000000045
+        ],
+        "pannedTarget": [
+          -0.9567404221519424,
+          1.3172917546081795,
+          0.7924264758582495
+        ],
+        "resizedTarget": [
+          -0.9567404221519431,
+          1.317291754608178,
+          0.792426475858246
+        ]
+      }
+    },
+    {
+      "name": "standard fullscreen lifecycle (test harness)",
+      "status": "PASS",
+      "details": {
+        "in": {
+          "w": 566,
+          "h": 212,
+          "aspect": 2.669811320754717,
+          "buffer": [
+            566,
+            212
+          ],
+          "dpr": 1,
+          "dir": [
+            -0.1022203450090812,
+            -0.2044406900181626,
+            -0.9735270953245841
+          ],
+          "pos": [
+            0.01354893048647321,
+            3.2578704598850123,
+            10.033277453366985
+          ],
+          "zoomFraction": 1.0058790810811782,
+          "focused": false,
+          "fullscreen": true,
+          "inner": 820,
+          "visual": 1,
+          "scrollX": 0
+        },
+        "out": {
+          "w": 566,
+          "h": 212,
+          "aspect": 2.669811320754717,
+          "buffer": [
+            566,
+            212
+          ],
+          "dpr": 1,
+          "dir": [
+            -0.1022203450090812,
+            -0.2044406900181626,
+            -0.9735270953245841
+          ],
+          "pos": [
+            0.01354893048647321,
+            3.2578704598850123,
+            10.033277453366985
+          ],
+          "zoomFraction": 1.0058790810811782,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 820,
+          "visual": 1,
+          "scrollX": 0
+        }
+      }
+    },
+    {
+      "name": "resize fallback without ResizeObserver: containing box, no window.resize",
+      "status": "PASS",
+      "details": {
+        "before": {
+          "w": 375,
+          "h": 312,
+          "aspect": 1.2019230769230769,
+          "buffer": [
+            375,
+            312
+          ],
+          "dpr": 1,
+          "dir": [
+            -0.10222034500908131,
+            -0.20444069001816256,
+            -0.9735270953245841
+          ],
+          "pos": [
+            1.6521448681011497,
+            4.964289736202299,
+            16.35471302953476
+          ],
+          "zoomFraction": 1.0000000000000004,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 393,
+          "visual": 1,
+          "scrollX": 0
+        },
+        "after": {
+          "w": 375,
+          "h": 210,
+          "aspect": 1.7857142857142858,
+          "buffer": [
+            375,
+            210
+          ],
+          "dpr": 1,
+          "dir": [
+            -0.10222034500908128,
+            -0.2044406900181626,
+            -0.9735270953245841
+          ],
+          "pos": [
+            1.1404260455561814,
+            3.9408520911123635,
+            11.481200433868398
+          ],
+          "zoomFraction": 1.0000000000000002,
+          "focused": false,
+          "fullscreen": false,
+          "inner": 393,
+          "visual": 1,
+          "scrollX": 0
+        }
+      }
+    },
+    {
+      "name": "scaled host: projected hint label and ring in local coordinates",
+      "status": "PASS",
+      "details": {
+        "id": "M.A",
+        "x": 78.99118531283861,
+        "y": 297.40144683407914,
+        "visible": true,
+        "labelStyle": "block",
+        "expected": [
+          53,
+          61
+        ],
+        "actual": [
+          53,
+          61
+        ],
+        "zoom": [
+          1.5957446808510638,
+          1.6
+        ],
+        "ringLocalPixels": 28
+      }
+    },
+    {
+      "name": "scaled host: two real taps connect both projected jacks",
+      "status": "PASS",
+      "details": {
+        "a": {
+          "x": 78.99118531283861,
+          "y": 297.40144683407914,
+          "visible": true,
+          "id": "M.A"
+        },
+        "b": {
+          "x": 68.75683772024888,
+          "y": 333.07602173261546,
+          "visible": true,
+          "id": "M.Z"
+        },
+        "wired": [
+          {
+            "a": "M.A",
+            "b": "M.Z"
+          }
+        ]
+      }
+    }
+  ],
+  "offlineSha256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+  "browser": "159.0.8154.109"
+}

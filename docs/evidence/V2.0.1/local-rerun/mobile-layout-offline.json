@@ -1,0 +1,993 @@
+{
+  "phase": "after",
+  "file": "DDL19-Offline.html",
+  "originalFileSHA256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+  "host": "Windows-11-10.0.26300-SP0",
+  "viewportPolicy": "native unless noted; two diagnostic profiles impose viewport meta in intercepted response, simulating an engine choosing a desktop layout width; do not attribute actual Redmi setting from this experiment. No browser UA override. Unmodified controls and artwork.",
+  "records": [
+    {
+      "screen": [
+        393,
+        852
+      ],
+      "inner": [
+        980,
+        2125
+      ],
+      "client": [
+        980,
+        2124
+      ],
+      "visual": [
+        980,
+        2124.580322265625,
+        0.4010204076766968,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 980,
+      "body": [
+        0,
+        0,
+        980,
+        2633.66
+      ],
+      "pointer": true,
+      "layout": "flex",
+      "portrait": true,
+      "stacked": true,
+      "stage": [
+        19.94,
+        301.75,
+        940.13,
+        1079.81
+      ],
+      "work": [
+        19.94,
+        1401.5,
+        940.13,
+        956.28
+      ],
+      "viewport": [
+        21.94,
+        403.48,
+        936.13,
+        807.33
+      ],
+      "clipped": [],
+      "meta": "width=980,viewport-fit=cover",
+      "mode": "phone",
+      "name": "wide-fit-393",
+      "policy": "width=980,viewport-fit=cover",
+      "inputWidth": 393,
+      "inputHeight": 852,
+      "screenshot": "after-wide-fit-393.jpg",
+      "scrollReachable": [],
+      "helpFitsRealViewport": {
+        "ok": true,
+        "dialog": [
+          47.3828125,
+          219.4453125,
+          885.234375,
+          1685.671875
+        ],
+        "visual": [
+          0,
+          0,
+          980,
+          2124.580322265625
+        ]
+      },
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        393,
+        852
+      ],
+      "inner": [
+        980,
+        2125
+      ],
+      "client": [
+        980,
+        2124
+      ],
+      "visual": [
+        393,
+        852,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 980,
+      "body": [
+        0,
+        0,
+        393,
+        1063.22
+      ],
+      "pointer": true,
+      "layout": "flex",
+      "portrait": true,
+      "stacked": true,
+      "stage": [
+        8,
+        120.8,
+        377,
+        434.75
+      ],
+      "work": [
+        8,
+        563.55,
+        377,
+        388.67
+      ],
+      "viewport": [
+        9,
+        161.8,
+        375,
+        323.75
+      ],
+      "clipped": [],
+      "meta": "width=980,initial-scale=1,viewport-fit=cover",
+      "mode": "phone",
+      "name": "wide-crop-393",
+      "policy": "width=980,initial-scale=1,viewport-fit=cover",
+      "inputWidth": 393,
+      "inputHeight": 852,
+      "screenshot": "after-wide-crop-393.jpg",
+      "scrollReachable": [],
+      "helpFitsRealViewport": {
+        "ok": true,
+        "dialog": [
+          10,
+          87.703125,
+          373,
+          676.59375
+        ],
+        "visual": [
+          0,
+          0,
+          393,
+          852
+        ]
+      },
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        393,
+        852
+      ],
+      "inner": [
+        393,
+        852
+      ],
+      "client": [
+        393,
+        852
+      ],
+      "visual": [
+        393,
+        852,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 393,
+      "body": [
+        0,
+        0,
+        393,
+        1060.22
+      ],
+      "pointer": true,
+      "layout": "flex",
+      "portrait": true,
+      "stacked": true,
+      "stage": [
+        8,
+        120.8,
+        377,
+        434.75
+      ],
+      "work": [
+        8,
+        563.55,
+        377,
+        388.67
+      ],
+      "viewport": [
+        9,
+        161.8,
+        375,
+        323.75
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "phone",
+      "name": "normal-393",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 393,
+      "inputHeight": 852,
+      "screenshot": "after-normal-393.jpg",
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        915,
+        412
+      ],
+      "inner": [
+        980,
+        442
+      ],
+      "client": [
+        980,
+        441
+      ],
+      "visual": [
+        915,
+        412,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 980,
+      "body": [
+        0,
+        0,
+        915,
+        483.5
+      ],
+      "pointer": true,
+      "layout": "grid",
+      "portrait": false,
+      "stacked": false,
+      "stage": [
+        8,
+        75,
+        623.31,
+        315
+      ],
+      "work": [
+        637.31,
+        75,
+        269.69,
+        326
+      ],
+      "viewport": [
+        9,
+        107,
+        621.31,
+        231
+      ],
+      "clipped": [],
+      "meta": "width=980,initial-scale=1,viewport-fit=cover",
+      "mode": "landscape",
+      "name": "wide-landscape-915",
+      "policy": "width=980,initial-scale=1,viewport-fit=cover",
+      "inputWidth": 915,
+      "inputHeight": 412,
+      "screenshot": "after-wide-landscape-915.jpg",
+      "scrollReachable": [],
+      "helpFitsRealViewport": {
+        "ok": true,
+        "dialog": [
+          182.5,
+          43.703125,
+          550,
+          324.59375
+        ],
+        "visual": [
+          0,
+          0,
+          915,
+          412
+        ]
+      },
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        320,
+        700
+      ],
+      "inner": [
+        320,
+        700
+      ],
+      "client": [
+        320,
+        700
+      ],
+      "visual": [
+        320,
+        700,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 320,
+      "body": [
+        0,
+        0,
+        320,
+        1047.47
+      ],
+      "pointer": true,
+      "layout": "flex",
+      "portrait": true,
+      "stacked": true,
+      "stage": [
+        8,
+        165.8,
+        304,
+        377
+      ],
+      "work": [
+        8,
+        550.8,
+        304,
+        388.67
+      ],
+      "viewport": [
+        9,
+        206.8,
+        302,
+        266
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "phone",
+      "name": "touch-320x700",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 320,
+      "inputHeight": 700,
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        360,
+        800
+      ],
+      "inner": [
+        360,
+        800
+      ],
+      "client": [
+        360,
+        800
+      ],
+      "visual": [
+        360,
+        800,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 360,
+      "body": [
+        0,
+        0,
+        360,
+        1040.47
+      ],
+      "pointer": true,
+      "layout": "flex",
+      "portrait": true,
+      "stacked": true,
+      "stage": [
+        8,
+        120.8,
+        344,
+        415
+      ],
+      "work": [
+        8,
+        543.8,
+        344,
+        388.67
+      ],
+      "viewport": [
+        9,
+        161.8,
+        342,
+        304
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "phone",
+      "name": "touch-360x800",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 360,
+      "inputHeight": 800,
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        412,
+        915
+      ],
+      "inner": [
+        412,
+        915
+      ],
+      "client": [
+        412,
+        915
+      ],
+      "visual": [
+        412,
+        915,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 412,
+      "body": [
+        0,
+        0,
+        412,
+        1084.16
+      ],
+      "pointer": true,
+      "layout": "flex",
+      "portrait": true,
+      "stacked": true,
+      "stage": [
+        8,
+        120.8,
+        396,
+        458.69
+      ],
+      "work": [
+        8,
+        587.48,
+        396,
+        388.67
+      ],
+      "viewport": [
+        9,
+        161.8,
+        394,
+        347.69
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "phone",
+      "name": "touch-412x915",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 412,
+      "inputHeight": 915,
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        480,
+        900
+      ],
+      "inner": [
+        480,
+        900
+      ],
+      "client": [
+        480,
+        900
+      ],
+      "visual": [
+        480,
+        900,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 480,
+      "body": [
+        0,
+        0,
+        480,
+        1078.47
+      ],
+      "pointer": true,
+      "layout": "flex",
+      "portrait": true,
+      "stacked": true,
+      "stage": [
+        8,
+        120.8,
+        464,
+        453
+      ],
+      "work": [
+        8,
+        581.8,
+        464,
+        388.67
+      ],
+      "viewport": [
+        9,
+        161.8,
+        462,
+        342
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "phone",
+      "name": "touch-480x900",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 480,
+      "inputHeight": 900,
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        768,
+        1024
+      ],
+      "inner": [
+        768,
+        1024
+      ],
+      "client": [
+        768,
+        1024
+      ],
+      "visual": [
+        768,
+        1024,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 768,
+      "body": [
+        0,
+        0,
+        768,
+        1075.53
+      ],
+      "pointer": true,
+      "layout": "flex",
+      "portrait": true,
+      "stacked": true,
+      "stage": [
+        8,
+        120.8,
+        752,
+        481
+      ],
+      "work": [
+        8,
+        609.8,
+        752,
+        372.73
+      ],
+      "viewport": [
+        9,
+        161.8,
+        750,
+        370
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "phone",
+      "name": "touch-768x1024",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 768,
+      "inputHeight": 1024,
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        980,
+        1250
+      ],
+      "inner": [
+        980,
+        1250
+      ],
+      "client": [
+        980,
+        1250
+      ],
+      "visual": [
+        980,
+        1250,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 980,
+      "body": [
+        0,
+        0,
+        980,
+        1055.53
+      ],
+      "pointer": true,
+      "layout": "grid",
+      "portrait": true,
+      "stacked": false,
+      "stage": [
+        35.27,
+        159.03,
+        558.47,
+        790
+      ],
+      "work": [
+        609.73,
+        159.03,
+        335,
+        458.17
+      ],
+      "viewport": [
+        36.27,
+        212.03,
+        556.47,
+        650
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "standard",
+      "name": "touch-980x1250",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 980,
+      "inputHeight": 1250,
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        1024,
+        768
+      ],
+      "inner": [
+        1024,
+        768
+      ],
+      "client": [
+        1024,
+        768
+      ],
+      "visual": [
+        1024,
+        768,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 1024,
+      "body": [
+        0,
+        0,
+        1024,
+        805.91
+      ],
+      "pointer": false,
+      "layout": "grid",
+      "portrait": false,
+      "stacked": false,
+      "stage": [
+        36.86,
+        160.05,
+        599.28,
+        539.36
+      ],
+      "work": [
+        652.14,
+        160.05,
+        335,
+        458.17
+      ],
+      "viewport": [
+        37.86,
+        213.05,
+        597.28,
+        399.36
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "standard",
+      "name": "desktop-1024x768",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 1024,
+      "inputHeight": 768,
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "client": [
+        1440,
+        900
+      ],
+      "visual": [
+        1440,
+        900,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 1440,
+      "body": [
+        0,
+        0,
+        1440,
+        919.11
+      ],
+      "pointer": false,
+      "layout": "grid",
+      "portrait": false,
+      "stacked": false,
+      "stage": [
+        51.83,
+        180.61,
+        946.34,
+        632
+      ],
+      "work": [
+        1018.17,
+        180.61,
+        370,
+        468.17
+      ],
+      "viewport": [
+        52.83,
+        239.61,
+        944.34,
+        486
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "standard",
+      "name": "desktop-1440x900",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 1440,
+      "inputHeight": 900,
+      "scrollReachable": [],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        852,
+        393
+      ],
+      "inner": [
+        852,
+        393
+      ],
+      "client": [
+        852,
+        393
+      ],
+      "visual": [
+        852,
+        393,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 852,
+      "body": [
+        0,
+        0,
+        852,
+        463
+      ],
+      "pointer": true,
+      "layout": "grid",
+      "portrait": false,
+      "stacked": false,
+      "stage": [
+        8,
+        75,
+        600,
+        296
+      ],
+      "work": [
+        614,
+        75,
+        230,
+        307
+      ],
+      "viewport": [
+        9,
+        107,
+        598,
+        212
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "standard",
+      "name": "touch-852x393",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 852,
+      "inputHeight": 393,
+      "scrollReachable": [
+        "wireList",
+        "undo",
+        "clear",
+        "mistakes"
+      ],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    },
+    {
+      "screen": [
+        640,
+        360
+      ],
+      "inner": [
+        640,
+        360
+      ],
+      "client": [
+        640,
+        360
+      ],
+      "visual": [
+        640,
+        360,
+        1,
+        0,
+        0
+      ],
+      "dpr": 1,
+      "pageWidth": 640,
+      "body": [
+        0,
+        0,
+        640,
+        430
+      ],
+      "pointer": true,
+      "layout": "grid",
+      "portrait": false,
+      "stacked": false,
+      "stage": [
+        8,
+        75,
+        388,
+        263
+      ],
+      "work": [
+        402,
+        75,
+        230,
+        274
+      ],
+      "viewport": [
+        9,
+        107,
+        386,
+        179
+      ],
+      "clipped": [],
+      "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+      "mode": "standard",
+      "name": "touch-640x360",
+      "policy": "stock R2 or candidate",
+      "inputWidth": 640,
+      "inputHeight": 360,
+      "scrollReachable": [
+        "wireList",
+        "undo",
+        "clear",
+        "mistakes"
+      ],
+      "checks": {
+        "expectedLayout": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "helpFits": true
+      }
+    }
+  ],
+  "browser": "159.0.8154.109"
+}

@@ -26,13 +26,14 @@ with tempfile.TemporaryDirectory(prefix=".ddl19-build-", dir=root) as td:
         p=(root/m.group(1)).resolve()
         if root not in p.parents or not p.is_file():raise ValueError("invalid local CSS path")
         return "<style>\n"+p.read_text(encoding="utf-8")+"</style>"
-    html=re.sub(r'<link\b[^>]*?href=["\']([^"\']+\.css)["\'][^>]*>',css,html,flags=re.I)
+    html=re.sub(r'<link\b[^>]*?href=["\']([^"\'?]+\.css)(?:\?[^"\']*)?["\'][^>]*>',css,html,flags=re.I)
     html=re.sub(r'<script\b[^>]*type=["\']importmap["\'][^>]*>.*?</script>','',html,flags=re.S|re.I)
-    pattern=r'<script\b[^>]*src=["\'](?:\./)?app\.mjs["\'][^>]*>\s*</script>'
+    pattern=r'<script\b[^>]*src=["\'](?:\./)?app\.mjs(?:\?[^"\']*)?["\'][^>]*>\s*</script>'
     html,n=re.subn(pattern,lambda _: '<script>\n'+re.sub(r'</script',lambda m:r'<\/script',js,flags=re.I)+'\n</script>',html,flags=re.I)
     if n!=1:raise ValueError("Expected one app.mjs script; matched "+str(n))
     if re.search(r'<script[^>]*src=|<link[^>]*href=["\'](?:https?:)?//', html,re.I):
         raise ValueError("External or remaining script reference")
     dest=root/"DDL19-Offline.html"
-    dest.write_text(html,encoding="utf-8")
+    # Explicit LF makes the frozen single-file build byte-reproducible on Windows too.
+    dest.write_text(html,encoding="utf-8",newline="\n")
     print(dest.name,dest.stat().st_size,"bytes")

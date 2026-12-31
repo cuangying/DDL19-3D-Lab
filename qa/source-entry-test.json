@@ -1,0 +1,39 @@
+{
+  "source": {
+    "requests": [
+      "http://localhost/index.html?layout=phone",
+      "http://localhost/style.css?v=2.0.1",
+      "http://localhost/extensions.css",
+      "http://localhost/app.mjs?v=2.0.1",
+      "http://localhost/vendor/three.module.js",
+      "http://localhost/vendor/OrbitControls.js",
+      "http://localhost/model.mjs",
+      "http://localhost/circuit.mjs",
+      "http://localhost/extensions.mjs",
+      "http://localhost/responsive.mjs",
+      "http://localhost/diagnostic.mjs",
+      "http://localhost/vendor/three.core.js",
+      "http://localhost/index.html?layout=auto",
+      "http://localhost/style.css?v=2.0.1",
+      "http://localhost/extensions.css",
+      "http://localhost/app.mjs?v=2.0.1",
+      "http://localhost/vendor/three.module.js",
+      "http://localhost/vendor/OrbitControls.js",
+      "http://localhost/model.mjs",
+      "http://localhost/circuit.mjs",
+      "http://localhost/extensions.mjs",
+      "http://localhost/responsive.mjs",
+      "http://localhost/diagnostic.mjs",
+      "http://localhost/vendor/three.core.js"
+    ],
+    "failed": [],
+    "errors": [],
+    "manualQuery": true,
+    "autoDesktop": true
+  },
+  "offlineNoHTTP": true,
+  "offlineManualToggle": true,
+  "offlineSHA256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+  "browserVersion": "159.0.8154.109",
+  "scope": "actual Chromium, no WebGL fallback to isolate source cache/query and layout preference behavior"
+}
