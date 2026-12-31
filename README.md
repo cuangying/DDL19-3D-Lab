@@ -1,121 +1,88 @@
-# DDL-19 V2.0 R2 — High-Fidelity Refinement
+# DDL-19 V2.0.1 正式版 — 移动端兼容性修复
 
-**DDL-19 电工虚拟实训平台 · V2.0 R2 视觉精修正式版**。R2 经用户观看并在电脑、手机实际试用后验收发布；它延续 V1.0.1 的虚拟电工实训结构，重点提升模型标识、机械外观、材质光照与近景可读性，**不是电气引擎重构，也不是完整工业级物理仿真**。
+**DDL-19 电工虚拟实训平台 · V2.0.1 正式版**。本版只修复移动浏览器在部分竖屏设备上采用宽桌面布局、工作区被裁切的问题，并加固三维容器尺寸与相机响应；**不改变 R2 的模型、材质、50 个端子、3 个按钮、18 个动态触点、七道练习或电气逻辑**。它不是 R3，也不是完整工业级物理仿真。
 
 > **安全声明：本项目仅用于虚拟教学和电工实操考试复习。未经专业教师现场核验，不得作为真实 220V 或 380V 电气接线依据。**
 >
-> 模型、铭牌、端子和颜色仅作教学示意；不是照片级、扫描级或实物测绘级数字孪生。照片未核验的内部通断、额定参数、绝缘和安全条件不得依据本软件推定。
+> 模型、铭牌、端子和颜色仅作教学示意；照片未核验的内部通断、额定参数、绝缘和安全条件不得依据本软件推定。
 
-[正式版本与下载](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0-r2) · [R2 版本说明与安装](docs/releases/V2.0-R2/RELEASE_NOTES.md) · [QA 与复现](docs/releases/V2.0-R2/QA_TESTING.md) · [模型资产](docs/releases/V2.0-R2/MODEL_ASSETS.md) · [回滚指南](docs/releases/V2.0-R2/ROLLBACK.md) · [发布回验](docs/releases/V2.0-R2/RELEASE_VERIFICATION.md)
+[版本说明](docs/releases/V2.0.1/RELEASE_NOTES.md) · [安装与离线运行](docs/releases/V2.0.1/INSTALL_OFFLINE.md) · [根因与兼容边界](docs/releases/V2.0.1/MOBILE_COMPATIBILITY.md) · [QA 与复现](docs/releases/V2.0.1/QA_TESTING.md) · [本地实测](docs/releases/V2.0.1/LOCAL_VALIDATION.md) · [回滚方案](docs/releases/V2.0.1/ROLLBACK.md) · [官方校验清单](releases/V2.0.1/SHA256SUMS.txt)
 
-## 发布状态
+## 当前发布状态
 
-- 用户确认“电脑手机都试过了，发布最新版”后，Pull Request [#1](https://github.com/cuangying/DDL19-3D-Lab/pull/1) 已合并到 `main`，合并提交 `344b412a5da1e30a0b4d49009c879256da7dc21e`；`v2.0-r2` 已提升为最新正式 Release（不再预发布）。
-- [在线体验](https://cuangying.github.io/DDL19-3D-Lab/) 已由 GitHub Pages 从该 `main` 自动构建；公网 `index.html` 与离线 HTML 的 SHA-256 均与 R2 冻结件一致，构建后公网浏览器回归13/13（含移动触控仿真）。实体电脑/手机主观体验由用户实际验收确认。
-- `v1.0.1` 标签、Release、历史提交和原始发行资产保持不变。V2.0 R1 是本地冻结的上一轮基线，未作为 GitHub 标签/Release 发布；其离线版本、对照图和说明在本地原件及 v2.0-r2 Release 证据中保留。
+- **真机验收范围：** 用户已确认同一台红米手机的 Google Chrome 与系统默认浏览器竖屏布局通过真机验收。竖屏、横屏、全屏、触控接线与三档画质的其余真机功能仍待用户继续确认；本仓库不把自动化和仿真写成实体手机通过。
+- **更新分支：** 本次整理在 `fix/mobile-v2.0.1`，以正式版视觉标识和构建产物制成 `v2.0.1`。在用户明确确认剩余真机功能正常并批准发布前，只创建 Pull Request 与预发布 Release，**不合并 `main`、不更新 GitHub Pages**。
+- **线上仍为 V2.0 R2：** [现有在线地址](https://cuangying.github.io/DDL19-3D-Lab/) 在获准合并前仍由 `main` 的 V2.0 R2 提供；当前 `main` 为 `b393451fe1ad7ae80914fcf8fd1679a838e5f3aa`。验收 V2.0.1 请使用本分支或 Release 的独立离线 HTML。
+- **历史保留：** `v1.0.1`、`v2.0-r2` 的标签、Release 与资产均保留；发布前已备份 `main` 与完整 Git bundle。未 force push、未重写历史。
 
-## R2 实际画面
+## 本版修复
 
-以下为本次提供的 R2 同机位真实浏览器截图，1024×576、高清档；镜头位置/四元数/FOV 与 R1 锁定一致，非合成效果图、非 AI 生成替代图。
+- **宽视口误判：** 原 R2 的响应式 CSS 只看布局宽度与方向。当竖屏浏览器报告接近桌面的布局宽度时，会选用双列，右侧工作单落在可视区域之外。V2.0.1 的 `responsive.mjs` 综合布局视口、`visualViewport` 及倍率、屏幕尺寸与触控能力识别“窄手机却给出宽桌面视口”，对这类情况使用单列与适屏补偿；标准窄屏继续使用原有单列，普通桌面继续双列。
+- **不靠改模型或禁用缩放解决：** 保留原 viewport meta 与用户缩放；不通过 `overflow-x:hidden` 隐藏被裁控件。已自动缩小的宽视口按初始倍率校准内容密度；已按 1 倍裁切的宽视口按实际屏宽排版，不强行放大。
+- **相机与容器：** `app.mjs` 保留轨道方向、相对缩放与平移，监听容器、屏幕方向、窗口、页面恢复、可视视口及全屏变化，并按实际容器更新相机纵横比与缓冲区；聚焦提示和拾取环使用局部坐标，解除 CSS zoom 下的点击错位。
+- **手动兜底：** 「使用说明 → 手机布局兼容」可强制手机单列，也可在地址后加 `?layout=phone`；`?layout=auto` 恢复自动。支持时保存本页同源偏好，禁本地存储时仅本次生效。
+- **诊断：** 新增独立 `DDL19-Mobile-Viewport-Diagnostic.html` 及内嵌「帮助 → 视口诊断」，便于遇到厂商浏览器差异时取证。
 
-| 整机外观 | 接触器近景 |
-| --- | --- |
-| ![R2整机](docs/evidence/V2.0-R2/same-camera-r2/01-overall.png) | ![R2接触器](docs/evidence/V2.0-R2/same-camera-r2/04-contactor.png) |
+完整根因、复现与未外推边界见 [MOBILE_COMPATIBILITY.md](docs/releases/V2.0.1/MOBILE_COMPATIBILITY.md)；dot 原始交付报告原文保留在 [reference](docs/releases/V2.0.1/reference/DOT_ROOT_CAUSE_AND_ACCEPTANCE_REPORT.md)，其中“候选”措辞属于历史来源件。
 
-| 端子盒与电机铭牌 | 插孔近景 |
-| --- | --- |
-| ![R2电机](docs/evidence/V2.0-R2/same-camera-r2/07-motor.png) | ![R2插孔](docs/evidence/V2.0-R2/same-camera-r2/05-jack.png) |
+## 保留的模型与教学逻辑
 
-完整九机位和 R1/R2 对照 ZIP 位于 v2.0-r2 Release 附件与 [R2 证据说明](docs/evidence/V2.0-R2/README.md)。
+| 资产/逻辑 | 成品 SHA-256 | 本版状态 |
+| --- | --- | --- |
+| `model.mjs` | `7db4399cd666c33d034703ec4e0d98b30902f9663ab59dac99cfd2733767a039` | 未改，R2 原字节 |
+| `DDL19-Lab.glb` | `f4859fbea894a7b41a4e4d6e3110e07373bd3478a743411f13c10b6f76d91788` | 未改，5,877,384 B；解压自原始模型 ZIP，ZIP 哈希另见校验清单 |
+| `circuit.mjs` | `448c701548f0d8c7825b0bf57ed70a9950ef05cec2d3ff7b1ed1d9830fe2eb26` | 未改，原电气/练习判定 |
+| `extensions.mjs` | `b768f9902866606f32227d3f937f91c4010ee194b5663189b7d13703e4051640` | 未改，原拓展逻辑 |
+| 原测试、扩展 CSS、vendor、启动脚本 | 见清单 | 全部与 R2 字节一致 |
 
-## R2 精修内容
+- **50 个虚拟端子、3 个按钮、18 个动态触点、32 种显示夹具状态**：Geometry Lock 逐项与 R2 对比通过。
+- **七道练习**：三角形、点动、自锁、相序反转、接触器互锁、按钮互锁、双重互锁的参考接线、评分和离散电气逻辑未改；本次浏览器实测七任务依次 100 分。
+- **三档画质**：流畅/高清/极致仍为原几何与渲染预算的切换，没有用降低档位冒充修复；浏览器触控实测实际切换三档并保持接线可操作性。
+- **静态 GLB 不含电路逻辑**；网页运行时使用 `model.mjs`，不加载该 GLB。模型资产说明沿用 [V2.0 R2 模型说明](docs/releases/V2.0-R2/MODEL_ASSETS.md)，本版未改模型结构或材质。
 
-- **标识与中文印刷**：以整数物理像素绘制细字，高对比红黑标识、经调整的电压表标值/警示、电机端子字母与铭牌数据、清楚区分照片丝印与新增教学行名；未分发商用字体。
-- **接触器与紧固件**：KM1/KM2/KM3 局部采用多层挤出壳、真实凹孔与十字槽、橙色滑槽；KM3 在原组内调整相对外观比例，仍仅观察不可接线。
-- **插孔与导线**：圆滑绝缘环、深孔、黄铜套筒、独立绝缘插头和应力释放筋；导线中心线、端子和连接关系不变，仅升级实际几何。
-- **机械与材质**：圆角面板/把手、凹槽螺钉、低噪丝印、区分塑料/金属/绝缘的本地 PBR；无外部 HDRI 或商用贴图。
-- **分档光影与观察**：流畅/高清/极致三档、原整机视角保留，新增 KM1/KM2/KM3、插孔微距及 SB3 避挡聚焦。画质是性能/细节预算，不保证所有设备固定帧率。
+## 已验证与未验证
 
-### 视觉精修的精确边界
+**已实际执行（本机 Windows 11 + Chrome 159 无头、Playwright 移动视口/CDP 触控，除非另注）：**
 
-R2 是外观和显示/交互细节精修：`model.mjs` 的局部壳体、插孔、标识、LOD、铭牌和 `app.mjs` 的插头/缓存/光影/特写有改动；**`circuit.mjs`、`extensions.mjs`、两套旧测试和 vendored Three.js 与 V1.0.1 逐字节一致**。受保护的 10 个主体/子组、50 个端子锚点与拾取矩阵、3 按钮、18 触点枢轴/示教片、电机转轴及七道练习参考接线保持。允许的局部可见三角面变化已在 Geometry Lock 中量化，未把“换色”冒充全部几何升级。
+- `npm ci`、`npm test` 退出 0，原 46 项测试 **46/46**（39 项电路 + 7 项拓展原理）。
+- `qa/mobile-geometry-lock.py` 对 `main` 的 R2 基线：**156/156 PASS**，含 50 端子、3 按钮、18 触点、七题与冻结资产校验。
+- 官方离线 HTML 的独立基础回归 **13/13**：桌面鼠标旋缩/真实三维点线/撤销、点动 12 线、自锁 15 线；移动竖/横仿真无横向溢出、CDP 真实触控旋转缩放与触控自锁。
+- 相机/视口专项 **11/11**：纵横比与缓冲、旋缩保持、旋转窗口、应用专注、浏览器无障碍缩放、平移、标准全屏生命周期、容器改变无 `window.resize` 的回退路径、缩放宿主内提示环与真实触控接线。
+- 布局矩阵：源码与官方离线件各 **14 个视口配置、每配置 5 项检查全部通过**；宽视口单列、适屏与裁切补偿、横屏并排、无控件裁切。
+- 交互复测：真实 WebGL 移动渲染 **2/2**；真实触控交互 **8/8**（横竖/专注/无障碍缩放/三档/三维接线/点动/自锁/离线无异常）；50/50 独立触控端子命中；七道练习 UI 与 18 触点状态夹具 **8/8**（2D 回退路径）；无障碍缩放 **2/2**；独立诊断与源入口版本查询各 **1/1**。
+- 官方离线文件 `DDL19-Offline.html` **838,558 B**，SHA-256 `77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd`，由正式源码重复构建校验一致。
 
-## 已验证能力
+**实体真机状态：**
 
-- **50 个虚拟端子**：原 ID、逻辑顺序、锚点、拾取体/元数据保持；R2 桌面高清档真实鼠标逐孔 50/50；R1 基线和候选的固定旧视角探针均 202/212，剩余10处为已知旧总览遮挡，新聚焦提供可操作视角，不宣称总览无遮挡。
-- **18 个动态教学触点**：18 个枢轴/示教片完整保留；R2 几何锁检的 18 项与旧版逐项一致，状态联动、按钮和转轴动作由独立浏览器测试再次覆盖；32 种视觉状态组合是显示夹具，不代表允许两线圈同时吸合的电气逻辑。
-- **七道原有练习**：三角形（6线）、点动（12线）、自锁（15线）、相序反转（12线）、接触器互锁（28线）、按钮互锁（28线）、双重互锁（30线）。本次本地 Windows Chrome 159 离线回归从空白逐线完成 **7/7 且各 100 分**，动作/18 触点状态由原测试套件覆盖。
-- **点动、自锁、停止、相序及互锁**：原有 `circuit.mjs` 未改；原有 46 项自动测试本次重跑 **46/46**。点动松手停止、自锁松手保持、按停止释放、按钮/接触器互锁等为原有离散图论逻辑。
-- **三档画质**：流畅/高清/极致实际切换与画布预算、模型 LOD、回档测试已执行；详见下方性能边界。
-- **真实三维端子点击**：Windows 11、Chrome 159 无头软件/图形路径下，对真实画布渲染坐标逐孔鼠标点击并独立核验，最终离线冻结件 **50/50**。
+- **已由用户确认：** 红米手机，Google Chrome + 系统默认浏览器，**竖屏布局**。
+- **待用户确认，尚无实体通过结论：** 红米手机横屏旋转、全屏、触控实际接线/手势、三档画质实机体验及长期性能；其他 Android/iOS 机型、微信/QQ/抖音内置浏览器与 Windows 实体触摸屏。
+- 自动化中的“Android 仿真”“Redmi UA”只是 Playwright 模拟，不是实体设备；短时无错误不推出长期温度/内存/显存或全机型兼容。
 
-## 尚未实现或尚未验证
+## 下载与运行
 
-本次没有改电气引擎，也没有新增以下能力，不得夸大为完整工业系统：
+正式成品将随 [v2.0.1 Release](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0.1) 发布。当前为**预发布验收**：可下载附件中的官方离线 HTML，或直接打开本仓库根目录的 [DDL19-Offline.html](DDL19-Offline.html) 并在本机浏览器打开；它不需要安装 Python、Node 或联网。无需把源码与模型 ZIP 同时解开才能运行单文件 HTML。
 
-- 未实现工程级物理电气计算（真实电流、电压场、电磁瞬态、电弧、热网络等）。
-- 未实现完整热继电器过载保护、保护曲线或真实整定。
-- 未实现完整缺相故障诊断；现有行为仅为 V1.0.1 的离散教学逻辑/虚拟保护。
-- **实体 Android 真机性能、触控与兼容性未验收**。已做的是 Chromium 移动视口/CDP 触控仿真，不等同于实体安卓机；`NOT TESTED`。
-- **长期温度、内存/显存、持续运行和耐久测试未验收**；短窗 FPS 不是长期稳定性结论。
-- DDL-19A、KM3、FR/KT、PE 等照片未核验区域仅供观察，不新增可接线端子或真实厂家内部通断。
-- 实物尺寸、铭牌额定参数、机壳内结构、绝缘和教师端子核验仍未完成。R2 不是照片级/扫描级模型；个别微距角度仍可能有印刷遮挡或离散弧面。
+- 官方离线 HTML：838,558 B，SHA-256 `77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd`。
+- dot 原始交付的格式冻结来源件 SHA-256 为 `a6d387e1196745c2eaf7307e6ad86c0b82a094dd66b3f3fcdf574eb2c6b9555c`；两者只差正式版名称/诊断标识与 LF 构建确定性，来源件保留在 QA 证据和原始清单中，不混作官方成品哈希。
+- 详细安装、验证、排障与浏览器建议见 [INSTALL_OFFLINE.md](docs/releases/V2.0.1/INSTALL_OFFLINE.md)。
 
-## 下载与离线运行
-
-### 最终用户（无需安装）
-
-1. 打开 [v2.0-r2 Release](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0-r2)，下载 `DDL19-V2.0-R2-Offline.html`，校验 SHA-256 为 `82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57`。
-2. Windows 双击该 HTML，或用 Edge/Chrome 打开；不需要联网，运行资源均已内嵌。
-3. 安卓推荐直接用手机浏览器打开 [R2 Pages 在线体验](https://cuangying.github.io/DDL19-3D-Lab/)，或将同一 HTML 保存到本机用支持本地脚本与 WebGL2 的系统浏览器打开；文件预览器禁脚本时可使用可信局域网。用户已实际试用电脑和手机验收；长期/全机型性能边界仍见后文。
-4. 画质建议：移动设备可先用「流畅」；「高清/极致」几何更细，软件栅格可能明显变慢，不保证即时响应或固定帧率。
-
-完整安装、源码/模型 ZIP 的合并使用和排障见 [R2 安装与离线运行](docs/releases/V2.0-R2/INSTALL_OFFLINE.md)。仓库根目录的 [DDL19-Offline.html](DDL19-Offline.html) 已是同一冻结 R2 交付件，[DDL19-Lab.glb](DDL19-Lab.glb) 是独立静态模型。
-
-## 模型资产说明
-
-| 资产 | 大小（字节） | SHA-256 | 用途 |
-| --- | ---: | --- | --- |
-| `DDL19-V2.0-R2-Offline.html` / 仓库 `DDL19-Offline.html` | 826,973 | `82538d0a23f642c3e09eb42adf3a4634c03a8bbf3c10cdef59dc0a2ed4a88c57` | 独立可运行网页；Three.js、应用与程序化模型在文件内 |
-| `DDL19-V2.0-R2-Model.zip`（用户给定“模型 SHA-256”） | 2,005,767 | `f1971aeee638437978b67843e077ba3dbcc5b730ed300a0f65f950d10469a106` | Release 模型 ZIP 校验值 |
-| ZIP 内的 `DDL19-Lab.glb` / 仓库 `DDL19-Lab.glb` | 5,877,384 | `f4859fbea894a7b41a4e4d6e3110e07373bd3478a743411f13c10b6f76d91788` | 静态 glTF 2.0 外观资产，可导入查看；不含电气仿真或动态动画 |
-
-**两个模型哈希不要混用**：任务给出的 `f1971…a106` 是 `DDL19-V2.0-R2-Model.zip` 压缩包哈希，与用户清单一致；解压后的 GLB 文件哈希是 `f4859f…1788`，与验收报告、Geometry Lock 和发布清单一致。GLB 经 Khronos glTF Validator 检查为 0 error、0 warning、34 infos；261 节点、207 网格定义、225 可见实例、129 材质、20 内嵌纹理、122,328 可见实例三角面（校验器按共享网格定义统计为122,112），无外链、无动画、无隐藏拾取代理。网页运行时使用 `model.mjs`，不加载该 GLB。详述见 [模型资产说明](docs/releases/V2.0-R2/MODEL_ASSETS.md)。
-
-## 本地重跑与 QA
+## 本地构建与 QA
 
 ```powershell
 npm ci
-npm test                 # 原有46项：39电路 + 7拓展逻辑
-python -m http.server 8190 --bind 127.0.0.1
-# 打开 http://127.0.0.1:8190/
+npm test
+npm run build:offline
+python qa/mobile-geometry-lock.py <R2基线目录> . qa-out/geometry-lock
+python tests/browser_release.py --browser "C:\Program Files\Google\Chrome\Application\chrome.exe" --url "file:///.../DDL19-Offline.html" --offline --out qa-out/browser
 ```
 
-- 本次重跑：`npm test` **46/46**（Node 22.24.0），`qa/geometry-lock-R2.mjs` 对 V1.0.1 基线 **144/144**（0失败；其中含50端子、3按钮、18触点、七题不变、旧46测试），`qa/mechanical/probe-mechanical.mjs` **4/4**；官方 glTF Validator 0错误0警告；R2 离线 HTML 自包含浏览器回归 **13/13**；提供的 R2 QA 脚本在本次环境重跑桌面 7/7、七课题 7/7、移动触控仿真 7/7。详见 [QA 测试说明](docs/releases/V2.0-R2/QA_TESTING.md) 与 [实测报告](docs/releases/V2.0-R2/LOCAL_VALIDATION.md)。
-- 性能必须区分档位/环境：随附报告记录软件 SwiftShader 下部分短窗很慢，Chrome 软件极致曾出现1秒窗0新增帧并如实标为软件性能失败；同一报告记录 RTX5060 Laptop GPU/Chrome 默认 ANGLE 对 15 线自锁短窗三档均连续出帧，R1/R2 表现接近。短窗结果不能外推安卓真机、长期温度/内存或实际教学帧率。
-- 原有 V1 报告与截图保留在 `docs/` 作为历史；本版当前证据在 `docs/releases/V2.0-R2/`、`docs/evidence/V2.0-R2/`。`tests/browser_release.py` 已适配 R2 导线几何，仍可用于离线/源码冒烟。
+Geometry Lock 需要 R2 冻结基线与候选两个独立目录。浏览器 QA 会写 `evidence/` 或自定义输出目录，运行后按需清理其未跟踪文件；Windows 下个别原 Linux QA 脚本用 `CHROME` 环境变量选择浏览器，并以 `PYTHONUTF8=1` 保证中文路径/JSON 编解码。完整命令、改动说明与数字见 [QA_TESTING.md](docs/releases/V2.0.1/QA_TESTING.md)、[LOCAL_VALIDATION.md](docs/releases/V2.0.1/LOCAL_VALIDATION.md) 和 [本次脱敏证据](docs/evidence/V2.0.1/README.md)。
 
-## 仓库结构
+## 发布后动作（仅在用户批准后）
 
-```text
-DDL19-3D-Lab/
-├── index.html / app.mjs / style.css        # R2界面、三维交互、材质与画质
-├── model.mjs                               # 可维护的R2程序化模型
-├── circuit.mjs / extensions.mjs            # 原V1.0.1电气教学逻辑，本次未改
-├── DDL19-Offline.html                      # R2冻结离线单文件
-├── DDL19-Lab.glb                           # R2静态glTF模型
-├── qa/                                     # R2几何锁、浏览器、机械/字体专项脚本与报告
-├── tests/browser_release.py                # 独立回归冒烟，适配R2绝缘插头导线网格
-├── docs/releases/V2.0-R2/                  # 发布说明、安装、模型、QA、回滚、原验收报告
-├── docs/evidence/V2.0-R2/                  # 九机位R2图、专项报告、本次实测摘要与JSON
-├── releases/V2.0-R2/                       # 发布清单与校验文件，不重复塞大型证据ZIP
-├── vendor/                                 # 原Three.js r180及MIT许可证
-├── LICENSE / THIRD_PARTY_NOTICES.md        # 原MIT与第三方说明
-└── main历史文档/标签/release              # 保留V1.0.1，未覆盖
-```
+1. 用户确认剩余真机功能正常并明确批准发布。
+2. 将本分支 Pull Request 合入 `main`，并把 `v2.0.1` Release 从预发布提升为正式版。
+3. 等待 GitHub Pages 从新 `main` 构建；对 HTTPS 公网地址读取 `index.html`、`style.css?v=2.0.1`、`app.mjs?v=2.0.1`、`responsive.mjs`、`diagnostic.mjs` 与 `DDL19-Offline.html`，核对哈希/版本标识，避免缓存混用。
+4. 对公网 V2.0.1 重跑浏览器回归并记录构建提交与结果。
 
-## 许可证、来源与历史
-
-- 保留原 [MIT License](LICENSE)、原作者署名和 [第三方组件声明](THIRD_PARTY_NOTICES.md)。Three.js r180 及其他 vendor 原许可证未变。
-- 当前目录延续原仓库的公开维护结构；V2 精修来源、授权照片依据、字体隔离和草稿/最终件区分见 [原始 R2 验收报告](docs/releases/V2.0-R2/ACCEPTANCE_REPORT.md)。
-- 原 V1.0.1 标签 `v1.0.1`、Release 三附件与公开 Pages 未被覆盖；备份与回滚步骤见 [回滚指南](docs/releases/V2.0-R2/ROLLBACK.md) 和 [更新日志](CHANGELOG.md)。
+上述步骤尚未执行；回滚与批准前保护见 [ROLLBACK.md](docs/releases/V2.0.1/ROLLBACK.md)。保留原 [MIT 许可证](LICENSE) 与 [第三方声明](THIRD_PARTY_NOTICES.md)；V2.0 R2 发布说明见 [docs/V20-R2-README.md](docs/V20-R2-README.md) 与 GitHub `v2.0-r2` 历史 Release。

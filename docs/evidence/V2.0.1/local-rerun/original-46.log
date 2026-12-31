@@ -1,0 +1,287 @@
+TAP version 13
+# Subtest: 50 visual-terminal IDs unique; six motor IDs not inferred from color alone
+ok 1 - 50 visual-terminal IDs unique; six motor IDs not inferred from color alone
+  ---
+  duration_ms: 4.0585
+  type: 'test'
+  ...
+# Subtest: 三角形连接 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+ok 2 - 三角形连接 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+  ---
+  duration_ms: 6.3231
+  type: 'test'
+  ...
+# Subtest: 三角形连接 essential-wire deletion never scores complete
+ok 3 - 三角形连接 essential-wire deletion never scores complete
+  ---
+  duration_ms: 3.5793
+  type: 'test'
+  ...
+# Subtest: 电动机点动 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+ok 4 - 电动机点动 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+  ---
+  duration_ms: 3.1635
+  type: 'test'
+  ...
+# Subtest: 电动机点动 essential-wire deletion never scores complete
+ok 5 - 电动机点动 essential-wire deletion never scores complete
+  ---
+  duration_ms: 5.2613
+  type: 'test'
+  ...
+# Subtest: 接触器自锁 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+ok 6 - 接触器自锁 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+  ---
+  duration_ms: 4.1485
+  type: 'test'
+  ...
+# Subtest: 接触器自锁 essential-wire deletion never scores complete
+ok 7 - 接触器自锁 essential-wire deletion never scores complete
+  ---
+  duration_ms: 6.0208
+  type: 'test'
+  ...
+# Subtest: 相序与反转 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+ok 8 - 相序与反转 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+  ---
+  duration_ms: 2.6537
+  type: 'test'
+  ...
+# Subtest: 相序与反转 essential-wire deletion never scores complete
+ok 9 - 相序与反转 essential-wire deletion never scores complete
+  ---
+  duration_ms: 4.8549
+  type: 'test'
+  ...
+# Subtest: 接触器互锁 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+ok 10 - 接触器互锁 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+  ---
+  duration_ms: 5.6538
+  type: 'test'
+  ...
+# Subtest: 接触器互锁 essential-wire deletion never scores complete
+ok 11 - 接触器互锁 essential-wire deletion never scores complete
+  ---
+  duration_ms: 16.4503
+  type: 'test'
+  ...
+# Subtest: 按钮互锁 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+ok 12 - 按钮互锁 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+  ---
+  duration_ms: 5.4541
+  type: 'test'
+  ...
+# Subtest: 按钮互锁 essential-wire deletion never scores complete
+ok 13 - 按钮互锁 essential-wire deletion never scores complete
+  ---
+  duration_ms: 15.7379
+  type: 'test'
+  ...
+# Subtest: 双重互锁 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+ok 14 - 双重互锁 reference topology, each incomplete prefix, all reversed-polarity leads, and reset
+  ---
+  duration_ms: 4.2634
+  type: 'test'
+  ...
+# Subtest: 双重互锁 essential-wire deletion never scores complete
+ok 15 - 双重互锁 essential-wire deletion never scores complete
+  ---
+  duration_ms: 17.1174
+  type: 'test'
+  ...
+# Subtest: delta three bridges and phase connection run immediately; removing any feed leaves motor stopped
+ok 16 - delta three bridges and phase connection run immediately; removing any feed leaves motor stopped
+  ---
+  duration_ms: 0.7363
+  type: 'test'
+  ...
+# Subtest: missing bridge is not mistaken for complete powered delta
+ok 17 - missing bridge is not mistaken for complete powered delta
+  ---
+  duration_ms: 0.2856
+  type: 'test'
+  ...
+# Subtest: jog requires hold-to-run then immediate release; a second press works
+ok 18 - jog requires hold-to-run then immediate release; a second press works
+  ---
+  duration_ms: 0.7306
+  type: 'test'
+  ...
+# Subtest: latch survives release, stops with B2, no spontaneous hold or restart after power loss
+ok 19 - latch survives release, stops with B2, no spontaneous hold or restart after power loss
+  ---
+  duration_ms: 0.6284
+  type: 'test'
+  ...
+# Subtest: holding STOP cuts START and holding branches
+ok 20 - holding STOP cuts START and holding branches
+  ---
+  duration_ms: 0.4315
+  type: 'test'
+  ...
+# Subtest: missing latch return causes true point action despite selected hold exercise
+ok 21 - missing latch return causes true point action despite selected hold exercise
+  ---
+  duration_ms: 0.8418
+  type: 'test'
+  ...
+# Subtest: replacing target control wire with coil bypass changes dynamics and score
+ok 22 - replacing target control wire with coil bypass changes dynamics and score
+  ---
+  duration_ms: 0.4885
+  type: 'test'
+  ...
+# Subtest: alternative legal branch tree scored by electrical nets
+ok 23 - alternative legal branch tree scored by electrical nets
+  ---
+  duration_ms: 0.8943
+  type: 'test'
+  ...
+# Subtest: nonpolar dry-contact/AC-coil orientation interchange does not reduce score
+ok 24 - nonpolar dry-contact/AC-coil orientation interchange does not reduce score
+  ---
+  duration_ms: 0.943
+  type: 'test'
+  ...
+# Subtest: partial graph never marked complete with foreign unused terminals
+ok 25 - partial graph never marked complete with foreign unused terminals
+  ---
+  duration_ms: 0.4671
+  type: 'test'
+  ...
+# Subtest: refuse virtual edits when circuit on; bad endpoints/dup/same/ground-short never mutate
+ok 26 - refuse virtual edits when circuit on; bad endpoints/dup/same/ground-short never mutate
+  ---
+  duration_ms: 0.3522
+  type: 'test'
+  ...
+# Subtest: transitive phase short through closed NC blocked before connection is committed
+ok 27 - transitive phase short through closed NC blocked before connection is committed
+  ---
+  duration_ms: 0.1699
+  type: 'test'
+  ...
+# Subtest: latent phase short on B1 press trips virtual supply; no continuing motion or coils
+ok 28 - latent phase short on B1 press trips virtual supply; no continuing motion or coils
+  ---
+  duration_ms: 0.2847
+  type: 'test'
+  ...
+# Subtest: 380-equivalent across 220-equivalent coil trips virtual model instead of starting
+ok 29 - 380-equivalent across 220-equivalent coil trips virtual model instead of starting
+  ---
+  duration_ms: 0.1921
+  type: 'test'
+  ...
+# Subtest: opposing coil requests trip before any main contacts close
+ok 30 - opposing coil requests trip before any main contacts close
+  ---
+  duration_ms: 0.2418
+  type: 'test'
+  ...
+# Subtest: self-interrupting coil flags oscillation
+ok 31 - self-interrupting coil flags oscillation
+  ---
+  duration_ms: 0.2265
+  type: 'test'
+  ...
+# Subtest: phase reversal changes only direction when commanded
+ok 32 - phase reversal changes only direction when commanded
+  ---
+  duration_ms: 0.6974
+  type: 'test'
+  ...
+# Subtest: contactor interlock keeps commanded direction until STOP, then allows other direction
+ok 33 - contactor interlock keeps commanded direction until STOP, then allows other direction
+  ---
+  duration_ms: 1.1064
+  type: 'test'
+  ...
+# Subtest: buttonInterlock direct change, self-latch, both pressed breaks control, STOP opens both
+ok 34 - buttonInterlock direct change, self-latch, both pressed breaks control, STOP opens both
+  ---
+  duration_ms: 1.4491
+  type: 'test'
+  ...
+# Subtest: doubleInterlock direct change, self-latch, both pressed breaks control, STOP opens both
+ok 35 - doubleInterlock direct change, self-latch, both pressed breaks control, STOP opens both
+  ---
+  duration_ms: 0.8861
+  type: 'test'
+  ...
+# Subtest: whole interchangeable auxiliary NO row or three main poles can be permuted legitimately
+ok 36 - whole interchangeable auxiliary NO row or three main poles can be permuted legitimately
+  ---
+  duration_ms: 0.9983
+  type: 'test'
+  ...
+# Subtest: mixing terminal halves of different auxiliary rows cannot counterfeit self-hold
+ok 37 - mixing terminal halves of different auxiliary rows cannot counterfeit self-hold
+  ---
+  duration_ms: 0.785
+  type: 'test'
+  ...
+# Subtest: stable 600 simulated ticks and OFF/ON changes do not mutate the wiring or lose the latch
+ok 38 - stable 600 simulated ticks and OFF/ON changes do not mutate the wiring or lose the latch
+  ---
+  duration_ms: 1.8377
+  type: 'test'
+  ...
+# Subtest: all single-endpoint substitutions: a 100-point accepted net must retain reference switching trace
+ok 39 - all single-endpoint substitutions: a 100-point accepted net must retain reference switching trace
+  ---
+  duration_ms: 1498.0958
+  type: 'test'
+  ...
+# Single-endpoint substitutions: 12576; topologically equivalent 100-point states: 160.
+# Subtest: 常态常闭、常开断开
+ok 40 - 常态常闭、常开断开
+  ---
+  duration_ms: 1.662
+  type: 'test'
+  ...
+# Subtest: 延时阈值之前不动作，达到时转换触点
+ok 41 - 延时阈值之前不动作，达到时转换触点
+  ---
+  duration_ms: 0.3639
+  type: 'test'
+  ...
+# Subtest: 输入保持不重复复位，释放后立即恢复
+ok 42 - 输入保持不重复复位，释放后立即恢复
+  ---
+  duration_ms: 0.2615
+  type: 'test'
+  ...
+# Subtest: 计时中释放再输入从零开始
+ok 43 - 计时中释放再输入从零开始
+  ---
+  duration_ms: 0.3581
+  type: 'test'
+  ...
+# Subtest: 拒绝无效延时和运行时重设
+ok 44 - 拒绝无效延时和运行时重设
+  ---
+  duration_ms: 0.2768
+  type: 'test'
+  ...
+# Subtest: 三条支路：全部相/开关/总电源布尔组合
+ok 45 - 三条支路：全部相/开关/总电源布尔组合
+  ---
+  duration_ms: 2.1548
+  type: 'test'
+  ...
+# Subtest: 状态观测不能篡改灯本身，非整数相号不接受
+ok 46 - 状态观测不能篡改灯本身，非整数相号不接受
+  ---
+  duration_ms: 0.2319
+  type: 'test'
+  ...
+1..46
+# tests 46
+# suites 0
+# pass 46
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1824.4069

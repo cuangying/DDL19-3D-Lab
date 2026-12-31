@@ -1,0 +1,692 @@
+{
+  "suite": "candidate-touch",
+  "sha256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+  "OS": "Windows-11-10.0.26300-SP0",
+  "ua": "Chromium CDP Android metrics, not Android or Windows hardware",
+  "method": "Real browser touchscreen.tap, CDP dispatchTouchEvent and keyboard. Model only read. Native select controls for lesson/view/input setup use Playwright select_option; quality receives keyboard events. All electrical and terminal actions use real input.",
+  "cases": [
+    {
+      "name": "native touch rotate/pinch/two-finger pan",
+      "result": "PASS",
+      "evidence": {
+        "before": {
+          "p": [
+            1.7524818921295744,
+            5.1649637842591485,
+            17.310303734567377
+          ],
+          "q": [
+            -0.10262385025516053,
+            0.05200766959318907,
+            0.005372983447391415,
+            0.9933451961484315
+          ]
+        },
+        "afterOneFingerRotate": {
+          "p": [
+            -4.877884646631353,
+            9.523901228603473,
+            15.052168981281044
+          ],
+          "q": [
+            -0.2328867192550233,
+            -0.15766257956904586,
+            -0.03829231804797014,
+            0.9588743324215011
+          ]
+        },
+        "afterTwoFingerPinch": {
+          "p": [
+            -2.2276483926309165,
+            5.205463406001742,
+            7.117174401897037
+          ],
+          "q": [
+            -0.23288671925502333,
+            -0.15766257956904584,
+            -0.03829231804797013,
+            0.9588743324215011
+          ]
+        },
+        "afterTwoFingerPan": {
+          "p": [
+            -2.5471935394251153,
+            5.356970192690314,
+            6.926618237054315
+          ],
+          "q": [
+            -0.23288671925502322,
+            -0.15766257956904586,
+            -0.03829231804797013,
+            0.9588743324215011
+          ]
+        },
+        "wiresAfterGestures": 0
+      }
+    },
+    {
+      "name": "app focus expand, landscape reflow, exit, portrait restore",
+      "result": "PASS",
+      "evidence": {
+        "portrait": {
+          "focused": false,
+          "nativeFullscreen": false,
+          "worksheetVisible": true,
+          "stack": true,
+          "view": [
+            375,
+            332
+          ],
+          "canvas": [
+            375,
+            332,
+            375,
+            332
+          ],
+          "aspect": 1.1295180722891567,
+          "cam": [
+            -2.5471935394251153,
+            5.356970192690314,
+            6.926618237054315
+          ],
+          "frames": 14,
+          "quality": "smooth",
+          "screen": [
+            393,
+            873
+          ],
+          "client": [
+            393,
+            873
+          ],
+          "overflow": 0
+        },
+        "appExpanded": {
+          "focused": true,
+          "nativeFullscreen": false,
+          "worksheetVisible": false,
+          "stack": false,
+          "view": [
+            375,
+            687
+          ],
+          "canvas": [
+            375,
+            687,
+            375,
+            687
+          ],
+          "aspect": 0.5458515283842795,
+          "cam": [
+            -4.782167753946271,
+            8.960092805195643,
+            13.539223468514786
+          ],
+          "frames": 15,
+          "quality": "smooth",
+          "screen": [
+            393,
+            873
+          ],
+          "client": [
+            393,
+            873
+          ],
+          "overflow": 0
+        },
+        "rotateWhileExpanded": {
+          "focused": true,
+          "nativeFullscreen": false,
+          "worksheetVisible": false,
+          "stack": false,
+          "view": [
+            855,
+            291
+          ],
+          "canvas": [
+            855,
+            291,
+            855,
+            291
+          ],
+          "aspect": 2.9381443298969074,
+          "cam": [
+            -1.5656114777872872,
+            3.774508748912713,
+            4.022417090695803
+          ],
+          "frames": 16,
+          "quality": "smooth",
+          "screen": [
+            873,
+            393
+          ],
+          "client": [
+            873,
+            393
+          ],
+          "overflow": 0
+        },
+        "landscapeExited": {
+          "focused": false,
+          "nativeFullscreen": false,
+          "worksheetVisible": true,
+          "stack": false,
+          "view": [
+            619,
+            212
+          ],
+          "canvas": [
+            619,
+            212,
+            619,
+            212
+          ],
+          "aspect": 2.919811320754717,
+          "cam": [
+            -1.5656114777872872,
+            3.774508748912713,
+            4.022417090695803
+          ],
+          "frames": 17,
+          "quality": "smooth",
+          "screen": [
+            873,
+            393
+          ],
+          "client": [
+            873,
+            393
+          ],
+          "overflow": 0
+        },
+        "restoredPortrait": {
+          "focused": false,
+          "nativeFullscreen": false,
+          "worksheetVisible": true,
+          "stack": true,
+          "view": [
+            375,
+            332
+          ],
+          "canvas": [
+            375,
+            332,
+            375,
+            332
+          ],
+          "aspect": 1.1295180722891567,
+          "cam": [
+            -2.547193539425114,
+            5.356970192690313,
+            6.9266182370543135
+          ],
+          "frames": 18,
+          "quality": "smooth",
+          "screen": [
+            393,
+            873
+          ],
+          "client": [
+            393,
+            873
+          ],
+          "overflow": 0
+        },
+        "note": "nativeFullscreen recorded separately from focused class."
+      }
+    },
+    {
+      "name": "outside canvas: browser accessibility pinch zoom",
+      "result": "PASS",
+      "evidence": {
+        "before": {
+          "scale": 1,
+          "mode": "flex",
+          "scroll": 393
+        },
+        "after": {
+          "scale": 1.343999981880188,
+          "scroll": 393,
+          "layout": "flex"
+        },
+        "pinchOrigin": {
+          "x": 196.5,
+          "y": 466.53125
+        }
+      }
+    },
+    {
+      "name": "all three quality tiers through keyboard-bound native select",
+      "result": "PASS",
+      "evidence": [
+        {
+          "focused": false,
+          "nativeFullscreen": false,
+          "worksheetVisible": true,
+          "stack": true,
+          "view": [
+            375,
+            332
+          ],
+          "canvas": [
+            375,
+            332,
+            600,
+            531
+          ],
+          "aspect": 1.1295180722891567,
+          "cam": [
+            -2.547193539425114,
+            5.356970192690313,
+            6.9266182370543135
+          ],
+          "frames": 19,
+          "quality": "ultra",
+          "screen": [
+            393,
+            873
+          ],
+          "client": [
+            393,
+            873
+          ],
+          "overflow": 0
+        },
+        {
+          "focused": false,
+          "nativeFullscreen": false,
+          "worksheetVisible": true,
+          "stack": true,
+          "view": [
+            375,
+            332
+          ],
+          "canvas": [
+            375,
+            332,
+            375,
+            332
+          ],
+          "aspect": 1.1295180722891567,
+          "cam": [
+            -2.547193539425114,
+            5.356970192690313,
+            6.9266182370543135
+          ],
+          "frames": 20,
+          "quality": "high",
+          "screen": [
+            393,
+            873
+          ],
+          "client": [
+            393,
+            873
+          ],
+          "overflow": 0
+        },
+        {
+          "focused": false,
+          "nativeFullscreen": false,
+          "worksheetVisible": true,
+          "stack": true,
+          "view": [
+            375,
+            332
+          ],
+          "canvas": [
+            375,
+            332,
+            375,
+            332
+          ],
+          "aspect": 1.1295180722891567,
+          "cam": [
+            -2.547193539425114,
+            5.356970192690313,
+            6.9266182370543135
+          ],
+          "frames": 20,
+          "quality": "smooth",
+          "screen": [
+            393,
+            873
+          ],
+          "client": [
+            393,
+            873
+          ],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "3D tap two endpoints to add wire, undo via tap",
+      "result": "PASS",
+      "evidence": {
+        "edge": [
+          [
+            "M.A",
+            "M.Z"
+          ]
+        ],
+        "afterUndo": 0
+      }
+    },
+    {
+      "name": "jog from empty circuit via real touch; hold and release",
+      "result": "PASS",
+      "evidence": {
+        "wireChecks": {
+          "score": 100,
+          "wires": 12,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "wiredOff",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "power",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "SB1 down",
+            "state": {
+              "power": true,
+              "pressed": [
+                true,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "SB1 up",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "powerOff",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          }
+        ]
+      }
+    },
+    {
+      "name": "self-lock from empty circuit via real touch; start/release/stop",
+      "result": "PASS",
+      "evidence": {
+        "wireChecks": {
+          "score": 100,
+          "wires": 15,
+          "complete": true
+        },
+        "states": [
+          {
+            "action": "wiredOff",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "power",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "SB1 down",
+            "state": {
+              "power": true,
+              "pressed": [
+                true,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "SB1 up",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                true,
+                false
+              ],
+              "motor": true,
+              "direction": 1,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "SB2 down",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                true,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "SB2 up",
+            "state": {
+              "power": true,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          },
+          {
+            "action": "powerOff",
+            "state": {
+              "power": false,
+              "pressed": [
+                false,
+                false,
+                false
+              ],
+              "coils": [
+                false,
+                false
+              ],
+              "motor": false,
+              "direction": 0,
+              "fault": "",
+              "time": 0
+            },
+            "geometryContactsMatchingCircuit": 18
+          }
+        ]
+      }
+    },
+    {
+      "name": "offline operation without external requests or uncaught page errors",
+      "result": "PASS",
+      "evidence": {
+        "requests": [],
+        "uncaught": []
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "browserVersion": "159.0.8154.109",
+  "initial": {
+    "focused": false,
+    "nativeFullscreen": false,
+    "worksheetVisible": true,
+    "stack": true,
+    "view": [
+      375,
+      332
+    ],
+    "canvas": [
+      375,
+      332,
+      375,
+      332
+    ],
+    "aspect": 1.1295180722891567,
+    "cam": [
+      1.7524818921295744,
+      5.1649637842591485,
+      17.310303734567377
+    ],
+    "frames": 1,
+    "quality": "smooth",
+    "screen": [
+      393,
+      873
+    ],
+    "client": [
+      393,
+      873
+    ],
+    "overflow": 0
+  },
+  "summary": {
+    "PASS": 8,
+    "FAIL": 0
+  }
+}

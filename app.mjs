@@ -3,6 +3,8 @@ import {OrbitControls} from './vendor/OrbitControls.js';
 import {buildLab} from './model.mjs';
 import {EXERCISES,Simulator,terminalLabel} from './circuit.mjs';
 import {mountExtensions} from './extensions.mjs';
+import {setLayoutPreference,getLayoutDiagnostics} from './responsive.mjs';
+import {mountViewportDiagnostic} from './diagnostic.mjs';
 
 const $=id=>document.getElementById(id);
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n};
@@ -46,14 +48,47 @@ function ring(color){const c=document.createElement('canvas');c.width=c.height=9
 const rings=[ring('#257555'),ring('#d79828')];
 try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:'default'});renderer.setClearColor(background);renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.65));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.02;renderer.domElement.setAttribute('aria-label','可旋转的三维虚拟实训台，点击两个插孔接线');view.prepend(renderer.domElement);controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=false;controls.minDistance=1.8;controls.maxDistance=79;controls.maxPolarAngle=Math.PI*.91;controls.zoomSpeed=.83;controls.panSpeed=.8;controls.rotateSpeed=.65;controls.addEventListener('change',()=>{needsRender=true});$('loadState').hidden=true;applyQuality(quality,false)}
 catch(e){$('loadState').textContent='此浏览器未能启动三维图形。仍可通过「选插孔」完成电路练习。';view.querySelector('.camtip').hidden=true}
+// Camera framing uses the same R2 presets, but resize is not a Home command.
+let fitBounds=null,lastViewW=0,lastViewH=0,lastViewDpr=0,resizeFrame=0;
+function fittedDistance(bw,bh,pad,aspect){
+ const t=2*Math.tan(camera.fov*Math.PI/360);
+ return 1.04*Math.max(bh/t,bw/(aspect*t))+pad;
+}
 function fit(k=''){if(!renderer)return;const w=Math.max(view.clientWidth,1),h=Math.max(view.clientHeight,1),asp=w/h;camera.aspect=asp;camera.updateProjectionMatrix();const deviceFocus={panel19:[.30,1.79,.06,4.65,4.32],panel19a:[3.85,1.79,.06,2.62,4.32],panel01:[-3.55,1.94,.06,3.46,3.42],motorBody:[2.93,.58,1.55,2.6,1.9],km1Detail:[.30,2.766,.16,1.04,1.02],km2Detail:[.30,1.588,.16,1.04,1.02],km3Detail:[3.846,2.67,.13,.94,.98],jackDetail:[-1.20,2.856,.05,.55,.57]};const full=!k||(!groups.has(k)&&!deviceFocus[k]);let center=target.clone(),bw=11.5,bh=5.4;
  if(deviceFocus[k]){const [x,y,z,w,h]=deviceFocus[k];center.set(x,y,z);bw=w;bh=h;}
  if(!full&&groups.has(k)){const box=new THREE.Box3();for(const id of groups.get(k))box.expandByPoint(terms.get(id).position);center=box.getCenter(new THREE.Vector3());const size=box.getSize(new THREE.Vector3());bw=Math.max(1.5,size.x+.9);bh=Math.max(1.15,size.y+1.25);if(k==='M'){bw=Math.max(2,bw);bh=Math.max(1.8,bh)}}
- const halfFov=camera.fov*Math.PI/360,dist=1.04*Math.max(bh/(2*Math.tan(halfFov)),bw/(asp*2*Math.tan(halfFov)))+(full?.85:.5);
+ const pad=full?.85:.5,dist=fittedDistance(bw,bh,pad,asp);fitBounds={bw,bh,pad,dist};
  const dir=k==='M'?new THREE.Vector3(.01,1,.75).normalize():k==='motorBody'?new THREE.Vector3(.36,.56,1).normalize():k==='B3'?new THREE.Vector3(-.72,.16,1).normalize():k==='panel19a'?new THREE.Vector3(.53,.12,1).normalize():k==='km3Detail'?new THREE.Vector3(.22,.10,1).normalize():k.endsWith('Detail')?new THREE.Vector3(.21,.10,1).normalize():cameraDir;
  controls.minDistance=k.endsWith('Detail')?.54:full?1.8:.9;camera.position.copy(center).addScaledVector(dir,dist);controls.target.copy(center);controls.update();camera.updateMatrixWorld();focusedModule=k||'';needsRender=true}
-function onResize(){if(!renderer)return;const w=view.clientWidth,h=view.clientHeight;if(!w||!h)return;sizeRenderer();fit(focusedModule);needsRender=true}
-if(renderer){if(window.ResizeObserver)new ResizeObserver(onResize).observe(view);else window.addEventListener('resize',onResize);onResize()}
+function onResize(){
+ if(!renderer)return;
+ // Local CSS pixels, not screen pixels or the visual viewport (pinch zoom).
+ const w=view.clientWidth,h=view.clientHeight,dpr=window.devicePixelRatio||1;
+ if(!w||!h||(w===lastViewW&&h===lastViewH&&dpr===lastViewDpr))return;
+ lastViewW=w;lastViewH=h;lastViewDpr=dpr;
+ sizeRenderer();
+ if(!fitBounds){fit(focusedModule);return;}
+ const asp=w/h;
+ if(Math.abs(asp-camera.aspect)>1e-9){
+  const {bw,bh,pad,dist}=fitBounds,next=fittedDistance(bw,bh,pad,asp);
+  // Preserve orbit, panned target and the student's zoom relative to the preset.
+  const offset=camera.position.clone().sub(controls.target);
+  if(offset.lengthSq()>0)offset.setLength(THREE.MathUtils.clamp(offset.length()*next/dist,controls.minDistance,controls.maxDistance));
+  camera.position.copy(controls.target).add(offset);fitBounds.dist=next;
+  camera.aspect=asp;camera.updateProjectionMatrix();controls.update();camera.updateMatrixWorld();
+ }
+ needsRender=true;
+}
+function queueViewResize(){if(!resizeFrame)resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;onResize()})}
+if(renderer){
+ if(typeof ResizeObserver==='function')new ResizeObserver(onResize).observe(view); // box is laid out; backing-store updates do not resize its parent
+ else setInterval(()=>{if(!document.hidden)onResize()},500); // container-only resize on older WebViews
+ for(const event of ['resize','orientationchange','pageshow','ddl-layout-change'])window.addEventListener(event,queueViewResize);
+ window.visualViewport?.addEventListener('resize',queueViewResize);
+ document.addEventListener('fullscreenchange',queueViewResize);
+ document.addEventListener('webkitfullscreenchange',queueViewResize);
+ onResize();
+}
 const drawables=[];const terminalByObject=new Map(),buttonByObject=new Map();
 function indexObject(obj,map,key){if(!obj)return;drawables.push(obj);obj.traverse(n=>map.set(n,key))}
 for(const [id,t] of terms)indexObject(t.mesh,terminalByObject,id);
@@ -66,9 +101,11 @@ function hit(x,y){if(!renderer||contextLost)return null;const r=renderer.domElem
  if(occluder&&occluder.distance<candidate.distance-.015)return null;
  let o=candidate.object;while(o){if(terminalByObject.has(o))return {term:terminalByObject.get(o)};if(buttonByObject.has(o))return {btn:parseInt(buttonByObject.get(o).slice(1),10)-1};o=o.parent}return null}
 function projected(id){if(!terms.has(id)||!renderer)return null;const pos=tmpVec.copy(terms.get(id).position).project(camera),r=renderer.domElement.getBoundingClientRect();return {x:r.left+(pos.x*.5+.5)*r.width,y:r.top+(-pos.y*.5+.5)*r.height,visible:Math.abs(pos.x)<=1&&Math.abs(pos.y)<=1&&pos.z>=-1&&pos.z<=1}}
-function updatePins(){if(!renderer)return;const r=view.getBoundingClientRect();for(let i=0;i<2;i++){const id=pinIds[i],q=id?projected(id):null,node=pinNodes[i],s=rings[i];if(!q||!q.visible||contextLost){node.style.display='none';s.visible=false;continue}
- let y=q.y-r.top-(i===0?24:0),x=q.x-r.left+9;if(i===1&&pinIds[0]&&projected(pinIds[0])?.y-q.y<9)y+=2;
- node.style.display='block';node.style.transform='translate('+Math.round(Math.max(2,Math.min(x,r.width-46)))+'px,'+Math.round(Math.max(2,Math.min(y,r.height-20)))+'px)';s.position.copy(terms.get(id).position);const dist=s.position.distanceTo(camera.position),sz=2*dist*Math.tan(camera.fov*Math.PI/360)*28/r.height;s.scale.set(sz,sz,1);s.visible=true}
+function updatePins(){if(!renderer)return;const r=view.getBoundingClientRect(),w=view.clientWidth,h=view.clientHeight;if(!r.width||!r.height||!w||!h)return;
+ // Raycast/terminalScreen use viewport coordinates. CSS transforms below use container-local pixels.
+ const sx=w/r.width,sy=h/r.height;for(let i=0;i<2;i++){const id=pinIds[i],q=id?projected(id):null,node=pinNodes[i],s=rings[i];if(!q||!q.visible||contextLost){node.style.display='none';s.visible=false;continue}
+ let y=(q.y-r.top)*sy-(i===0?24:0),x=(q.x-r.left)*sx+9;if(i===1&&pinIds[0]&&(projected(pinIds[0])?.y-q.y)*sy<9)y+=2;
+ node.style.display='block';node.style.transform='translate('+Math.round(Math.max(2,Math.min(x,w-46)))+'px,'+Math.round(Math.max(2,Math.min(y,h-20)))+'px)';s.position.copy(terms.get(id).position);const dist=s.position.distanceTo(camera.position),sz=2*dist*Math.tan(camera.fov*Math.PI/360)*28/h;s.scale.set(sz,sz,1);s.visible=true}
 }
 function pin(which,id,txt){pinIds[which]=terms.has(id)?id:null;pinNodes[which].textContent=txt||'';needsRender=true}
 function wireColor(a,b){const s=sim.exercise.steps.find(w=>(w.a===a&&w.b===b)||(w.a===b&&w.b===a));if(s&&mode==='guide')return s.color;return ['#487eae','#a66ea1','#438b72','#bd8159','#6f83a4'][sim.wires.length%5]}
@@ -183,7 +220,16 @@ function drawTermMenu(){const pre=$('dialogBody').scrollTop,body=openDlg('选择
  function filter(){filterGroup=sg.value;filterText=inp.value;content.replaceChildren();let any=false;for(const [k,ids] of groups){if(filterGroup&&filterGroup!==k)continue;const matches=ids.filter(id=>(terminalLabel(id)+' '+id).toLowerCase().includes(filterText.toLowerCase()));if(!matches.length)continue;any=true;content.append(el('h3','',groupName(k)));const grid=el('div','termMenu');for(const id of matches){const b=el('button',id===selected?'sel':mode==='guide'&&hint&&(id===hint.a||id===hint.b)?'suggested':''),i=el('i');i.style.backgroundColor=clr(id);b.dataset.term=id;b.append(i,terminalLabel(id),el('small','',id+' · 仿真编号'));b.onclick=()=>{const had=selected;choose(id);if(!had||selected){drawTermMenu()}else{closeDlg()}};grid.append(b)}content.append(grid)}if(!any)content.append(el('p','','没有匹配的插孔。'))}
  sg.onchange=filter;inp.oninput=filter;filter();body.scrollTop=pre}
 $('terminalPick').onclick=()=>{filterText='';filterGroup='';drawTermMenu()};
-$('help').onclick=()=>{const body=openDlg('怎样使用这台虚拟工位','help');for(const [h,t] of [['01 · 看清实训台','拖动背景旋转，滚轮或双指捏合缩放，右键拖动或双指平移。用「整台视图」菜单聚焦器件或整块面板，房屋图标回到总览。可切换流畅、高清、极致三档画质；DDL-19A 仅供外观观察。'],['02 · 练习接线','在虚拟断电状态，依次点两个插孔，生成一根可见导线。屏幕小时用「选插孔」按器件操作。引导模式高亮当前两端；考试隐藏提示。'],['03 · 观察动作','检查接线后打开虚拟电源。按住 SB 按钮，观察 KM 吸合和电机转动；松开再比较点动和自锁。改线前先模拟断电。'],['04 · 照片与边界','电机端子按照片显示为上 A、B、C，下 Z、X、Y。L/R 是软件左右位置，不是实物端子编号。DDL-19A 已依新增照片精修，仅展示外观，内部通断及尺寸未核验，不开放接线。'],['仅供虚拟教学','本程序不连接任何设备，不替代验电、实物检查和老师现场核验。模型动作、颜色和考试分数都不作为真实高压接线许可。']]){const p=el('div','helpBox');p.append(el('b','',h),el('p','',t));body.append(p)}};
+$('help').onclick=()=>{const body=openDlg('怎样使用这台虚拟工位','help');
+ const compatibility=el('div','helpBox'),layoutState=el('p','noticeLine'),auto=el('button','choice','自动适配'),mobile=el('button','choice','强制手机单列'),diag=el('div','helpBox');
+ auto.id='layoutAuto';mobile.id='layoutPhone';auto.type='button';mobile.type='button';
+ const update=()=>{const d=getLayoutDiagnostics();const forced=d.preference==='phone';auto.setAttribute('aria-pressed',String(!forced));mobile.setAttribute('aria-pressed',String(forced));layoutState.textContent=forced?'已选择手机单列（可随时恢复自动）。':'已选择自动适配。若系统浏览器仍显示电脑布局，请点强制手机单列。';};
+ auto.onclick=()=>{setLayoutPreference('auto');update()};mobile.onclick=()=>{setLayoutPreference('phone');update()};
+ compatibility.append(el('b','','手机布局兼容'),layoutState,auto,mobile);body.append(compatibility);
+ update();
+ const details=el('details','helpBox');details.append(el('summary','','视口诊断 · 复制给老师或开发者'),diag);body.append(details);
+ mountViewportDiagnostic(diag,()=>({responsive:getLayoutDiagnostics(),camera:renderer?{aspect:camera.aspect,position:camera.position.toArray(),drawingBuffer:renderer.getDrawingBufferSize(new THREE.Vector2()).toArray(),quality,webgl:!contextLost}:null}));
+for(const [h,t] of [['01 · 看清实训台','拖动背景旋转，滚轮或双指捏合缩放，右键拖动或双指平移。用「整台视图」菜单聚焦器件或整块面板，房屋图标回到总览。可切换流畅、高清、极致三档画质；DDL-19A 仅供外观观察。'],['02 · 练习接线','在虚拟断电状态，依次点两个插孔，生成一根可见导线。屏幕小时用「选插孔」按器件操作。引导模式高亮当前两端；考试隐藏提示。'],['03 · 观察动作','检查接线后打开虚拟电源。按住 SB 按钮，观察 KM 吸合和电机转动；松开再比较点动和自锁。改线前先模拟断电。'],['04 · 照片与边界','电机端子按照片显示为上 A、B、C，下 Z、X、Y。L/R 是软件左右位置，不是实物端子编号。DDL-19A 已依新增照片精修，仅展示外观，内部通断及尺寸未核验，不开放接线。'],['仅供虚拟教学','本程序不连接任何设备，不替代验电、实物检查和老师现场核验。模型动作、颜色和考试分数都不作为真实高压接线许可。']]){const p=el('div','helpBox');p.append(el('b','',h),el('p','',t));body.append(p)}};
 for(const k of groups.keys())addOption($('view'),k,groupName(k));for(const [key,label] of [['panel01','DDL-01 面板'],['panel19','DDL-19 面板'],['panel19a','DDL-19A 外观·待核验'],['motorBody','电机外观'],['km1Detail','KM1 外壳特写'],['km2Detail','KM2 外壳特写'],['km3Detail','KM3 外壳特写·待核验'],['jackDetail','插孔特写']])addOption($('view'),key,label);$('view').onchange=()=>fit($('view').value);$('home').onclick=()=>{$('view').value='';fit('')};$('quality').onchange=()=>applyQuality($('quality').value);$('quality').value=quality;
 $('expand').onclick=()=>{document.body.classList.toggle('focused');$('expand').setAttribute('aria-label',document.body.classList.contains('focused')?'退出专注视图':'专注视图');onResize();window.scrollTo({top:0,behavior:'instant'})};window.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').open){if(document.body.classList.contains('focused'))$('expand').click();else if(selected){selected=null;refresh()}}});
 $('extension-panel').addEventListener('toggle',()=>{if($('extension-panel').open){if(!ext)ext=mountExtensions($('extensions'));else ext.refresh?.()}else{ext?.dispose?.();ext=null;$('extensions').replaceChildren()}});

@@ -1,0 +1,295 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "route": "file offline",
+  "sha256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+  "captures": true,
+  "rasterDPR": "see each profile",
+  "limits": "CDP viewport and user agent emulation; no native device claims. Layout matrix disables WebGL for CSS isolation. Render captures use actual WebGL. Forced-wide hypothesis is not data from the Redmi itself.",
+  "profiles": [
+    {
+      "id": "phone",
+      "metricsIn": [
+        393,
+        873,
+        393,
+        873
+      ],
+      "expectedStack": true,
+      "ua": "Mozilla/5.0 (Linux; Android 14; Redmi K90) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36",
+      "rasterDPR": 1,
+      "pageErrors": [],
+      "observation": {
+        "inner": [
+          393,
+          873
+        ],
+        "client": [
+          393,
+          873
+        ],
+        "screen": [
+          393,
+          873
+        ],
+        "vvp": [
+          393,
+          873,
+          1
+        ],
+        "body": {
+          "x": 0,
+          "y": 0,
+          "w": 393,
+          "h": 1068.203125,
+          "right": 393,
+          "bottom": 1068.203125
+        },
+        "grid": "minmax(0px, 1fr) minmax(255px, 30%)",
+        "stack": true,
+        "overflow": 0,
+        "clipped": [],
+        "rects": {
+          ".workspace": {
+            "x": 8,
+            "y": 120.796875,
+            "w": 377,
+            "h": 839.40625,
+            "right": 385,
+            "bottom": 960.203125
+          },
+          ".stage": {
+            "x": 8,
+            "y": 120.796875,
+            "w": 377,
+            "h": 442.734375,
+            "right": 385,
+            "bottom": 563.53125
+          },
+          ".worksheet": {
+            "x": 8,
+            "y": 571.53125,
+            "w": 377,
+            "h": 388.671875,
+            "right": 385,
+            "bottom": 960.203125
+          },
+          "#view": {
+            "x": 207,
+            "y": 132.296875,
+            "w": 105,
+            "h": 18,
+            "right": 312,
+            "bottom": 150.296875
+          },
+          "#quality": {
+            "x": 152,
+            "y": 128.296875,
+            "w": 52,
+            "h": 26,
+            "right": 204,
+            "bottom": 154.296875
+          },
+          "#expand": {
+            "x": 347,
+            "y": 127.796875,
+            "w": 29,
+            "h": 27,
+            "right": 376,
+            "bottom": 154.796875
+          },
+          "#home": {
+            "x": 315,
+            "y": 127.796875,
+            "w": 29,
+            "h": 27,
+            "right": 344,
+            "bottom": 154.796875
+          },
+          "#powerBtn": {
+            "x": 19,
+            "y": 501.53125,
+            "w": 93,
+            "h": 32,
+            "right": 112,
+            "bottom": 533.53125
+          },
+          "#buttonsBar": {
+            "x": 129,
+            "y": 502.53125,
+            "w": 165,
+            "h": 30,
+            "right": 294,
+            "bottom": 532.53125
+          },
+          "#check": {
+            "x": 22,
+            "y": 849.203125,
+            "w": 253,
+            "h": 35,
+            "right": 275,
+            "bottom": 884.203125
+          },
+          "#viewport": {
+            "x": 9,
+            "y": 161.796875,
+            "w": 375,
+            "h": 331.734375,
+            "right": 384,
+            "bottom": 493.53125
+          }
+        },
+        "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+        "touch": 1,
+        "courseOptions": 7,
+        "webgl": true,
+        "stageFs": 16,
+        "rootClass": ""
+      },
+      "result": "PASS",
+      "screenshot": "after-phone.png"
+    },
+    {
+      "id": "wide-portrait",
+      "metricsIn": [
+        980,
+        1760,
+        393,
+        873
+      ],
+      "expectedStack": true,
+      "ua": "Mozilla/5.0 (Linux; Android 14; Redmi K90) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36",
+      "rasterDPR": 1,
+      "pageErrors": [],
+      "observation": {
+        "inner": [
+          980,
+          1760
+        ],
+        "client": [
+          980,
+          1760
+        ],
+        "screen": [
+          393,
+          873
+        ],
+        "vvp": [
+          980,
+          1760,
+          1
+        ],
+        "body": {
+          "x": 0,
+          "y": 0,
+          "w": 393,
+          "h": 1071.203125,
+          "right": 393,
+          "bottom": 1071.203125
+        },
+        "grid": "minmax(0px, 1fr) minmax(285px, 335px)",
+        "stack": true,
+        "overflow": 0,
+        "clipped": [],
+        "rects": {
+          ".workspace": {
+            "x": 8,
+            "y": 120.796875,
+            "w": 377,
+            "h": 839.40625,
+            "right": 385,
+            "bottom": 960.203125
+          },
+          ".stage": {
+            "x": 8,
+            "y": 120.796875,
+            "w": 377,
+            "h": 442.734375,
+            "right": 385,
+            "bottom": 563.53125
+          },
+          ".worksheet": {
+            "x": 8,
+            "y": 571.53125,
+            "w": 377,
+            "h": 388.671875,
+            "right": 385,
+            "bottom": 960.203125
+          },
+          "#view": {
+            "x": 207,
+            "y": 132.296875,
+            "w": 105,
+            "h": 18,
+            "right": 312,
+            "bottom": 150.296875
+          },
+          "#quality": {
+            "x": 152,
+            "y": 128.296875,
+            "w": 52,
+            "h": 26,
+            "right": 204,
+            "bottom": 154.296875
+          },
+          "#expand": {
+            "x": 347,
+            "y": 127.796875,
+            "w": 29,
+            "h": 27,
+            "right": 376,
+            "bottom": 154.796875
+          },
+          "#home": {
+            "x": 315,
+            "y": 127.796875,
+            "w": 29,
+            "h": 27,
+            "right": 344,
+            "bottom": 154.796875
+          },
+          "#powerBtn": {
+            "x": 19,
+            "y": 501.53125,
+            "w": 93,
+            "h": 32,
+            "right": 112,
+            "bottom": 533.53125
+          },
+          "#buttonsBar": {
+            "x": 129,
+            "y": 501.53125,
+            "w": 177,
+            "h": 32,
+            "right": 306,
+            "bottom": 533.53125
+          },
+          "#check": {
+            "x": 22,
+            "y": 849.203125,
+            "w": 253,
+            "h": 35,
+            "right": 275,
+            "bottom": 884.203125
+          },
+          "#viewport": {
+            "x": 9,
+            "y": 161.796875,
+            "w": 375,
+            "h": 331.734375,
+            "right": 384,
+            "bottom": 493.53125
+          }
+        },
+        "meta": "width=device-width,initial-scale=1,viewport-fit=cover",
+        "touch": 1,
+        "courseOptions": 7,
+        "webgl": true,
+        "stageFs": 16,
+        "rootClass": ""
+      },
+      "result": "PASS",
+      "screenshot": "after-wide-portrait.png"
+    }
+  ],
+  "browserVersion": "159.0.8154.109"
+}
