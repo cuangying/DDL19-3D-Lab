@@ -1,15 +1,15 @@
 # DDL-19 V2.0.1 正式版 — 移动端兼容性修复
 
-**版本名称：** DDL-19 V2.0.1 正式版。版本号 `2.0.1`，标签 `v2.0.1`，整理分支 `fix/mobile-v2.0.1`，日期 2026-12-31。
+**版本名称：** DDL-19 V2.0.1 正式版。版本号 `2.0.1`，标签 `v2.0.1`，发布日期 2026-12-31，已作为稳定版冻结。
 
 > **仅用于虚拟教学和电工实操考试复习。未经专业教师现场核验，不得作为真实 220V 或 380V 电气接线依据。** 本版是移动兼容修复，不是照片级/实物测绘级模型或完整工业物理电气仿真。
 
 ## 发布状态
 
-- 用户已确认同一台红米手机的 Google Chrome 与系统默认浏览器**竖屏布局**通过真机验收。
-- 本版本以 **预发布 Release** 供继续验收，等待用户确认其余真机功能正常并明确批准发布。
-- 在获得批准前：不合并 Pull Request 到 `main`、不将 Release 提升为正式最新、不更新 GitHub Pages。现有 [线上地址](https://cuangying.github.io/DDL19-3D-Lab/) 仍由 R2 `main` 提供，不能用它代替 V2.0.1 验片。
-- 保留 `v1.0.1`、`v2.0-r2` 标签/Release、历史提交与所有旧资产；未 force push。
+- 用户在红米手机上使用 Google Chrome 与系统默认浏览器完成真机验收；阶段确认竖屏布局通过，随后于 2026-12-31 明确确认**全部真机测试通过并批准正式发布 V2.0.1**。详见 [REAL_DEVICE_ACCEPTANCE.md](REAL_DEVICE_ACCEPTANCE.md)。
+- [Pull Request #2](https://github.com/cuangying/DDL19-3D-Lab/pull/2) 已转为 Ready for review 并在合并条件 clean 后正常合入 `main`，合并提交 **`52249be1d125c35d6ff7f68b78dd88792ed09c0a`**。
+- [v2.0.1 Release](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0.1)（id `504906741`）已由预发布提升为**正式最新版**；GitHub Pages 已从合并提交自动构建上线，[在线地址](https://cuangying.github.io/DDL19-3D-Lab/) 现提供 V2.0.1。最终报告见 [FINAL_RELEASE_REPORT.md](FINAL_RELEASE_REPORT.md)。
+- `v1.0.1`、`v2.0-r2` 标签/Release、历史提交与所有旧资产保持；未 force push、未重写历史、未启动 R3。
 
 ## 本版内容
 
@@ -67,13 +67,14 @@ Windows 11、Node v22.24.0、Python 3.12.10、Chrome `159.0.8154.109` 无头、�
 - 相机/容器/全屏生命周期/缩放置换：**11/11**。
 - 布局：源码与离线各 **14/14 配置、70/70 检查**。
 - 真实 WebGL 移动渲染 **2/2**；真实 CDP 触控交互 **8/8**（三档画质、旋转缩放/平移、专注、网页无障碍缩放、三维接线/撤销、点动/自锁）；触控端子 **50/50**；七题 UI/逻辑与 18 触点 **8/8**（2D 回退）；网页无障碍缩放 **2/2**；独立诊断与源入口版本查询各 **1/1**。
+- 正式发布后对公网地址重跑 `tests/browser_release.py`：**13/13 PASS**；公网移动布局专项 **5/5 PASS**（标准竖屏、宽布局自动适屏、宽布局裁切、宽布局横屏与桌面）；公网 15 个入口/资源/诊断/模型/离线文件下载哈希 **15/15** 与仓库一致，公网离线 HTML SHA-256 为 `77b56fca…58dd`，公网源入口实际请求 `style.css?v=2.0.1` 与 `app.mjs?v=2.0.1`。
 
-**边界：** 以上是本地自动化/仿真，不是实体手机其余功能验收。实体设备仅记录用户确认的红米 Chrome 与默认浏览器竖屏布局。横屏、全屏、触控实际接线/手势、三档画质实机体验、长时间性能、其他浏览器/机型、微信/QQ/抖音内置浏览器及真实高压接线均未由本轮自动化证明。
+**边界：** 实体确认覆盖红米手机 Google Chrome 与系统默认浏览器验收入口；本地自动化/仿真仅作为独立技术证据。其他 Android/iOS 机型、微信/QQ/抖音等内置浏览器、其他厂商 WebView、Windows 实体触摸屏、长期性能及真实高压接线未纳入该实体确认，也未由自动化证明。实体与自动化边界见 [REAL_DEVICE_ACCEPTANCE.md](REAL_DEVICE_ACCEPTANCE.md)。
 
 ## 下载与复现
 
 Release 页提供官方离线 HTML、完整源码归档、原 R2 模型 ZIP、dot 原始 QA 包、官方 QA/报告与 SHA-256 清单。单文件离线 HTML 可直接用支持本地脚本和 WebGL2 的浏览器打开，不需要 Node/Python/联网。校验、源码构建与浏览器建议见 [INSTALL_OFFLINE.md](INSTALL_OFFLINE.md)；QA 命令和输入校验见 [QA_TESTING.md](QA_TESTING.md) 与 [LOCAL_VALIDATION.md](LOCAL_VALIDATION.md)。
 
-批准后的正式发布、Pages 混合缓存验证与回滚分别见 [RELEASE_VERIFICATION.md](RELEASE_VERIFICATION.md) 与 [ROLLBACK.md](ROLLBACK.md)。
+正式发布、Pages 混合缓存验证、历史保护与回滚分别见 [RELEASE_VERIFICATION.md](RELEASE_VERIFICATION.md)、[FINAL_RELEASE_REPORT.md](FINAL_RELEASE_REPORT.md) 与 [ROLLBACK.md](ROLLBACK.md)。
 
 仅限虚拟教学；请勿依据本软件未经教师核验的示意进行真实高压接线。

@@ -1,0 +1,448 @@
+{
+  "schema": 1,
+  "project": "DDL19-3D-Lab",
+  "version": "2.0.1",
+  "startedUTC": "2026-12-31T04:40:53.531574+00:00",
+  "host": {
+    "system": "Windows",
+    "release": "11",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "playwright": "1.64.0",
+    "browserVersion": "159.0.8154.109"
+  },
+  "cases": [
+    {
+      "profile": "windows-desktop-headless",
+      "case": "3D scene initializes; no overflow/errors/external requests",
+      "result": "PASS",
+      "observation": {
+        "stats": {
+          "frames": 1,
+          "calls": 229,
+          "triangles": 122344,
+          "terminals": 50,
+          "quality": "high",
+          "pixelRatio": 1,
+          "drawingBuffer": [
+            944,
+            540
+          ],
+          "webgl": true,
+          "contextLost": false
+        },
+        "viewport": [
+          1440,
+          1000
+        ],
+        "dpr": 1,
+        "requests": 12,
+        "externalRequests": [],
+        "consoleErrors": [],
+        "screenshot": "screenshots/desktop-overview.png"
+      }
+    },
+    {
+      "profile": "windows-desktop-headless",
+      "case": "Desktop mouse drag rotates and wheel zooms the 3D camera",
+      "result": "PASS",
+      "observation": {
+        "before": [
+          1.1630656494947988,
+          3.986131298989597,
+          11.696815709474276
+        ],
+        "afterRotate": [
+          -4.730065139524968,
+          5.798648793938528,
+          10.104594072658655
+        ],
+        "afterWheelZoom": [
+          -4.057936569675166,
+          5.21055877552921,
+          8.75686069867341
+        ],
+        "afterHome": [
+          1.1630656494947988,
+          3.986131298989597,
+          11.696815709474276
+        ],
+        "pointerTypes": [
+          "mouse"
+        ]
+      }
+    },
+    {
+      "profile": "windows-desktop-headless",
+      "case": "Direct 3D terminal picking creates a real wire mesh; undo removes it",
+      "result": "PASS",
+      "observation": {
+        "wire": {
+          "a": "M.A",
+          "b": "M.Z",
+          "color": "#c69063"
+        },
+        "tubeCountAfterConnect": 1,
+        "tubeCountAfterUndo": 0,
+        "screenPoints": [
+          {
+            "x": 419.03972664554334,
+            "y": 429.1024746706778,
+            "visible": true
+          },
+          {
+            "x": 393.77672019595593,
+            "y": 517.7431261429597,
+            "visible": true
+          }
+        ]
+      }
+    },
+    {
+      "profile": "windows-desktop-headless",
+      "case": "Jog: 12 UI-connected wires, SB1 hold starts, release stops",
+      "result": "PASS",
+      "observation": {
+        "connectedWires": 12,
+        "score": 100,
+        "result": "接线评分 100 / 100。拓扑检查通过。请实际操作虚拟按钮观察状态。",
+        "poweredIdle": {
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false
+        },
+        "held": {
+          "pressed": [
+            true,
+            false,
+            false
+          ],
+          "coils": [
+            true,
+            false
+          ],
+          "motor": true,
+          "k1Text": "KM1 吸合",
+          "pointerTypes": [
+            "mouse"
+          ]
+        },
+        "afterRelease": {
+          "pressed": [
+            false,
+            false,
+            false
+          ],
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false,
+          "k1Text": "KM1 释放"
+        }
+      }
+    },
+    {
+      "profile": "windows-desktop-headless",
+      "case": "Self-hold: 15 wires, starts on SB1, stays on after release, stops on SB2",
+      "result": "PASS",
+      "observation": {
+        "connectedWires": 15,
+        "score": 100,
+        "wiredScreenshot": "screenshots/desktop-wired.png",
+        "poweredIdle": {
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false
+        },
+        "startHeld": {
+          "pressed": [
+            true,
+            false,
+            false
+          ],
+          "coils": [
+            true,
+            false
+          ],
+          "motor": true,
+          "k1Text": "KM1 吸合",
+          "pointerTypes": [
+            "mouse"
+          ]
+        },
+        "startReleased": {
+          "pressed": [
+            false,
+            false,
+            false
+          ],
+          "coils": [
+            true,
+            false
+          ],
+          "motor": true,
+          "k1Text": "KM1 吸合",
+          "motorText": "电机正转",
+          "screenshot": "screenshots/desktop-selflock-running.png"
+        },
+        "stopHeld": {
+          "pressed": [
+            false,
+            true,
+            false
+          ],
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false
+        },
+        "stopReleased": {
+          "pressed": [
+            false,
+            false,
+            false
+          ],
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false,
+          "k1Text": "KM1 释放",
+          "motorText": "电机停止",
+          "screenshot": "screenshots/desktop-selflock-stopped.png"
+        },
+        "powerCycled": {
+          "power": true,
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false
+        }
+      }
+    },
+    {
+      "profile": "windows-desktop-headless",
+      "case": "Desktop flow finishes with zero JS/console/page/resource errors",
+      "result": "PASS",
+      "observation": {
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "badResponses": 0,
+        "externalRequests": 0
+      }
+    },
+    {
+      "profile": "android-chromium-emulation-portrait",
+      "case": "Mobile emulation initializes and fits viewport without horizontal overflow",
+      "result": "PASS",
+      "observation": {
+        "stats": {
+          "frames": 1,
+          "calls": 218,
+          "triangles": 91844,
+          "terminals": 50,
+          "quality": "smooth",
+          "pixelRatio": 1,
+          "drawingBuffer": [
+            394,
+            348
+          ],
+          "webgl": true,
+          "contextLost": false
+        },
+        "viewport": [
+          412,
+          915
+        ],
+        "dpr": 2,
+        "overflowPx": 0,
+        "screenshot": "screenshots/mobile-portrait-overview.png",
+        "externalRequests": 0
+      }
+    },
+    {
+      "profile": "android-chromium-emulation-portrait",
+      "case": "Real CDP touch events rotate; two-finger pinch zooms",
+      "result": "PASS",
+      "observation": {
+        "before": [
+          1.7485600896675497,
+          5.1571201793351,
+          17.272953234929048
+        ],
+        "afterTouchRotate": [
+          -6.009696390967095,
+          8.03553318993592,
+          15.311640113106751
+        ],
+        "afterPinchZoom": [
+          -2.680428219579714,
+          4.484635826130289,
+          7.121718006975407
+        ],
+        "pointerTypes": [
+          "touch"
+        ]
+      }
+    },
+    {
+      "profile": "android-chromium-emulation-portrait",
+      "case": "Mobile touch UI: 15 picker taps connect wires; touch SB1 holds, touch SB2 stops",
+      "result": "PASS",
+      "observation": {
+        "connectedWires": 15,
+        "wiredScreenshot": "screenshots/mobile-portrait-wired.png",
+        "startHeld": {
+          "pressed": [
+            true,
+            false,
+            false
+          ],
+          "coils": [
+            true,
+            false
+          ],
+          "motor": true,
+          "k1Text": "KM1 吸合",
+          "pointerTypes": [
+            "touch"
+          ]
+        },
+        "startReleased": {
+          "pressed": [
+            false,
+            false,
+            false
+          ],
+          "coils": [
+            true,
+            false
+          ],
+          "motor": true,
+          "k1Text": "KM1 吸合",
+          "motorText": "电机正转",
+          "screenshot": "screenshots/mobile-portrait-selflock-running.png"
+        },
+        "stopHeld": {
+          "pressed": [
+            false,
+            true,
+            false
+          ],
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false
+        },
+        "stopReleased": {
+          "pressed": [
+            false,
+            false,
+            false
+          ],
+          "coils": [
+            false,
+            false
+          ],
+          "motor": false,
+          "k1Text": "KM1 释放"
+        }
+      }
+    },
+    {
+      "profile": "android-chromium-emulation-portrait",
+      "case": "Mobile emulation flow ends with zero errors and no external requests",
+      "result": "PASS",
+      "observation": {
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "badResponses": 0,
+        "externalRequests": 0
+      }
+    },
+    {
+      "profile": "android-chromium-emulation-landscape",
+      "case": "Mobile emulation initializes and fits viewport without horizontal overflow",
+      "result": "PASS",
+      "observation": {
+        "stats": {
+          "frames": 1,
+          "calls": 218,
+          "triangles": 91844,
+          "terminals": 50,
+          "quality": "smooth",
+          "pixelRatio": 1,
+          "drawingBuffer": [
+            661,
+            231
+          ],
+          "webgl": true,
+          "contextLost": false
+        },
+        "viewport": [
+          915,
+          412
+        ],
+        "dpr": 2,
+        "overflowPx": 0,
+        "screenshot": "screenshots/mobile-landscape-overview.png",
+        "externalRequests": 0
+      }
+    },
+    {
+      "profile": "android-chromium-emulation-landscape",
+      "case": "Real CDP touch events rotate; two-finger pinch zooms",
+      "result": "PASS",
+      "observation": {
+        "before": [
+          0.9702893526384176,
+          3.6005787052768348,
+          9.86085097750874
+        ],
+        "afterTouchRotate": [
+          -5.037216438762787,
+          5.968094086857169,
+          7.4146603900111
+        ],
+        "afterPinchZoom": [
+          -2.244672446124499,
+          3.5686712495334265,
+          3.6207129762931496
+        ],
+        "pointerTypes": [
+          "touch"
+        ]
+      }
+    },
+    {
+      "profile": "android-chromium-emulation-landscape",
+      "case": "Mobile emulation flow ends with zero errors and no external requests",
+      "result": "PASS",
+      "observation": {
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failedRequests": 0,
+        "badResponses": 0,
+        "externalRequests": 0
+      }
+    }
+  ],
+  "scopeNote": "All runs are software browser checks. Android profiles are touch/mobile emulation on this host, not a physical phone.",
+  "target": "https://cuangying.github.io/DDL19-3D-Lab/",
+  "finishedUTC": "2026-12-31T04:42:15.877564+00:00",
+  "summary": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0
+  }
+}

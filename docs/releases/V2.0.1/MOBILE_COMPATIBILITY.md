@@ -40,13 +40,14 @@ R2 已有 `width=device-width,initial-scale=1,viewport-fit=cover`，且未禁止
 - 相机专项 11/11：纵横比/缓冲、窗口旋转后保持轨道与相对缩放、应用专注、CDP 无障碍缩放、平移、标准全屏生命周期、无 `window.resize` 容器回退、缩放宿主局部坐标和两端子真实触控接线。
 - 实际 WebGL 渲染 2/2：标准 393×873 手机与 980×1760 宽布局（屏幕 393×873）均单列、无溢出/裁切；官方离线真实触控交互 8/8，包含三档画质和 15 线自锁。
 - 独立诊断页与帮助内诊断可打开/刷新/切换自动与强制手机单列，无页面错误；HTTP 源入口实际加载 `style.css?v=2.0.1`、`app.mjs?v=2.0.1`，离线文件无 HTTP(S) 请求。
+- 正式发布后对 **公网 Pages V2.0.1** 直接探测 5/5：标准 393 竖屏单列、980 宽布局自动适屏单列（初始缩放约 0.401、内容密度补偿 2.49364）、980 宽布局裁切单列、980 布局/915×412 横屏并排（`landscape`）及 1440 桌面双列（`standard`）；所有配置无控件裁切/横向溢出，实际源入口请求带 `v=2.0.1`。证据：[mobile-layout-public.json](../../evidence/V2.0.1/public-rerun/mobile-layout-public.json)。
 
 完整证据与复现命令见 [QA_TESTING.md](QA_TESTING.md)、[LOCAL_VALIDATION.md](LOCAL_VALIDATION.md) 与 [证据目录](../../evidence/V2.0.1/README.md)。dot 原始根因报告中的 Linux Chromium 138、Edge 等历史数据作为来源件保留在 [reference](reference/DOT_ROOT_CAUSE_AND_ACCEPTANCE_REPORT.md)，不与本次重跑混计。
 
 ## 实体真机状态
 
-- **已确认：** 同一台红米手机，Google Chrome 与系统默认浏览器，竖屏布局通过用户真机验收。
-- **等待用户确认：** 同一台手机上的横屏旋转、全屏、真实触控手势与接线、三档画质实际体验、点动/自锁操作及其他功能；其他 Android/iOS 设备、微信/QQ/抖音内置浏览器、厂商 WebView、Windows 实体触摸屏和物理 F11 均未因本次自动化而获得实体通过结论。
+- **已确认：** 用户在红米手机的 Google Chrome 与系统默认浏览器完成真机验收；阶段先确认竖屏布局通过，随后明确确认全部真机测试通过并批准正式发布。此前待确认的横屏旋转、全屏、真实触控手势与接线、三档画质实机体验、点动/自锁及其他验收功能据此记为用户确认通过，记录见 [REAL_DEVICE_ACCEPTANCE.md](REAL_DEVICE_ACCEPTANCE.md)。
+- **未纳入实体确认：** 其他 Android/iOS 设备、微信/QQ/抖音内置浏览器、厂商 WebView、Windows 实体触摸屏、物理 F11 与长期性能均未因本次自动化或红米验收获得通过结论。
 - **若仍有异常：** 在「帮助 → 手机布局兼容」强制手机单列；打开独立诊断页或「帮助 → 视口诊断」复制数据与截图，分别记录 Chrome 与系统默认浏览器。这是取证与兜底入口，不替代浏览器更新或 Root 根因修复。
 
 仅限虚拟教学；未经专业教师现场核验，不得作为真实 220V/380V 电气接线依据。

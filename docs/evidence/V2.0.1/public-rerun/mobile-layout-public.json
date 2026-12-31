@@ -1,0 +1,430 @@
+{
+  "timestampUTC": "2026-12-31T04:42:38.091315+00:00",
+  "target": "https://cuangying.github.io/DDL19-3D-Lab/",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scope": "Public GitHub Pages V2.0.1, Windows headless Chrome/Playwright mobile emulation; not a physical phone test.",
+  "policyNote": "wide-fit and wide-crop change only the document response in Playwright memory to reproduce a wide layout viewport; the deployed viewport meta is unchanged.",
+  "profiles": [
+    {
+      "name": "normal-393",
+      "input": [
+        393,
+        852
+      ],
+      "touch": true,
+      "injectedViewportMeta": null,
+      "observation": {
+        "version": "DDL-19  V2.0.1 正式版",
+        "screen": [
+          393,
+          852
+        ],
+        "inner": [
+          393,
+          852
+        ],
+        "client": [
+          393,
+          852
+        ],
+        "pageWidth": 393,
+        "visual": [
+          393,
+          852,
+          1
+        ],
+        "dpr": 1,
+        "mode": "phone",
+        "wide": false,
+        "workspaceDisplay": "flex",
+        "workspaceDirection": "column",
+        "bodyZoom": 1,
+        "stage": [
+          8,
+          120.8,
+          377,
+          434.75
+        ],
+        "worksheet": [
+          8,
+          563.55,
+          377,
+          388.67
+        ],
+        "viewport": [
+          9,
+          161.8,
+          375,
+          323.75
+        ],
+        "stacked": true,
+        "clipped": [],
+        "viewportMeta": "width=device-width,initial-scale=1,viewport-fit=cover"
+      },
+      "requests": [
+        "https://cuangying.github.io/DDL19-3D-Lab/index.html?public-layout=normal-393",
+        "https://cuangying.github.io/DDL19-3D-Lab/style.css?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.css",
+        "https://cuangying.github.io/DDL19-3D-Lab/app.mjs?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.module.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/OrbitControls.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/model.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/circuit.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/responsive.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/diagnostic.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.core.js"
+      ],
+      "pageErrors": [],
+      "checks": {
+        "officialVersionLabel": true,
+        "expectedMode": true,
+        "expectedStacked": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "noPageErrors": true,
+        "sameOriginRequestsOnly": true
+      },
+      "result": "PASS"
+    },
+    {
+      "name": "wide-fit-393",
+      "input": [
+        393,
+        852
+      ],
+      "touch": true,
+      "injectedViewportMeta": "width=980,viewport-fit=cover",
+      "observation": {
+        "version": "DDL-19  V2.0.1 正式版",
+        "screen": [
+          393,
+          852
+        ],
+        "inner": [
+          980,
+          2125
+        ],
+        "client": [
+          980,
+          2124
+        ],
+        "pageWidth": 980,
+        "visual": [
+          980,
+          2124.580322265625,
+          0.4010204076766968
+        ],
+        "dpr": 1,
+        "mode": "phone",
+        "wide": true,
+        "workspaceDisplay": "flex",
+        "workspaceDirection": "column",
+        "bodyZoom": 2.49364,
+        "stage": [
+          19.94,
+          301.75,
+          940.13,
+          1079.81
+        ],
+        "worksheet": [
+          19.94,
+          1401.5,
+          940.13,
+          956.28
+        ],
+        "viewport": [
+          21.94,
+          403.48,
+          936.13,
+          807.33
+        ],
+        "stacked": true,
+        "clipped": [],
+        "viewportMeta": "width=980,viewport-fit=cover"
+      },
+      "requests": [
+        "https://cuangying.github.io/DDL19-3D-Lab/index.html?public-layout=wide-fit-393",
+        "https://cuangying.github.io/DDL19-3D-Lab/style.css?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.css",
+        "https://cuangying.github.io/DDL19-3D-Lab/app.mjs?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.module.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/OrbitControls.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/model.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/circuit.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/responsive.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/diagnostic.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.core.js"
+      ],
+      "pageErrors": [],
+      "checks": {
+        "officialVersionLabel": true,
+        "expectedMode": true,
+        "expectedStacked": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "noPageErrors": true,
+        "sameOriginRequestsOnly": true
+      },
+      "result": "PASS"
+    },
+    {
+      "name": "wide-crop-393",
+      "input": [
+        393,
+        852
+      ],
+      "touch": true,
+      "injectedViewportMeta": "width=980,initial-scale=1,viewport-fit=cover",
+      "observation": {
+        "version": "DDL-19  V2.0.1 正式版",
+        "screen": [
+          393,
+          852
+        ],
+        "inner": [
+          980,
+          2125
+        ],
+        "client": [
+          980,
+          2124
+        ],
+        "pageWidth": 980,
+        "visual": [
+          393,
+          852,
+          1
+        ],
+        "dpr": 1,
+        "mode": "phone",
+        "wide": true,
+        "workspaceDisplay": "flex",
+        "workspaceDirection": "column",
+        "bodyZoom": 1,
+        "stage": [
+          8,
+          120.8,
+          377,
+          434.75
+        ],
+        "worksheet": [
+          8,
+          563.55,
+          377,
+          388.67
+        ],
+        "viewport": [
+          9,
+          161.8,
+          375,
+          323.75
+        ],
+        "stacked": true,
+        "clipped": [],
+        "viewportMeta": "width=980,initial-scale=1,viewport-fit=cover"
+      },
+      "requests": [
+        "https://cuangying.github.io/DDL19-3D-Lab/index.html?public-layout=wide-crop-393",
+        "https://cuangying.github.io/DDL19-3D-Lab/style.css?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.css",
+        "https://cuangying.github.io/DDL19-3D-Lab/app.mjs?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.module.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/OrbitControls.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/model.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/circuit.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/responsive.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/diagnostic.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.core.js"
+      ],
+      "pageErrors": [],
+      "checks": {
+        "officialVersionLabel": true,
+        "expectedMode": true,
+        "expectedStacked": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "noPageErrors": true,
+        "sameOriginRequestsOnly": true
+      },
+      "result": "PASS"
+    },
+    {
+      "name": "wide-landscape-915",
+      "input": [
+        915,
+        412
+      ],
+      "touch": true,
+      "injectedViewportMeta": "width=980,initial-scale=1,viewport-fit=cover",
+      "observation": {
+        "version": "DDL-19  V2.0.1 正式版",
+        "screen": [
+          915,
+          412
+        ],
+        "inner": [
+          980,
+          442
+        ],
+        "client": [
+          980,
+          441
+        ],
+        "pageWidth": 980,
+        "visual": [
+          915,
+          412,
+          1
+        ],
+        "dpr": 1,
+        "mode": "landscape",
+        "wide": true,
+        "workspaceDisplay": "grid",
+        "workspaceDirection": "row",
+        "bodyZoom": 1,
+        "stage": [
+          8,
+          75,
+          623.31,
+          315
+        ],
+        "worksheet": [
+          637.31,
+          75,
+          269.69,
+          326
+        ],
+        "viewport": [
+          9,
+          107,
+          621.31,
+          231
+        ],
+        "stacked": false,
+        "clipped": [],
+        "viewportMeta": "width=980,initial-scale=1,viewport-fit=cover"
+      },
+      "requests": [
+        "https://cuangying.github.io/DDL19-3D-Lab/index.html?public-layout=wide-landscape-915",
+        "https://cuangying.github.io/DDL19-3D-Lab/style.css?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.css",
+        "https://cuangying.github.io/DDL19-3D-Lab/app.mjs?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.module.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/OrbitControls.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/model.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/circuit.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/responsive.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/diagnostic.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.core.js"
+      ],
+      "pageErrors": [],
+      "checks": {
+        "officialVersionLabel": true,
+        "expectedMode": true,
+        "expectedStacked": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "noPageErrors": true,
+        "sameOriginRequestsOnly": true
+      },
+      "result": "PASS"
+    },
+    {
+      "name": "desktop-1440",
+      "input": [
+        1440,
+        900
+      ],
+      "touch": false,
+      "injectedViewportMeta": null,
+      "observation": {
+        "version": "DDL-19  V2.0.1 正式版",
+        "screen": [
+          1440,
+          900
+        ],
+        "inner": [
+          1440,
+          900
+        ],
+        "client": [
+          1440,
+          900
+        ],
+        "pageWidth": 1440,
+        "visual": [
+          1440,
+          900,
+          1
+        ],
+        "dpr": 1,
+        "mode": "standard",
+        "wide": false,
+        "workspaceDisplay": "grid",
+        "workspaceDirection": "row",
+        "bodyZoom": 1,
+        "stage": [
+          51.83,
+          180.61,
+          946.34,
+          632
+        ],
+        "worksheet": [
+          1018.17,
+          180.61,
+          370,
+          468.17
+        ],
+        "viewport": [
+          52.83,
+          239.61,
+          944.34,
+          486
+        ],
+        "stacked": false,
+        "clipped": [],
+        "viewportMeta": "width=device-width,initial-scale=1,viewport-fit=cover"
+      },
+      "requests": [
+        "https://cuangying.github.io/DDL19-3D-Lab/index.html?public-layout=desktop-1440",
+        "https://cuangying.github.io/DDL19-3D-Lab/style.css?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.css",
+        "https://cuangying.github.io/DDL19-3D-Lab/app.mjs?v=2.0.1",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.module.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/OrbitControls.js",
+        "https://cuangying.github.io/DDL19-3D-Lab/model.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/circuit.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/extensions.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/responsive.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/diagnostic.mjs",
+        "https://cuangying.github.io/DDL19-3D-Lab/vendor/three.core.js"
+      ],
+      "pageErrors": [],
+      "checks": {
+        "officialVersionLabel": true,
+        "expectedMode": true,
+        "expectedStacked": true,
+        "noPageOverflow": true,
+        "allControlsReachable": true,
+        "stageAndWorksheetFitVisibleWidth": true,
+        "noPageErrors": true,
+        "sameOriginRequestsOnly": true
+      },
+      "result": "PASS"
+    }
+  ],
+  "browserVersion": "159.0.8154.109",
+  "summary": {
+    "profiles": 5,
+    "passed": 5,
+    "failed": 0
+  }
+}

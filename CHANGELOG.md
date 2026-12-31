@@ -7,8 +7,8 @@
 ### 版本定位与发布状态
 
 - 正式版名称 `DDL-19 V2.0.1 正式版`；只包含移动浏览器宽布局视口误判的兼容性修复、相机/容器响应加固与诊断，不是 R3，不改模型、材质、50 端子、3 按钮、18 动态触点、七题或电气逻辑。
-- 用户已确认同一台红米手机的 Google Chrome 与系统默认浏览器竖屏布局真机验收。其余横屏、全屏、真实触控接线和三档画质的实体表现继续等待用户确认并批准发布；在这之前 `v2.0.1` 保持预发布，不合并 `main`、不部署 GitHub Pages。
-- 此分支由 R2 正式版 `b393451f…` 创建，保留 `v1.0.1` 与 `v2.0-r2` 标签/Release；禁止 force push。
+- 用户在红米手机 Google Chrome 与系统默认浏览器完成真机验收，阶段先确认竖屏布局，随后于 2026-12-31 明确确认全部真机测试通过并批准正式发布。验收记录见 `docs/releases/V2.0.1/REAL_DEVICE_ACCEPTANCE.md`。
+- Pull Request #2 已转 Ready for review 并在无失败检查、可正常合并后合入 `main`，合并提交 `52249be1d125c35d6ff7f68b78dd88792ed09c0a`；`v2.0.1` Release 由预发布提升为正式最新版，GitHub Pages 已从该提交构建上线。旧 `v1.0.1` 与 `v2.0-r2` 标签、Release、资产及备份保留；未 force push、未启动 R3。
 
 ### 移动兼容修复
 
@@ -23,7 +23,8 @@
 - 官方 `DDL19-Offline.html` 838,558 B，SHA-256 `77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd`；`package.json` 版本 `2.0.1`。
 - 未改 `model.mjs`、`circuit.mjs`、`extensions.mjs`、`extensions.css`、原测试、vendor、启动脚本与 GLB；GLB SHA-256 仍为 `f4859fbe…d88`，`model.mjs` 为 `7db4399c…a039`。
 - 本机 Windows 11 / Node 22.24.0 / Chrome 159.0.8154.109 无头：`npm test` 46/46；Geometry Lock 156/156；基础浏览器回归 13/13；相机视口 11/11；移动布局源码与离线各 14 个配置全通过；真实 WebGL 渲染 2/2、真实触控交互 8/8、50/50 触控端子、七题与 18 触点 8/8（UI/2D 回退路径）、无障碍缩放 2/2。
-- 自动/仿真证据不等于实体真机其余功能通过；红米竖屏布局为用户确认，横屏、全屏、触控接线、三档画质及其他设备仍待确认。详见 `docs/releases/V2.0.1/` 与 `docs/evidence/V2.0.1/`。
+- 正式发布后公网回验：`tests/browser_release.py` 13/13；公网移动布局 5/5（393标准、980适屏、980裁切、915×412横屏、1440桌面）；公网 15 个入口/资源/模型/离线文件哈希 15/15 与仓库一致，离线 SHA-256 `77b56fca…58dd`，源入口实际请求 `style.css?v=2.0.1`/`app.mjs?v=2.0.1`。
+- 自动/仿真证据不替代实体确认；本次实体确认范围为该红米手机 Chrome 与系统默认浏览器验收项，其他 Android/iOS、微信/QQ/抖音内置浏览器、实体 Windows 触摸屏及长期性能不在确认范围内。详见 `docs/releases/V2.0.1/FINAL_RELEASE_REPORT.md` 与 `docs/evidence/V2.0.1/`。
 
 ## [2.0-r2] - 2026-12-30（视觉精修正式版）
 

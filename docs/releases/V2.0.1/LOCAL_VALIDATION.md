@@ -66,11 +66,11 @@ dot 原清单中的源码候选 ZIP 是 `f7e737eb…8661`，官方发布源归�
 
 这些失败均如实保留为工具/环境调整记录，不把它们算作通过，也不等同于产品故障。
 
-## 5. 实体边界与未重跑
+## 5. 实体边界、正式发布与未重跑
 
-- **用户明确确认：** 红米手机，Google Chrome 与系统默认浏览器，竖屏布局真机验收通过。
-- **未获得本轮明确实体确认：** 同一手机横屏、全屏、真实触控接线、三档画质实机体验、点动/自锁手感、长期/性能；其他 Android/iOS、微信/QQ/抖音内置浏览器、Windows 实体触摸屏、物理 F11。自动化和仿真不写成它们通过。
+- **用户明确确认：** 红米手机，Google Chrome 与系统默认浏览器验收项全部通过；阶段先确认竖屏布局，2026-12-31 用户再次明确“确认用户真机测试全部通过”并批准正式发布，横屏、全屏、真实触控接线/手势、三档画质实机体验等红米验收项记为用户确认通过。记录见 [REAL_DEVICE_ACCEPTANCE.md](REAL_DEVICE_ACCEPTANCE.md)。
+- **未纳入实体确认：** 其他 Android/iOS、微信/QQ/抖音等内置浏览器、其他厂商 WebView、Windows 实体触摸屏、物理 F11 与长期性能；自动化和仿真不替代这些实体验收。
 - dot 原报告记录的 Linux Chromium 138、Edge 159、RTX GPU 硬件数据属于来源证据，本次未重新运行；未重跑 Khronos Validator/Blender 回导，但模型/GLB 字节与 R2 完全一致。
-- 当前未合并 `main`、未更新 GitHub Pages、未开始 R3；实际 Git/Release 远程回验追加到 [RELEASE_VERIFICATION.md](RELEASE_VERIFICATION.md)。
+- 正式发布已完成：PR #2 合入 `main`（合并提交 `52249be…`），`v2.0.1` 为正式最新 Release，GitHub Pages 已由该提交构建并上线，公网基础回归 13/13、公网移动布局 5/5、公网 15 个文件哈希匹配，见 [RELEASE_VERIFICATION.md](RELEASE_VERIFICATION.md) 与 [FINAL_RELEASE_REPORT.md](FINAL_RELEASE_REPORT.md)。V2.0.1 已冻结，未开始 R3。
 
 仅限虚拟教学；未经教师核验不得用于真实高压接线。

@@ -85,6 +85,16 @@ python qa\source_entry_test.py
 - 布局矩阵在每个配置检查 `expectedLayout/noPageOverflow/allControlsReachable/stageAndWorksheetFitVisibleWidth/helpFits`；记录浏览器版本、设备参数与原始 pixel 宽，未改来源文件本体，强制宽视口仅作用于测试响应策略。
 - 证据脱敏：浏览器报告的截图绝对路径改为 `screenshots/<名>`、离线目标改为 `file:///.../DDL19-Offline.html`、输入核验目录改为标签；Windows Playwright JSON 由 GBK 解码后以 UTF-8 保存，文本值/结果未改。原始运行目录与报告保留在本机审查区。
 
+### 正式发布后的公网复测
+
+2026-12-31，针对正式 HTTPS 地址 <https://cuangying.github.io/DDL19-3D-Lab/>，在 Pages 已由合并提交 `52249be…` 构建成功后执行：
+
+- `tests/browser_release.py --url https://cuangying.github.io/DDL19-3D-Lab/`：**13/13 PASS**。桌面鼠标旋缩、真实三维点线/撤销、点动 12 线、自锁 15 线；移动竖/横仿真无横向溢出、CDP 触控旋转缩放/自锁；无 JS/控制台/页面/资源错误、无外部请求。报告的 `target=https://cuangying.github.io/DDL19-3D-Lab/`、默认 `quality=high`、50 端子、WebGL 正常；初始页面 12 个自身资源请求。证据：[browser-public.json](../../evidence/V2.0.1/public-rerun/browser-public.json)、[公网 8 张截图](../../evidence/V2.0.1/public-rerun/screenshots)。
+- 公网移动布局直测：**5/5 PASS**，`normal-393`（标准竖屏，mode=`phone`，stacked=true）、`wide-fit-393`（测试内响应 viewport=980，mode=`phone`，初始缩放 0.40102，密度补偿 2.49364）、`wide-crop-393`（viewport=980/可视 393，mode=`phone`，无放大）、`wide-landscape-915`（viewport=980/915×412，mode=`landscape` 并排）、`desktop-1440`（mode=`standard` 双列）。各配置页宽无溢出、控件无裁切、stage/worksheet 位于可视宽内、无页面错误、全部请求为本站/数据资源；页眉 `DDL-19 V2.0.1 正式版`，实际请求 `style.css?v=2.0.1` 与 `app.mjs?v=2.0.1`。证据：[mobile-layout-public.json](../../evidence/V2.0.1/public-rerun/mobile-layout-public.json)。
+- 公开资源逐项下载：**15/15** 入口/资源/模块/诊断/模型/GLB/离线文件 HTTP 200、哈希与仓库一致；公网 `index.html` `85ded2ec…7067`、`style.css` `a3ac8926…ca99`、`app.mjs` `b3bf6094…3b27`、`responsive.mjs` `6f18eca9…e94e`、`diagnostic.mjs` `2ecf093f…fa7`、模型 `model.mjs`、电路/扩展、vendor、诊断页 `ef0675ad…4c34`、GLB `f4859fbe…1788`、离线 HTML `77b56fca…58dd`。证据：[public-downloads.json](../../evidence/V2.0.1/public-rerun/public-downloads.json)。
+- 公网源入口/离线版本标识：`index.html` 与公网离线 HTML 均含 `V2.0.1 正式版`，无“移动兼容候选”；公开 `DDL19-Offline.html` 838,558 B、SHA-256 与官方离线完全一致。服务器仍发送 `Cache-Control: max-age=600`，本次以随机查询串、`Cache-Control: no-cache` 与内容哈希确认实际读到新版本，未混用 R2 旧入口。
+- 实体真机由用户确认：红米手机 Chrome/系统默认浏览器全部验收项通过并批准发布，见 [REAL_DEVICE_ACCEPTANCE.md](REAL_DEVICE_ACCEPTANCE.md)；公网自动化不是实体设备测试。
+
 ## QA 脚本的最小可移植/元数据调整
 
 下列改动只影响 QA 支持脚本，不是产品运行时或引擎；相对 dot QA 原件的差异均由实际 Windows 复跑需要产生：

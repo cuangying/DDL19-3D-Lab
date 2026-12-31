@@ -1,0 +1,137 @@
+[
+  {
+    "file": "index.html",
+    "status": 200,
+    "bytes": 6796,
+    "sha256": "85ded2ec0ff099f6466aa3059ad4884680cea068b10d11ea4531d33c97179067",
+    "repoSha256": "85ded2ec0ff099f6466aa3059ad4884680cea068b10d11ea4531d33c97179067",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "style.css",
+    "status": 200,
+    "bytes": 18195,
+    "sha256": "a3ac8926e2b0cf5670463a538438af90c278f65a449e73bb288b3b10a20fca99",
+    "repoSha256": "a3ac8926e2b0cf5670463a538438af90c278f65a449e73bb288b3b10a20fca99",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "app.mjs",
+    "status": 200,
+    "bytes": 37733,
+    "sha256": "b3bf60941d1bdaca4c745956844d310851f0471563d060177d483206ec843b27",
+    "repoSha256": "b3bf60941d1bdaca4c745956844d310851f0471563d060177d483206ec843b27",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "responsive.mjs",
+    "status": 200,
+    "bytes": 5297,
+    "sha256": "6f18eca93a071621e3aa9db2d55d54e8df4e755b3ddf438439c234bad93fe94e",
+    "repoSha256": "6f18eca93a071621e3aa9db2d55d54e8df4e755b3ddf438439c234bad93fe94e",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "diagnostic.mjs",
+    "status": 200,
+    "bytes": 4049,
+    "sha256": "2ecf093fac1540468b1272a7b71dc6218b0c4222157891475bf3a3d5793c8fa7",
+    "repoSha256": "2ecf093fac1540468b1272a7b71dc6218b0c4222157891475bf3a3d5793c8fa7",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "DDL19-Mobile-Viewport-Diagnostic.html",
+    "status": 200,
+    "bytes": 5254,
+    "sha256": "ef0675adfde4602dcc9b6b94ace042e438df81ae1a43d940766db79fe3404c34",
+    "repoSha256": "ef0675adfde4602dcc9b6b94ace042e438df81ae1a43d940766db79fe3404c34",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "model.mjs",
+    "status": 200,
+    "bytes": 37582,
+    "sha256": "7db4399cd666c33d034703ec4e0d98b30902f9663ab59dac99cfd2733767a039",
+    "repoSha256": "7db4399cd666c33d034703ec4e0d98b30902f9663ab59dac99cfd2733767a039",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "circuit.mjs",
+    "status": 200,
+    "bytes": 13076,
+    "sha256": "448c701548f0d8c7825b0bf57ed70a9950ef05cec2d3ff7b1ed1d9830fe2eb26",
+    "repoSha256": "448c701548f0d8c7825b0bf57ed70a9950ef05cec2d3ff7b1ed1d9830fe2eb26",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "extensions.mjs",
+    "status": 200,
+    "bytes": 11706,
+    "sha256": "b768f9902866606f32227d3f937f91c4010ee194b5663189b7d13703e4051640",
+    "repoSha256": "b768f9902866606f32227d3f937f91c4010ee194b5663189b7d13703e4051640",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "extensions.css",
+    "status": 200,
+    "bytes": 2211,
+    "sha256": "bdf2dfb78cb5b7271fcf47b9470a66cde1f919ac877da863351377a5a403c911",
+    "repoSha256": "bdf2dfb78cb5b7271fcf47b9470a66cde1f919ac877da863351377a5a403c911",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "vendor/three.module.js",
+    "status": 200,
+    "bytes": 603113,
+    "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+    "repoSha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "vendor/three.core.js",
+    "status": 200,
+    "bytes": 1403455,
+    "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+    "repoSha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "vendor/OrbitControls.js",
+    "status": 200,
+    "bytes": 38703,
+    "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+    "repoSha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "DDL19-Offline.html",
+    "status": 200,
+    "bytes": 838558,
+    "sha256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+    "repoSha256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  },
+  {
+    "file": "DDL19-Lab.glb",
+    "status": 200,
+    "bytes": 5877384,
+    "sha256": "f4859fbea894a7b41a4e4d6e3110e07373bd3478a743411f13c10b6f76d91788",
+    "repoSha256": "f4859fbea894a7b41a4e4d6e3110e07373bd3478a743411f13c10b6f76d91788",
+    "matches": true,
+    "cacheControl": "max-age=600"
+  }
+]

@@ -6,14 +6,15 @@
 >
 > 模型、铭牌、端子和颜色仅作教学示意；照片未核验的内部通断、额定参数、绝缘和安全条件不得依据本软件推定。
 
-[版本说明](docs/releases/V2.0.1/RELEASE_NOTES.md) · [安装与离线运行](docs/releases/V2.0.1/INSTALL_OFFLINE.md) · [根因与兼容边界](docs/releases/V2.0.1/MOBILE_COMPATIBILITY.md) · [QA 与复现](docs/releases/V2.0.1/QA_TESTING.md) · [本地实测](docs/releases/V2.0.1/LOCAL_VALIDATION.md) · [回滚方案](docs/releases/V2.0.1/ROLLBACK.md) · [官方校验清单](releases/V2.0.1/SHA256SUMS.txt)
+[版本说明](docs/releases/V2.0.1/RELEASE_NOTES.md) · [真机验收记录](docs/releases/V2.0.1/REAL_DEVICE_ACCEPTANCE.md) · [最终发布报告](docs/releases/V2.0.1/FINAL_RELEASE_REPORT.md) · [安装与离线运行](docs/releases/V2.0.1/INSTALL_OFFLINE.md) · [根因与兼容边界](docs/releases/V2.0.1/MOBILE_COMPATIBILITY.md) · [QA 与复现](docs/releases/V2.0.1/QA_TESTING.md) · [本地实测](docs/releases/V2.0.1/LOCAL_VALIDATION.md) · [回滚方案](docs/releases/V2.0.1/ROLLBACK.md) · [官方校验清单](releases/V2.0.1/SHA256SUMS.txt)
 
 ## 当前发布状态
 
-- **真机验收范围：** 用户已确认同一台红米手机的 Google Chrome 与系统默认浏览器竖屏布局通过真机验收。竖屏、横屏、全屏、触控接线与三档画质的其余真机功能仍待用户继续确认；本仓库不把自动化和仿真写成实体手机通过。
-- **更新分支：** 本次整理在 `fix/mobile-v2.0.1`，以正式版视觉标识和构建产物制成 `v2.0.1`。在用户明确确认剩余真机功能正常并批准发布前，只创建 Pull Request 与预发布 Release，**不合并 `main`、不更新 GitHub Pages**。
-- **线上仍为 V2.0 R2：** [现有在线地址](https://cuangying.github.io/DDL19-3D-Lab/) 在获准合并前仍由 `main` 的 V2.0 R2 提供；当前 `main` 为 `b393451fe1ad7ae80914fcf8fd1679a838e5f3aa`。验收 V2.0.1 请使用本分支或 Release 的独立离线 HTML。
-- **历史保留：** `v1.0.1`、`v2.0-r2` 的标签、Release 与资产均保留；发布前已备份 `main` 与完整 Git bundle。未 force push、未重写历史。
+- **正式稳定版：** DDL-19 V2.0.1 正式版已于 2026-12-31 正式发布并冻结；[v2.0.1 Release](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0.1)（id `504906741`）为最新正式版，不是预发布，不再开展 R3。
+- **真机验收：** 用户在红米手机上使用 Google Chrome 与系统默认浏览器完成验收；阶段确认竖屏布局通过，随后明确确认**全部真机测试通过并批准正式发布**。仅将用户确认的该红米手机两浏览器验收项记为实体通过；其他机型、微信/QQ/抖音内置浏览器、实体 Windows 触摸屏及长期性能未纳入确认。详 [REAL_DEVICE_ACCEPTANCE.md](docs/releases/V2.0.1/REAL_DEVICE_ACCEPTANCE.md)。
+- **合并与上线：** Draft [Pull Request #2](https://github.com/cuangying/DDL19-3D-Lab/pull/2) 已转 Ready for review，确认无失败检查且 `mergeable_state=clean` 后正常合入 `main`，合并提交 `52249be1d125c35d6ff7f68b78dd88792ed09c0a`。GitHub Pages 已从该提交构建，[在线地址](https://cuangying.github.io/DDL19-3D-Lab/) 现提供 V2.0.1；文档更新后仍只追加不改变运行文件的记录，最终远端 HEAD 以仓库为准。
+- **公网回验：** 15 个入口/资源/诊断/模型/离线文件从 HTTPS 下载并逐字节匹配仓库，公网源入口实际请求 `style.css?v=2.0.1`、`app.mjs?v=2.0.1`；公网浏览器功能回归 **13/13**，公网移动布局 **5/5**，公网离线 HTML SHA-256 为 `77b56fca…58dd`。见 [FINAL_RELEASE_REPORT.md](docs/releases/V2.0.1/FINAL_RELEASE_REPORT.md)。
+- **历史保留：** `v1.0.1`、`v2.0-r2` 的标签、Release 与资产均保留；发布前已备份 `main` 与完整 Git bundle。未 force push、未重写历史，未启动 R3。
 
 ## 本版修复
 
@@ -54,13 +55,13 @@
 
 **实体真机状态：**
 
-- **已由用户确认：** 红米手机，Google Chrome + 系统默认浏览器，**竖屏布局**。
-- **待用户确认，尚无实体通过结论：** 红米手机横屏旋转、全屏、触控实际接线/手势、三档画质实机体验及长期性能；其他 Android/iOS 机型、微信/QQ/抖音内置浏览器与 Windows 实体触摸屏。
+- **已由用户确认：** 红米手机，Google Chrome + 系统默认浏览器验收项全部通过（阶段先确认竖屏布局，最终明确确认全部真机测试通过并批准发布），包括此前待确认的横屏旋转、全屏、触控实际接线/手势、三档画质实机体验等红米验收项。记录见 [REAL_DEVICE_ACCEPTANCE.md](docs/releases/V2.0.1/REAL_DEVICE_ACCEPTANCE.md)。
+- **未纳入该实体确认：** 其他 Android/iOS 机型、微信/QQ/抖音等内置浏览器、其他厂商 WebView、Windows 实体触摸屏及长期性能；这些项目未由本轮自动化证明。实体验收也不等于真实高压设备或教师端子认定通过。
 - 自动化中的“Android 仿真”“Redmi UA”只是 Playwright 模拟，不是实体设备；短时无错误不推出长期温度/内存/显存或全机型兼容。
 
 ## 下载与运行
 
-正式成品将随 [v2.0.1 Release](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0.1) 发布。当前为**预发布验收**：可下载附件中的官方离线 HTML，或直接打开本仓库根目录的 [DDL19-Offline.html](DDL19-Offline.html) 并在本机浏览器打开；它不需要安装 Python、Node 或联网。无需把源码与模型 ZIP 同时解开才能运行单文件 HTML。
+[v2.0.1 Release](https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0.1) 已为**正式最新版**，可直接使用 [GitHub Pages 在线地址](https://cuangying.github.io/DDL19-3D-Lab/)，或下载附件中的官方离线 HTML、直接打开本仓库根目录的 [DDL19-Offline.html](DDL19-Offline.html)。单文件不需要安装 Python、Node 或联网，无需把源码与模型 ZIP 同时解开才能运行。
 
 - 官方离线 HTML：838,558 B，SHA-256 `77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd`。
 - dot 原始交付的格式冻结来源件 SHA-256 为 `a6d387e1196745c2eaf7307e6ad86c0b82a094dd66b3f3fcdf574eb2c6b9555c`；两者只差正式版名称/诊断标识与 LF 构建确定性，来源件保留在 QA 证据和原始清单中，不混作官方成品哈希。
@@ -78,11 +79,12 @@ python tests/browser_release.py --browser "C:\Program Files\Google\Chrome\Applic
 
 Geometry Lock 需要 R2 冻结基线与候选两个独立目录。浏览器 QA 会写 `evidence/` 或自定义输出目录，运行后按需清理其未跟踪文件；Windows 下个别原 Linux QA 脚本用 `CHROME` 环境变量选择浏览器，并以 `PYTHONUTF8=1` 保证中文路径/JSON 编解码。完整命令、改动说明与数字见 [QA_TESTING.md](docs/releases/V2.0.1/QA_TESTING.md)、[LOCAL_VALIDATION.md](docs/releases/V2.0.1/LOCAL_VALIDATION.md) 和 [本次脱敏证据](docs/evidence/V2.0.1/README.md)。
 
-## 发布后动作（仅在用户批准后）
+## 正式发布与公网回验（已完成）
 
-1. 用户确认剩余真机功能正常并明确批准发布。
-2. 将本分支 Pull Request 合入 `main`，并把 `v2.0.1` Release 从预发布提升为正式版。
-3. 等待 GitHub Pages 从新 `main` 构建；对 HTTPS 公网地址读取 `index.html`、`style.css?v=2.0.1`、`app.mjs?v=2.0.1`、`responsive.mjs`、`diagnostic.mjs` 与 `DDL19-Offline.html`，核对哈希/版本标识，避免缓存混用。
-4. 对公网 V2.0.1 重跑浏览器回归并记录构建提交与结果。
+1. 用户确认红米真机测试全部通过并下达正式发布指令；记录见 [REAL_DEVICE_ACCEPTANCE.md](docs/releases/V2.0.1/REAL_DEVICE_ACCEPTANCE.md)。
+2. PR #2 转 Ready for review，检查无失败检查、可正常合并后以合并提交 `52249be…` 合入 `main`；`v2.0.1` Release 已提升为正式最新，历史标签/Release/附件保留。
+3. GitHub Pages 已从合并提交 `52249be…` 构建成功（`built`、HTTPS 启用）。下载公网 `index.html`、`style.css`、`app.mjs`、`responsive.mjs`、`diagnostic.mjs`、独立诊断页、模型、逻辑、vendor、离线 HTML 与 GLB，共 **15/15** 与仓库哈希一致；页眉为 `DDL-19 V2.0.1 正式版`，无“候选”标识，未混用旧入口（实际请求 `style.css?v=2.0.1`、`app.mjs?v=2.0.1`）。
+4. 对 `https://cuangying.github.io/DDL19-3D-Lab/` 重跑 `tests/browser_release.py`：**13/13 PASS**（桌面鼠标旋缩、三维端子接线/撤销、点动 12 线、自锁 15 线、移动竖/横仿真无横向溢出与 CDP 触控、无外部请求/错误）。公网移动布局专项 **5/5 PASS**：标准 393 竖屏单列、980 宽布局自动适屏单列（密度补偿 2.49364）、980 宽布局裁切单列、980 布局/915×412 横屏并排、1440 桌面双列；所有配置无控件裁切或溢出。
+5. 公网离线 HTML：838,558 B，SHA-256 `77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd`。完整记录与证据索引见 [FINAL_RELEASE_REPORT.md](docs/releases/V2.0.1/FINAL_RELEASE_REPORT.md)、[RELEASE_VERIFICATION.md](docs/releases/V2.0.1/RELEASE_VERIFICATION.md) 与 [公网复测证据](docs/evidence/V2.0.1/README.md)。
 
-上述步骤尚未执行；回滚与批准前保护见 [ROLLBACK.md](docs/releases/V2.0.1/ROLLBACK.md)。保留原 [MIT 许可证](LICENSE) 与 [第三方声明](THIRD_PARTY_NOTICES.md)；V2.0 R2 发布说明见 [docs/V20-R2-README.md](docs/V20-R2-README.md) 与 GitHub `v2.0-r2` 历史 Release。
+后续撤回使用普通 revert，见 [ROLLBACK.md](docs/releases/V2.0.1/ROLLBACK.md)。保留原 [MIT 许可证](LICENSE) 与 [第三方声明](THIRD_PARTY_NOTICES.md)；V2.0 R2 发布说明见 [docs/V20-R2-README.md](docs/V20-R2-README.md) 与 GitHub `v2.0-r2` 历史 Release。V2.0.1 稳定版已冻结，等待下一步指令，不启动 R3。

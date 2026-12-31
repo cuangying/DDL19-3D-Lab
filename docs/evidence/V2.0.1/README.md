@@ -22,6 +22,10 @@
 | [source-entry.json](local-rerun/source-entry.json) | 源入口实际 `?v=2.0.1` 资源请求、自动/手动布局、离线无外联 | PASS |
 | `screenshots/` | 官方离线 8 张真实浏览器截图（桌面/移动竖横） | 与 `browser-offline.json` 对应 |
 | `interaction-screenshots/` | 标准手机/宽屏模拟渲染与触控电机画面 | 与渲染/触控 JSON 对应 |
+| [public-rerun/browser-public.json](public-rerun/browser-public.json) | 正式 Pages 公网地址的 Chrome 159 基础回归（桌面/竖/横移动仿真） | **13/13 PASS**，无外部请求/错误 |
+| [public-rerun/mobile-layout-public.json](public-rerun/mobile-layout-public.json) | 公网 V2.0.1 标准 393、980 适屏、980 裁切、915×412 横屏与 1440 桌面 | **5/5 PASS**，无裁切/溢出 |
+| [public-rerun/public-downloads.json](public-rerun/public-downloads.json) | HTTPS 下载入口/CSS/JS/模块/诊断/模型/GLB/离线 HTML，HTTP状态与 SHA-256 | **15/15** HTTP 200 且与仓库一致 |
+| `public-rerun/screenshots/` | 公网 Chrome 自动化实际保存的 8 张截图 | 与公网浏览器报告对应 |
 
 原始 dot 清单、根因与验收报告、修改文件清单及更新指南原文位于 [releases/V2.0.1/reference](../../releases/V2.0.1/reference/)；dot QA 原 ZIP 作为 Release 附件保存，其历史上的 Linux Chromium 138、Edge、硬件 GPU 等数据不等于本次 Windows Chrome 159 重跑。
 
@@ -31,6 +35,7 @@
 - 离线对照以 `targetSHA256` / `offlineSha256` 及源树冻结 SHA 关联；`target` 在证据里写作 `file:///.../DDL19-Offline.html`，检查时只把本机路径替换为省略位置，其余结果字段未改。
 - 浏览器 JSON 的截图字段由本机绝对路径改为 `screenshots/<名>`；输入核验的绝对目录改为标签；Windows 下个别 QA 输出的中文 JSON 从本地 GBK 解码后转存 UTF-8，字段值/判定未改。原始运行目录保留在本机审计区，不提交个人路径、令牌、`node_modules` 或无关文件。
 - 几何 JSON 的 `candidate` 是基线/当前比较角色字段，正式生成器输出标签已为 `V2.0.1`；用户可见页眉、诊断 build、离线包无“移动兼容候选”版本名称。
-- **实体真机：** 唯一明确的用户确认是红米手机、Google Chrome 与系统默认浏览器竖屏布局。横屏、全屏、真实触控接线、三档实机体验及所有其他真机项目未由这些仿真证明。
+- **实体真机：** 用户阶段确认红米手机、Google Chrome 与系统默认浏览器竖屏布局，2026-12-31 进一步明确确认全部真机测试通过并批准正式发布；红米两浏览器验收项记为用户确认通过，详见 [REAL_DEVICE_ACCEPTANCE.md](../../releases/V2.0.1/REAL_DEVICE_ACCEPTANCE.md)。其他 Android/iOS、微信/QQ/抖音等内置浏览器、实体 Windows 触摸屏和长期性能不在该确认范围，也不由仿真证明。
+- **正式发布状态：** PR #2 已合并、`v2.0.1` 为正式最新 Release、Pages 已部署 V2.0.1；见 [FINAL_RELEASE_REPORT.md](../../releases/V2.0.1/FINAL_RELEASE_REPORT.md) 与 [RELEASE_VERIFICATION.md](../../releases/V2.0.1/RELEASE_VERIFICATION.md)。
 
 复跑命令和脚本调整见 [QA_TESTING.md](../../releases/V2.0.1/QA_TESTING.md)，完整边界见 [LOCAL_VALIDATION.md](../../releases/V2.0.1/LOCAL_VALIDATION.md) 与 [MOBILE_COMPATIBILITY.md](../../releases/V2.0.1/MOBILE_COMPATIBILITY.md)。
