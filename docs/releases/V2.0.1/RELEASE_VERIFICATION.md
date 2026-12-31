@@ -39,7 +39,7 @@
 | `DDL19-V2.0.1-Local-Validation.md` | 8,568 | `4fa0c40ebc14e29b6cbaa9c796ce28c71264414c41dc701c0f5c9b53c20969af` | 975943077 |
 | `DDL19-V2.0.1-Rollback.md` | 4,864 | `16234d19d8efba7d73af32f63a73caba5a9cde05296b474bbcce6b959de300b4` | 975944308 |
 
-**后补辅助附件：** 本报告定稿后上传 `DDL19-V2.0.1-Release-Verification.md` 与 `release-manifest.json`，使最终 Release 共 **13 个附件**。`release-manifest.json` 记录每个附件的实际 ID/字节/SHA 与来源映射（包括本报告文件）；本报告不写自身哈希，避免自引用循环。上传/下载核验后的最终清单值以 Release 附件与 `release-manifest.json` 为准；匿名下载的 11 项初核全部为真（11/11，0 mismatch）。后补两附件同样执行匿名下载核对，详见最终答复与清单。
+**后补辅助附件：** 本报告定稿后上传 `DDL19-V2.0.1-Release-Verification.md` 与 `release-manifest.json`，使最终 Release 共 **13 个附件**。`release-manifest.json` 记录其余 12 个附件的名称、字节、SHA 与来源映射（包括本报告文件，不含清单自身）；本报告不写自身哈希，避免自引用循环。上传/下载核验后的最终清单值以 Release 附件与 `release-manifest.json` 为准；匿名下载的 11 项初核全部为真（11/11，0 mismatch）。后补两附件同样执行匿名下载核对，详见最终清单与答复。
 
 ### 附件口径
 
