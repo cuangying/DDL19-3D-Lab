@@ -5,25 +5,29 @@
   "title": "DDL-19 V2.0.1 正式版 — 移动端兼容性修复",
   "releaseId": 504906741,
   "releaseUrl": "https://github.com/cuangying/DDL19-3D-Lab/releases/tag/v2.0.1",
-  "prerelease": true,
+  "prerelease": false,
   "draft": false,
-  "makeLatest": false,
+  "makeLatest": true,
   "releaseDate": "2026-12-31",
-  "status": "prerelease-awaiting-user-real-device-confirmation-and-publication-approval",
-  "branch": "fix/mobile-v2.0.1",
+  "status": "official-latest-stable-frozen",
+  "releaseLineBranch": "fix/mobile-v2.0.1",
   "releaseTagCommit": "0e4c5163ed2215c543b42d5a0e5dddbd70e88234",
-  "docsHeadAtVerification": "96d80e527bf6b0d0d4c511b8246fc359a86ea1c0",
+  "mergedMainCommit": "52249be1d125c35d6ff7f68b78dd88792ed09c0a",
+  "sourceArchiveBaseCommit": "139e855bfaf5fd14e13cf2419702cf015197b400",
   "tagObject": "f8487c7f88706607eb534408b20022b9d28d4611",
   "pullRequest": {
     "number": 2,
     "url": "https://github.com/cuangying/DDL19-3D-Lab/pull/2",
-    "draft": true,
+    "draft": false,
+    "merged": true,
+    "mergeCommit": "52249be1d125c35d6ff7f68b78dd88792ed09c0a",
+    "mergedAt": "2026-12-31T04:40:00Z",
     "base": "main",
     "head": "fix/mobile-v2.0.1"
   },
-  "mainAtVerification": "b393451fe1ad7ae80914fcf8fd1679a838e5f3aa",
-  "pagesBuildAtVerification": "b393451fe1ad7ae80914fcf8fd1679a838e5f3aa",
-  "latestOfficialReleaseAtVerification": "v2.0-r2",
+  "pagesInitialBuildFromMergeCommit": "52249be1d125c35d6ff7f68b78dd88792ed09c0a",
+  "latestOfficialRelease": "v2.0.1",
+  "checksumEntries": 44,
   "officialOfflineSHA256": "77b56fca503a0015c8ab29f7f836269dbea97e532623303e3276c0eeb635c8dd",
   "unchangedModel": {
     "glbBytes": 5877384,
@@ -37,6 +41,17 @@
     "sha256": "a6d387e1196745c2eaf7307e6ad86c0b82a094dd66b3f3fcdf574eb2c6b9555c",
     "note": "来源冻结件，不是官方正式构建；官方成品哈希见 officialOfflineSHA256。"
   },
+  "realDeviceAcceptance": {
+    "confirmedByUser": true,
+    "date": "2026-12-31",
+    "device": "红米手机",
+    "browsers": [
+      "Google Chrome",
+      "系统默认浏览器"
+    ],
+    "scope": "用户确认全部真机测试通过并批准正式发布；阶段先确认竖屏布局。其他品牌机型/内置浏览器/实体Windows触摸屏/长期性能不在该确认范围。",
+    "record": "docs/releases/V2.0.1/REAL_DEVICE_ACCEPTANCE.md"
+  },
   "assets": [
     {
       "assetName": "DDL19-V2.0.1-Offline.html",
@@ -49,10 +64,10 @@
     {
       "assetName": "DDL19-V2.0.1-Source.zip",
       "sourceName": "DDL19-V2.0.1-Source.zip",
-      "bytes": 10983312,
-      "sha256": "1c9d859aae87391e8b2e85e3e16b4e4c571d962e3b5c77261ca889bed9043c9f",
+      "bytes": 13694758,
+      "sha256": "4cf036095542edf7dbfda3eb13cb8f8767d92d57f050e061fc9b82d797cf4697",
       "category": "official-source",
-      "note": "由标签 v2.0.1 的 git archive 生成，顶层 DDL19-V2.0.1/"
+      "note": "由最终冻结 main 树的 git archive 生成，顶层 DDL19-V2.0.1/；不含作为上传元数据的 release-manifest.json"
     },
     {
       "assetName": "DDL19-V2.0.1-Mobile-Viewport-Diagnostic.html",
@@ -81,68 +96,84 @@
     {
       "assetName": "DDL19-V2.0.1-Official-QA-Evidence.zip",
       "sourceName": "DDL19-V2.0.1-Official-QA-Evidence.zip",
-      "bytes": 3202541,
-      "sha256": "8b96b893f7ea077bcee588c8151ed067f710122b0f499f3bd2a8a578f61cea70",
+      "bytes": 5945315,
+      "sha256": "0d392c0bd78e5d04538fb8c2f878917cff993ffda4c27ea77a4089a2f4dad54d",
       "category": "official-qa",
-      "note": "官方本地复跑证据、稳定报告与增量 QA 脚本"
+      "note": "官方本地/公网复跑证据、最终正式报告与增量 QA 脚本"
     },
     {
       "assetName": "DDL19-V2.0.1-SHA256SUMS.txt",
       "sourceName": "DDL19-V2.0.1-SHA256SUMS.txt",
-      "bytes": 3587,
-      "sha256": "6917c92247937f55f006d26550d848d71e3004d8039566efa5fdf8937007b055",
+      "bytes": 3922,
+      "sha256": "41ca739a75296e665f2d975284d6858c12644b8a64122698cf664f512e9f2e3d",
       "category": "official-checksums",
-      "note": "41 行正式核心/保护文件与稳定文档校验清单"
+      "note": "正式核心/保护文件与最终稳定文档校验清单"
     },
     {
       "assetName": "DDL19-V2.0.1-Release-Notes.md",
       "sourceName": "DDL19-V2.0.1-Release-Notes.md",
-      "bytes": 6647,
-      "sha256": "1a1c9a918847f01d076bf88d1599285ee718980c84bdfc57eb30dfc855fd801f",
+      "bytes": 7575,
+      "sha256": "239d9260e5fcc70ad05926769f521da77e46c707459422143a5ed33ea7c443cf",
       "category": "official-release-notes",
       "note": "与仓库 docs/releases/V2.0.1/RELEASE_NOTES.md 一致"
     },
     {
       "assetName": "DDL19-V2.0.1-QA-Testing.md",
       "sourceName": "DDL19-V2.0.1-QA-Testing.md",
-      "bytes": 11887,
-      "sha256": "35d3439decb8ba67ea64829bbdf5bdd8971d7615cba6f79a03796d9e3ade4ced",
+      "bytes": 14566,
+      "sha256": "a6dfde9fe64c256ebb61ce3db759260465851fe769c3a7109c5f2634715dcdff",
       "category": "official-qa-report",
       "note": "与仓库 docs/releases/V2.0.1/QA_TESTING.md 一致"
     },
     {
       "assetName": "DDL19-V2.0.1-Local-Validation.md",
       "sourceName": "DDL19-V2.0.1-Local-Validation.md",
-      "bytes": 8568,
-      "sha256": "4fa0c40ebc14e29b6cbaa9c796ce28c71264414c41dc701c0f5c9b53c20969af",
+      "bytes": 9029,
+      "sha256": "fee3658f4c3a1ae80ac47abb4e9fb543c68902051270aeca449bf3d5bb2fd0ac",
       "category": "official-local-validation",
       "note": "与仓库 docs/releases/V2.0.1/LOCAL_VALIDATION.md 一致"
     },
     {
       "assetName": "DDL19-V2.0.1-Rollback.md",
       "sourceName": "DDL19-V2.0.1-Rollback.md",
-      "bytes": 4864,
-      "sha256": "16234d19d8efba7d73af32f63a73caba5a9cde05296b474bbcce6b959de300b4",
+      "bytes": 5860,
+      "sha256": "c0343bd8ba85824c41c46990d7f5baaa9b4f16150c8a74d2c5e8c42e9d612865",
       "category": "official-rollback",
       "note": "与仓库 docs/releases/V2.0.1/ROLLBACK.md 一致"
     },
     {
       "assetName": "DDL19-V2.0.1-Release-Verification.md",
       "sourceName": "DDL19-V2.0.1-Release-Verification.md",
-      "bytes": 7844,
-      "sha256": "54c2b9591ca79d8a69c1186e05e650cb764cea33a0204b1343b459167cc92f84",
+      "bytes": 11136,
+      "sha256": "8f92d1be3dee0204f56dc730c0ecb84f65ade060adb5cb2cd02e1a93aa2e4d20",
       "category": "official-remote-verification",
-      "note": "与仓库 docs/releases/V2.0.1/RELEASE_VERIFICATION.md 一致；预发布远程回验"
+      "note": "与仓库 docs/releases/V2.0.1/RELEASE_VERIFICATION.md 一致；正式发布与公网回验"
+    },
+    {
+      "assetName": "DDL19-V2.0.1-Final-Release-Report.md",
+      "sourceName": "DDL19-V2.0.1-Final-Release-Report.md",
+      "bytes": 9665,
+      "sha256": "d578be43b9f4314b7fbe045372ab2f62e84f448bd5770a4e5e7fd239ec42ecd3",
+      "category": "official-final-report",
+      "note": "与仓库 docs/releases/V2.0.1/FINAL_RELEASE_REPORT.md 一致；最终发布报告"
+    },
+    {
+      "assetName": "DDL19-V2.0.1-Real-Device-Acceptance.md",
+      "sourceName": "DDL19-V2.0.1-Real-Device-Acceptance.md",
+      "bytes": 3426,
+      "sha256": "676d4862ae5e79779228568bb6fce71e9e3aa0fab6878d538810e8f105e69cb8",
+      "category": "official-device-acceptance",
+      "note": "与仓库 docs/releases/V2.0.1/REAL_DEVICE_ACCEPTANCE.md 一致；用户真机确认记录"
     }
   ],
   "selfExcluded": {
     "assetName": "release-manifest.json",
-    "note": "清单不记录自身哈希；其余12个附件均已列入assets。最终上传后的自身SHA由回复/回查记录。"
+    "note": "清单不记录自身哈希；其余14个附件均已列入assets。最终上传后的自身SHA由回复/回查记录。"
   },
   "notes": [
-    "用户仅明确确认红米手机 Google Chrome 与系统默认浏览器竖屏布局；其余全部真机未标通过。",
-    "本阶段不合并 main、不更新 GitHub Pages、不将 Release 提升为正式最新版。",
+    "用户确认红米手机 Google Chrome 与系统默认浏览器全部真机验收项通过并批准正式发布；其他机型/浏览器/长期性能不扩写。",
+    "PR #2 已正式合入 main，v2.0.1 Release 为正式最新版，GitHub Pages 已部署并完成公网文件、功能和移动布局回验。",
     "dot 原清单所列 DDL19-V2.0.1-同视口修复对照.jpg 未实际交付，不伪造；dot 原始QA、模型包与SHA清单原样保留。",
-    "所有附件均为ASCII文件名且经匿名下载SHA-256与字节核验；完成于2026-12-31（Asia/Taipei）。"
+    "所有附件均为ASCII文件名且经匿名下载SHA-256与字节核验；正式发布完成于2026-12-31（Asia/Taipei）。"
   ]
 }
